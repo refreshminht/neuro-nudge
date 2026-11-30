@@ -10,6 +10,7 @@ execution test and the imagery runs are evaluated separately by
 src/evaluate_lstm.py.
 
 Run:  python -m src.train_lstm --data-dir outputs_3s_20 --out-dir results/lstm_20
+Other seeds:  python -m src.train_lstm --seed 123 --out-dir results/lstm_20_seed123
 """
 import argparse
 import csv
@@ -82,15 +83,16 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument('--data-dir', default='outputs_3s_20')
     p.add_argument('--out-dir', default='results/lstm_20')
+    p.add_argument('--seed', type=int, default=SEED)
     args = p.parse_args()
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    random.seed(SEED)
-    np.random.seed(SEED)
-    torch.manual_seed(SEED)
+    random.seed(args.seed)
+    np.random.seed(args.seed)
+    torch.manual_seed(args.seed)
 
-    loaders = create_dataloaders(data_dir=args.data_dir, batch_size=BATCH_SIZE, seed=SEED)
+    loaders = create_dataloaders(data_dir=args.data_dir, batch_size=BATCH_SIZE, seed=args.seed)
     train_loader, val_loader = loaders['train'], loaders['val']
     print(f'Training trials: {len(train_loader.dataset)}  Validation trials: {len(val_loader.dataset)}')
 
@@ -122,7 +124,7 @@ def main():
         if val_loss < best_val_loss:  # keep the checkpoint with the lowest validation loss
             best_val_loss, best_epoch = val_loss, epoch
             torch.save({'epoch': epoch, 'model_state_dict': model.state_dict(), 'val_loss': val_loss,
-                        'val_accuracy': val_acc, 'seed': SEED, 'learning_rate': LEARNING_RATE,
+                        'val_accuracy': val_acc, 'seed': args.seed, 'learning_rate': LEARNING_RATE,
                         'batch_size': BATCH_SIZE, 'model_name': 'EEGLSTM',
                         'class_names': ['left', 'right']}, out_dir / 'best_model.pt')
         elif epoch - best_epoch >= PATIENCE:
@@ -141,7 +143,7 @@ def main():
     y_true, y_pred, _ = predict(model, val_loader)
     val = compute_metrics(y_true, y_pred)
     with open(out_dir / 'validation_metrics.json', 'w') as f:
-        json.dump({'model': 'EEGLSTM', 'data_dir': str(args.data_dir), 'checkpoint_epoch': best_epoch,
+        json.dump({'model': 'EEGLSTM', 'data_dir': str(args.data_dir), 'seed': args.seed, 'checkpoint_epoch': best_epoch,
                    'epochs_run': len(history), 'val_loss': best_val_loss, 'validation': val}, f, indent=2)
 
     print(f'\nBest epoch: {best_epoch}  (validation loss {best_val_loss:.4f})')
