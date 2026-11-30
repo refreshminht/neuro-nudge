@@ -1,0 +1,10 @@
+result,n_trials,balanced_accuracy_pct,ci95_low_pct,ci95_high_pct,ci_excludes_chance_or_zero
+"Temporal CNN, validation R07",300.00,49.67,46.69,52.46,False
+"LSTM, validation R07",300.00,60.00,54.85,65.45,True
+"CSP + LDA, validation R07",300.00,53.00,50.75,55.40,True
+"LSTM, held-out execution R11",300.00,54.51,49.67,59.24,False
+"LSTM, held-out imagery R04/R08/R12",900.00,55.45,52.24,59.20,True
+"Difference: LSTM, validation R07 minus Temporal CNN, validation R07",,10.33,4.55,16.51,True
+"Difference: LSTM, validation R07 minus CSP + LDA, validation R07",,7.00,1.19,13.27,True
+"Difference: CSP + LDA, validation R07 minus Temporal CNN, validation R07",,3.33,-0.73,7.41,False
+"Difference: LSTM, held-out execution R11 minus LSTM, held-out imagery R04/R08/R12",,-0.95,-5.82,3.84,False
