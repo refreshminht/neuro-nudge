@@ -1,0 +1,9 @@
+mode,comparison,mean_pct,ci95_low_pct,ci95_high_pct
+ordinary,"Same condition, different run (6 pairs)",53.78,51.22,56.77
+ordinary,Different condition (9 pairs),55.38,52.47,59.03
+ordinary,"Condition, all six runs",54.76,51.38,58.52
+ordinary,Different minus same (points),1.60,0.65,2.70
+power_normalized,"Same condition, different run (6 pairs)",54.26,51.56,57.28
+power_normalized,Different condition (9 pairs),56.30,54.59,58.11
+power_normalized,"Condition, all six runs",58.73,53.60,64.13
+power_normalized,Different minus same (points),2.04,-0.44,4.51

@@ -1,0 +1,121 @@
+cross_validation,model,subject,balanced_accuracy_pct
+leave-one-run-out,"CSP + LDA, 15 central channels",S001,57.81
+leave-one-run-out,"CSP + LDA, 15 central channels",S002,70.95
+leave-one-run-out,"CSP + LDA, 15 central channels",S003,42.49
+leave-one-run-out,"CSP + LDA, 15 central channels",S004,71.15
+leave-one-run-out,"CSP + LDA, 15 central channels",S005,70.65
+leave-one-run-out,"CSP + LDA, 15 central channels",S006,59.88
+leave-one-run-out,"CSP + LDA, 15 central channels",S007,64.62
+leave-one-run-out,"CSP + LDA, 15 central channels",S008,56.03
+leave-one-run-out,"CSP + LDA, 15 central channels",S009,53.56
+leave-one-run-out,"CSP + LDA, 15 central channels",S010,75.00
+leave-one-run-out,"CSP + LDA, 15 central channels",S011,59.58
+leave-one-run-out,"CSP + LDA, 15 central channels",S012,37.50
+leave-one-run-out,"CSP + LDA, 15 central channels",S013,55.65
+leave-one-run-out,"CSP + LDA, 15 central channels",S014,71.34
+leave-one-run-out,"CSP + LDA, 15 central channels",S015,66.70
+leave-one-run-out,"CSP + LDA, 15 central channels",S016,48.42
+leave-one-run-out,"CSP + LDA, 15 central channels",S017,42.39
+leave-one-run-out,"CSP + LDA, 15 central channels",S018,50.89
+leave-one-run-out,"CSP + LDA, 15 central channels",S019,93.75
+leave-one-run-out,"CSP + LDA, 15 central channels",S020,47.32
+leave-one-run-out,"CSP + LDA, 64 channels",S001,44.27
+leave-one-run-out,"CSP + LDA, 64 channels",S002,42.49
+leave-one-run-out,"CSP + LDA, 64 channels",S003,51.28
+leave-one-run-out,"CSP + LDA, 64 channels",S004,64.82
+leave-one-run-out,"CSP + LDA, 64 channels",S005,59.98
+leave-one-run-out,"CSP + LDA, 64 channels",S006,52.96
+leave-one-run-out,"CSP + LDA, 64 channels",S007,64.62
+leave-one-run-out,"CSP + LDA, 64 channels",S008,49.41
+leave-one-run-out,"CSP + LDA, 64 channels",S009,45.16
+leave-one-run-out,"CSP + LDA, 64 channels",S010,57.14
+leave-one-run-out,"CSP + LDA, 64 channels",S011,53.85
+leave-one-run-out,"CSP + LDA, 64 channels",S012,77.38
+leave-one-run-out,"CSP + LDA, 64 channels",S013,49.40
+leave-one-run-out,"CSP + LDA, 64 channels",S014,59.58
+leave-one-run-out,"CSP + LDA, 64 channels",S015,59.98
+leave-one-run-out,"CSP + LDA, 64 channels",S016,48.22
+leave-one-run-out,"CSP + LDA, 64 channels",S017,51.09
+leave-one-run-out,"CSP + LDA, 64 channels",S018,48.02
+leave-one-run-out,"CSP + LDA, 64 channels",S019,75.89
+leave-one-run-out,"CSP + LDA, 64 channels",S020,56.85
+leave-one-run-out,"Temporal CNN, 64 channels",S001,57.51
+leave-one-run-out,"Temporal CNN, 64 channels",S002,66.11
+leave-one-run-out,"Temporal CNN, 64 channels",S003,64.23
+leave-one-run-out,"Temporal CNN, 64 channels",S004,62.25
+leave-one-run-out,"Temporal CNN, 64 channels",S005,56.13
+leave-one-run-out,"Temporal CNN, 64 channels",S006,58.00
+leave-one-run-out,"Temporal CNN, 64 channels",S007,71.25
+leave-one-run-out,"Temporal CNN, 64 channels",S008,62.06
+leave-one-run-out,"Temporal CNN, 64 channels",S009,51.38
+leave-one-run-out,"Temporal CNN, 64 channels",S010,76.79
+leave-one-run-out,"Temporal CNN, 64 channels",S011,53.66
+leave-one-run-out,"Temporal CNN, 64 channels",S012,72.62
+leave-one-run-out,"Temporal CNN, 64 channels",S013,69.94
+leave-one-run-out,"Temporal CNN, 64 channels",S014,49.11
+leave-one-run-out,"Temporal CNN, 64 channels",S015,82.21
+leave-one-run-out,"Temporal CNN, 64 channels",S016,50.79
+leave-one-run-out,"Temporal CNN, 64 channels",S017,53.46
+leave-one-run-out,"Temporal CNN, 64 channels",S018,49.41
+leave-one-run-out,"Temporal CNN, 64 channels",S019,68.15
+leave-one-run-out,"Temporal CNN, 64 channels",S020,53.57
+stratified 5-fold,"CSP + LDA, 15 central channels",S001,62.25
+stratified 5-fold,"CSP + LDA, 15 central channels",S002,64.23
+stratified 5-fold,"CSP + LDA, 15 central channels",S003,42.09
+stratified 5-fold,"CSP + LDA, 15 central channels",S004,64.23
+stratified 5-fold,"CSP + LDA, 15 central channels",S005,66.60
+stratified 5-fold,"CSP + LDA, 15 central channels",S006,49.11
+stratified 5-fold,"CSP + LDA, 15 central channels",S007,84.49
+stratified 5-fold,"CSP + LDA, 15 central channels",S008,55.63
+stratified 5-fold,"CSP + LDA, 15 central channels",S009,53.46
+stratified 5-fold,"CSP + LDA, 15 central channels",S010,75.30
+stratified 5-fold,"CSP + LDA, 15 central channels",S011,50.99
+stratified 5-fold,"CSP + LDA, 15 central channels",S012,49.70
+stratified 5-fold,"CSP + LDA, 15 central channels",S013,55.65
+stratified 5-fold,"CSP + LDA, 15 central channels",S014,64.43
+stratified 5-fold,"CSP + LDA, 15 central channels",S015,59.98
+stratified 5-fold,"CSP + LDA, 15 central channels",S016,64.53
+stratified 5-fold,"CSP + LDA, 15 central channels",S017,40.02
+stratified 5-fold,"CSP + LDA, 15 central channels",S018,57.61
+stratified 5-fold,"CSP + LDA, 15 central channels",S019,84.23
+stratified 5-fold,"CSP + LDA, 15 central channels",S020,41.96
+stratified 5-fold,"CSP + LDA, 64 channels",S001,55.43
+stratified 5-fold,"CSP + LDA, 64 channels",S002,48.62
+stratified 5-fold,"CSP + LDA, 64 channels",S003,60.08
+stratified 5-fold,"CSP + LDA, 64 channels",S004,59.98
+stratified 5-fold,"CSP + LDA, 64 channels",S005,55.93
+stratified 5-fold,"CSP + LDA, 64 channels",S006,55.43
+stratified 5-fold,"CSP + LDA, 64 channels",S007,80.04
+stratified 5-fold,"CSP + LDA, 64 channels",S008,57.81
+stratified 5-fold,"CSP + LDA, 64 channels",S009,53.36
+stratified 5-fold,"CSP + LDA, 64 channels",S010,64.29
+stratified 5-fold,"CSP + LDA, 64 channels",S011,37.45
+stratified 5-fold,"CSP + LDA, 64 channels",S012,84.52
+stratified 5-fold,"CSP + LDA, 64 channels",S013,48.51
+stratified 5-fold,"CSP + LDA, 64 channels",S014,62.25
+stratified 5-fold,"CSP + LDA, 64 channels",S015,48.72
+stratified 5-fold,"CSP + LDA, 64 channels",S016,57.71
+stratified 5-fold,"CSP + LDA, 64 channels",S017,49.01
+stratified 5-fold,"CSP + LDA, 64 channels",S018,44.07
+stratified 5-fold,"CSP + LDA, 64 channels",S019,72.92
+stratified 5-fold,"CSP + LDA, 64 channels",S020,56.25
+stratified 5-fold,"Temporal CNN, 64 channels",S001,55.24
+stratified 5-fold,"Temporal CNN, 64 channels",S002,68.87
+stratified 5-fold,"Temporal CNN, 64 channels",S003,53.66
+stratified 5-fold,"Temporal CNN, 64 channels",S004,50.59
+stratified 5-fold,"Temporal CNN, 64 channels",S005,53.66
+stratified 5-fold,"Temporal CNN, 64 channels",S006,46.84
+stratified 5-fold,"Temporal CNN, 64 channels",S007,69.27
+stratified 5-fold,"Temporal CNN, 64 channels",S008,44.37
+stratified 5-fold,"Temporal CNN, 64 channels",S009,39.92
+stratified 5-fold,"Temporal CNN, 64 channels",S010,52.68
+stratified 5-fold,"Temporal CNN, 64 channels",S011,51.68
+stratified 5-fold,"Temporal CNN, 64 channels",S012,65.48
+stratified 5-fold,"Temporal CNN, 64 channels",S013,63.99
+stratified 5-fold,"Temporal CNN, 64 channels",S014,60.08
+stratified 5-fold,"Temporal CNN, 64 channels",S015,75.79
+stratified 5-fold,"Temporal CNN, 64 channels",S016,54.74
+stratified 5-fold,"Temporal CNN, 64 channels",S017,53.06
+stratified 5-fold,"Temporal CNN, 64 channels",S018,50.20
+stratified 5-fold,"Temporal CNN, 64 channels",S019,67.26
+stratified 5-fold,"Temporal CNN, 64 channels",S020,48.81
