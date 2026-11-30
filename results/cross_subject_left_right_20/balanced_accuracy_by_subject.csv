@@ -1,0 +1,81 @@
+model,subject,balanced_accuracy_pct
+"CSP + LDA, 15 central channels",S001,61.16
+"CSP + LDA, 15 central channels",S002,56.67
+"CSP + LDA, 15 central channels",S003,56.67
+"CSP + LDA, 15 central channels",S004,71.88
+"CSP + LDA, 15 central channels",S005,53.33
+"CSP + LDA, 15 central channels",S006,46.67
+"CSP + LDA, 15 central channels",S007,80.00
+"CSP + LDA, 15 central channels",S008,44.64
+"CSP + LDA, 15 central channels",S009,57.14
+"CSP + LDA, 15 central channels",S010,68.30
+"CSP + LDA, 15 central channels",S011,50.00
+"CSP + LDA, 15 central channels",S012,55.36
+"CSP + LDA, 15 central channels",S013,57.59
+"CSP + LDA, 15 central channels",S014,73.66
+"CSP + LDA, 15 central channels",S015,60.71
+"CSP + LDA, 15 central channels",S016,76.67
+"CSP + LDA, 15 central channels",S017,48.21
+"CSP + LDA, 15 central channels",S018,50.00
+"CSP + LDA, 15 central channels",S019,76.79
+"CSP + LDA, 15 central channels",S020,44.64
+"CSP + LDA, 64 channels",S001,50.89
+"CSP + LDA, 64 channels",S002,43.33
+"CSP + LDA, 64 channels",S003,60.00
+"CSP + LDA, 64 channels",S004,50.00
+"CSP + LDA, 64 channels",S005,50.00
+"CSP + LDA, 64 channels",S006,46.67
+"CSP + LDA, 64 channels",S007,46.67
+"CSP + LDA, 64 channels",S008,50.00
+"CSP + LDA, 64 channels",S009,50.00
+"CSP + LDA, 64 channels",S010,62.50
+"CSP + LDA, 64 channels",S011,50.00
+"CSP + LDA, 64 channels",S012,50.00
+"CSP + LDA, 64 channels",S013,50.00
+"CSP + LDA, 64 channels",S014,49.55
+"CSP + LDA, 64 channels",S015,50.00
+"CSP + LDA, 64 channels",S016,60.00
+"CSP + LDA, 64 channels",S017,50.00
+"CSP + LDA, 64 channels",S018,50.00
+"CSP + LDA, 64 channels",S019,54.46
+"CSP + LDA, 64 channels",S020,50.00
+LSTM,S001,53.57
+LSTM,S002,56.67
+LSTM,S003,53.33
+LSTM,S004,54.02
+LSTM,S005,53.33
+LSTM,S006,50.00
+LSTM,S007,66.67
+LSTM,S008,45.98
+LSTM,S009,55.80
+LSTM,S010,75.00
+LSTM,S011,53.57
+LSTM,S012,51.79
+LSTM,S013,50.00
+LSTM,S014,64.29
+LSTM,S015,57.59
+LSTM,S016,46.67
+LSTM,S017,57.59
+LSTM,S018,50.00
+LSTM,S019,57.14
+LSTM,S020,50.00
+Temporal CNN,S001,54.02
+Temporal CNN,S002,40.00
+Temporal CNN,S003,60.00
+Temporal CNN,S004,40.62
+Temporal CNN,S005,40.00
+Temporal CNN,S006,53.33
+Temporal CNN,S007,46.67
+Temporal CNN,S008,53.57
+Temporal CNN,S009,49.55
+Temporal CNN,S010,84.38
+Temporal CNN,S011,51.79
+Temporal CNN,S012,50.00
+Temporal CNN,S013,62.50
+Temporal CNN,S014,52.23
+Temporal CNN,S015,50.45
+Temporal CNN,S016,46.67
+Temporal CNN,S017,59.82
+Temporal CNN,S018,50.00
+Temporal CNN,S019,38.84
+Temporal CNN,S020,50.45
