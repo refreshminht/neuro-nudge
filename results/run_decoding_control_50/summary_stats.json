@@ -1,0 +1,30 @@
+{
+  "ordinary": {
+    "participants_different_higher": 6,
+    "n_participants": 7,
+    "R03 vs R07": [
+      54.76,
+      48.57,
+      61.43
+    ],
+    "R04 vs R08": [
+      51.9,
+      48.57,
+      57.14
+    ]
+  },
+  "power_normalized": {
+    "participants_different_higher": 5,
+    "n_participants": 7,
+    "R03 vs R07": [
+      57.14,
+      53.65,
+      60.0
+    ],
+    "R04 vs R08": [
+      56.98,
+      50.48,
+      66.51
+    ]
+  }
+}
