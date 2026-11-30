@@ -1,0 +1,4 @@
+seed,selected_epoch,epochs_run,val_loss,balanced_accuracy_pct,left_recall_pct,right_recall_pct,predicted_left,predicted_right
+42,34,44,0.6697,60.0,53.33,66.67,130,170
+123,33,43,0.6833,59.0,53.33,64.67,133,167
+2026,36,46,0.6716,58.0,56.67,59.33,146,154

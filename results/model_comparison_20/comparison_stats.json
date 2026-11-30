@@ -1,0 +1,15 @@
+{
+  "lstm_minus_cnn_mean": 9.06,
+  "lstm_minus_cnn_sd": 14.51,
+  "lstm_higher": 12,
+  "cnn_higher": 4,
+  "tied": 4,
+  "wilcoxon_p": 0.014,
+  "participants_with_single_predicted_class": {
+    "Temporal CNN": 11,
+    "LSTM": 7,
+    "CSP + LDA": 12
+  },
+  "lstm_seed_mean": 59.0,
+  "lstm_seed_sd": 1.0
+}

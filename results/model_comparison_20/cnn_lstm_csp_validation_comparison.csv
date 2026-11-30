@@ -1,0 +1,4 @@
+model,trainable_parameters,model_complexity,selected_epoch,n_validation_trials,accuracy_pct,balanced_accuracy_pct,left_recall_pct,right_recall_pct,predicted_left,predicted_right,participant_mean_balanced_accuracy_pct,participant_sd_balanced_accuracy_pct,participants_above_50
+Temporal CNN,66146,"66,146 trainable parameters",5,300,49.67,49.67,87.33,12.0,263,37,50.09,6.16,5
+LSTM,12610,"12,610 trainable parameters",34,300,60.0,60.0,53.33,66.67,130,170,59.15,13.0,12
+CSP + LDA,,"4 CSP filters x 64 channels + 5 LDA coefficients (261 fitted values); closed-form fit, not directly comparable",,300,53.0,53.0,71.33,34.67,205,95,51.83,5.48,5

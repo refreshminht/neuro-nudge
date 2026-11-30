@@ -1,0 +1,29 @@
+{
+  "model": "EEGLSTM",
+  "data_dir": "outputs_3s_20",
+  "seed": 123,
+  "checkpoint_epoch": 33,
+  "epochs_run": 43,
+  "val_loss": 0.6833245340983073,
+  "validation": {
+    "n_trials": 300,
+    "accuracy": 0.59,
+    "balanced_accuracy": 0.59,
+    "left_recall": 0.5333333333333333,
+    "right_recall": 0.6466666666666666,
+    "confusion_matrix": [
+      [
+        80,
+        70
+      ],
+      [
+        53,
+        97
+      ]
+    ],
+    "predicted_counts": {
+      "left": 133,
+      "right": 167
+    }
+  }
+}
