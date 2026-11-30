@@ -1,0 +1,121 @@
+protocol,model,subject,balanced_accuracy_pct
+"three runs (R03, R07, R11)",CSP + LDA,S001,44.27
+"three runs (R03, R07, R11)",CSP + LDA,S002,42.49
+"three runs (R03, R07, R11)",CSP + LDA,S003,51.28
+"three runs (R03, R07, R11)",CSP + LDA,S004,64.82
+"three runs (R03, R07, R11)",CSP + LDA,S005,59.98
+"three runs (R03, R07, R11)",CSP + LDA,S006,52.96
+"three runs (R03, R07, R11)",CSP + LDA,S007,64.62
+"three runs (R03, R07, R11)",CSP + LDA,S008,49.41
+"three runs (R03, R07, R11)",CSP + LDA,S009,45.16
+"three runs (R03, R07, R11)",CSP + LDA,S010,57.14
+"three runs (R03, R07, R11)",CSP + LDA,S011,53.85
+"three runs (R03, R07, R11)",CSP + LDA,S012,77.38
+"three runs (R03, R07, R11)",CSP + LDA,S013,49.40
+"three runs (R03, R07, R11)",CSP + LDA,S014,59.58
+"three runs (R03, R07, R11)",CSP + LDA,S015,59.98
+"three runs (R03, R07, R11)",CSP + LDA,S016,48.22
+"three runs (R03, R07, R11)",CSP + LDA,S017,51.09
+"three runs (R03, R07, R11)",CSP + LDA,S018,48.02
+"three runs (R03, R07, R11)",CSP + LDA,S019,75.89
+"three runs (R03, R07, R11)",CSP + LDA,S020,56.85
+"three runs (R03, R07, R11)",LSTM,S001,53.56
+"three runs (R03, R07, R11)",LSTM,S002,71.44
+"three runs (R03, R07, R11)",LSTM,S003,52.96
+"three runs (R03, R07, R11)",LSTM,S004,52.96
+"three runs (R03, R07, R11)",LSTM,S005,53.06
+"three runs (R03, R07, R11)",LSTM,S006,59.58
+"three runs (R03, R07, R11)",LSTM,S007,41.80
+"three runs (R03, R07, R11)",LSTM,S008,51.09
+"three runs (R03, R07, R11)",LSTM,S009,48.52
+"three runs (R03, R07, R11)",LSTM,S010,50.00
+"three runs (R03, R07, R11)",LSTM,S011,51.19
+"three runs (R03, R07, R11)",LSTM,S012,52.38
+"three runs (R03, R07, R11)",LSTM,S013,50.00
+"three runs (R03, R07, R11)",LSTM,S014,50.40
+"three runs (R03, R07, R11)",LSTM,S015,61.66
+"three runs (R03, R07, R11)",LSTM,S016,44.07
+"three runs (R03, R07, R11)",LSTM,S017,45.95
+"three runs (R03, R07, R11)",LSTM,S018,50.00
+"three runs (R03, R07, R11)",LSTM,S019,47.92
+"three runs (R03, R07, R11)",LSTM,S020,47.92
+"three runs (R03, R07, R11)",Temporal CNN,S001,57.51
+"three runs (R03, R07, R11)",Temporal CNN,S002,66.11
+"three runs (R03, R07, R11)",Temporal CNN,S003,64.23
+"three runs (R03, R07, R11)",Temporal CNN,S004,62.25
+"three runs (R03, R07, R11)",Temporal CNN,S005,56.13
+"three runs (R03, R07, R11)",Temporal CNN,S006,58.00
+"three runs (R03, R07, R11)",Temporal CNN,S007,71.25
+"three runs (R03, R07, R11)",Temporal CNN,S008,62.06
+"three runs (R03, R07, R11)",Temporal CNN,S009,51.38
+"three runs (R03, R07, R11)",Temporal CNN,S010,76.79
+"three runs (R03, R07, R11)",Temporal CNN,S011,53.66
+"three runs (R03, R07, R11)",Temporal CNN,S012,72.62
+"three runs (R03, R07, R11)",Temporal CNN,S013,69.94
+"three runs (R03, R07, R11)",Temporal CNN,S014,49.11
+"three runs (R03, R07, R11)",Temporal CNN,S015,82.21
+"three runs (R03, R07, R11)",Temporal CNN,S016,50.79
+"three runs (R03, R07, R11)",Temporal CNN,S017,53.46
+"three runs (R03, R07, R11)",Temporal CNN,S018,49.41
+"three runs (R03, R07, R11)",Temporal CNN,S019,68.15
+"three runs (R03, R07, R11)",Temporal CNN,S020,53.57
+"two runs (R03, R07)",CSP + LDA,S001,52.23
+"two runs (R03, R07)",CSP + LDA,S002,43.33
+"two runs (R03, R07)",CSP + LDA,S003,60.00
+"two runs (R03, R07)",CSP + LDA,S004,53.57
+"two runs (R03, R07)",CSP + LDA,S005,53.33
+"two runs (R03, R07)",CSP + LDA,S006,50.00
+"two runs (R03, R07)",CSP + LDA,S007,60.00
+"two runs (R03, R07)",CSP + LDA,S008,40.18
+"two runs (R03, R07)",CSP + LDA,S009,50.00
+"two runs (R03, R07)",CSP + LDA,S010,71.88
+"two runs (R03, R07)",CSP + LDA,S011,46.43
+"two runs (R03, R07)",CSP + LDA,S012,66.96
+"two runs (R03, R07)",CSP + LDA,S013,57.59
+"two runs (R03, R07)",CSP + LDA,S014,53.12
+"two runs (R03, R07)",CSP + LDA,S015,76.34
+"two runs (R03, R07)",CSP + LDA,S016,43.33
+"two runs (R03, R07)",CSP + LDA,S017,50.00
+"two runs (R03, R07)",CSP + LDA,S018,43.33
+"two runs (R03, R07)",CSP + LDA,S019,51.79
+"two runs (R03, R07)",CSP + LDA,S020,58.04
+"two runs (R03, R07)",LSTM,S001,50.00
+"two runs (R03, R07)",LSTM,S002,56.67
+"two runs (R03, R07)",LSTM,S003,46.67
+"two runs (R03, R07)",LSTM,S004,50.00
+"two runs (R03, R07)",LSTM,S005,46.67
+"two runs (R03, R07)",LSTM,S006,46.67
+"two runs (R03, R07)",LSTM,S007,46.67
+"two runs (R03, R07)",LSTM,S008,50.00
+"two runs (R03, R07)",LSTM,S009,50.00
+"two runs (R03, R07)",LSTM,S010,50.00
+"two runs (R03, R07)",LSTM,S011,50.00
+"two runs (R03, R07)",LSTM,S012,50.00
+"two runs (R03, R07)",LSTM,S013,37.50
+"two runs (R03, R07)",LSTM,S014,50.00
+"two runs (R03, R07)",LSTM,S015,50.00
+"two runs (R03, R07)",LSTM,S016,46.67
+"two runs (R03, R07)",LSTM,S017,50.00
+"two runs (R03, R07)",LSTM,S018,46.67
+"two runs (R03, R07)",LSTM,S019,46.88
+"two runs (R03, R07)",LSTM,S020,50.00
+"two runs (R03, R07)",Temporal CNN,S001,58.04
+"two runs (R03, R07)",Temporal CNN,S002,60.00
+"two runs (R03, R07)",Temporal CNN,S003,53.33
+"two runs (R03, R07)",Temporal CNN,S004,55.36
+"two runs (R03, R07)",Temporal CNN,S005,56.67
+"two runs (R03, R07)",Temporal CNN,S006,43.33
+"two runs (R03, R07)",Temporal CNN,S007,50.00
+"two runs (R03, R07)",Temporal CNN,S008,44.64
+"two runs (R03, R07)",Temporal CNN,S009,45.09
+"two runs (R03, R07)",Temporal CNN,S010,69.64
+"two runs (R03, R07)",Temporal CNN,S011,57.59
+"two runs (R03, R07)",Temporal CNN,S012,67.41
+"two runs (R03, R07)",Temporal CNN,S013,56.25
+"two runs (R03, R07)",Temporal CNN,S014,53.57
+"two runs (R03, R07)",Temporal CNN,S015,77.23
+"two runs (R03, R07)",Temporal CNN,S016,33.33
+"two runs (R03, R07)",Temporal CNN,S017,58.93
+"two runs (R03, R07)",Temporal CNN,S018,53.33
+"two runs (R03, R07)",Temporal CNN,S019,51.79
+"two runs (R03, R07)",Temporal CNN,S020,46.43

@@ -1,0 +1,13 @@
+protocol,quantity,mean_pct,sd_pct,ci95_low_pct,ci95_high_pct,participants_above_50,participants_at_or_above_65,wilcoxon_p
+"three runs (R03, R07, R11)",CSP + LDA,55.621,9.618,51.583,59.860,13,2.000,0.028
+"three runs (R03, R07, R11)",Temporal CNN,61.431,9.704,57.382,65.579,18,7.000,0.000
+"three runs (R03, R07, R11)",LSTM,51.823,6.484,49.312,54.807,11,1.000,0.287
+"three runs (R03, R07, R11)",CSP + LDA minus Temporal CNN,-5.810,10.346,-10.229,-1.551,7,,0.048
+"three runs (R03, R07, R11)",CSP + LDA minus LSTM,3.798,12.746,-1.865,9.182,11,,0.156
+"three runs (R03, R07, R11)",LSTM minus Temporal CNN,-9.608,10.044,-13.939,-5.343,4,,0.000
+"two runs (R03, R07)",CSP + LDA,54.073,9.555,50.055,58.311,12,3.000,0.097
+"two runs (R03, R07)",Temporal CNN,54.598,9.862,50.428,58.881,14,3.000,0.042
+"two runs (R03, R07)",LSTM,48.552,3.518,46.958,49.885,1,0.000,0.076
+"two runs (R03, R07)",CSP + LDA minus Temporal CNN,-0.525,7.609,-3.771,2.688,8,,0.840
+"two runs (R03, R07)",CSP + LDA minus LSTM,5.521,10.490,1.038,10.012,13,,0.035
+"two runs (R03, R07)",LSTM minus Temporal CNN,-6.046,9.690,-10.185,-1.983,5,,0.011
