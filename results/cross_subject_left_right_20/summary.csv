@@ -1,0 +1,9 @@
+quantity,pooled_balanced_accuracy_pct,participant_mean_pct,sd_pct,ci95_low_pct,ci95_high_pct,participants_above_50,predicted_left,predicted_right
+"CSP + LDA, 64 channels",52.11,51.20,4.67,49.35,53.32,5,408.00,192.00
+"CSP + LDA, 15 central channels",59.81,59.50,11.34,54.74,64.37,14,336.00,264.00
+Temporal CNN,52.52,51.74,10.15,47.78,56.43,11,268.00,332.00
+LSTM,55.99,55.15,6.94,52.42,58.30,14,315.00,285.00
+"Temporal CNN minus CSP + LDA, 64 channels",,0.54,8.66,-3.16,4.35,10,,
+"Temporal CNN minus CSP + LDA, 15 central channels",,-7.76,16.17,-14.89,-1.03,8,,
+"LSTM minus CSP + LDA, 64 channels",,3.95,7.59,0.68,7.27,14,,
+LSTM minus Temporal CNN,,3.41,9.58,-0.67,7.57,10,,

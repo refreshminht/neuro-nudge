@@ -1,0 +1,7 @@
+cross_validation,model,mean_pct,sd_pct,ci95_low_pct,ci95_high_pct,participants_above_50,participants_at_or_above_65,wilcoxon_p_vs_50
+leave-one-run-out,"CSP + LDA, 15 central channels",59.784,13.568,54.159,65.655,15,7,0.005
+leave-one-run-out,"CSP + LDA, 64 channels",55.621,9.618,51.583,59.860,13,2,0.028
+leave-one-run-out,"Temporal CNN, 64 channels",61.431,9.704,57.382,65.579,18,7,0.000
+stratified 5-fold,"CSP + LDA, 15 central channels",59.324,12.509,54.075,64.806,15,4,0.005
+stratified 5-fold,"CSP + LDA, 64 channels",57.619,11.421,52.935,62.637,14,3,0.008
+stratified 5-fold,"Temporal CNN, 64 channels",56.309,9.382,52.342,60.278,16,5,0.009
