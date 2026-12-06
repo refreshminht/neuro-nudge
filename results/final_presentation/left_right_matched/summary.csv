@@ -1,0 +1,13 @@
+channels,quantity,kind,mean_pct,sd_pct,ci95_low_pct,ci95_high_pct,participants_above
+64 channels,CSP + LDA,accuracy,50.16,5.74,47.81,52.75,5
+64 channels,Temporal CNN,accuracy,51.78,9.99,47.90,56.41,10
+64 channels,LSTM,accuracy,55.15,6.94,52.42,58.30,14
+64 channels,CSP + LDA minus Temporal CNN,paired difference,-1.62,12.04,-6.86,3.50,8
+64 channels,CSP + LDA minus LSTM,paired difference,-4.99,9.53,-9.24,-1.07,4
+64 channels,LSTM minus Temporal CNN,paired difference,3.37,9.42,-0.64,7.50,10
+15 central channels,CSP + LDA,accuracy,60.90,12.73,55.56,66.36,16
+15 central channels,Temporal CNN,accuracy,54.71,6.80,52.14,57.88,13
+15 central channels,LSTM,accuracy,52.46,7.52,48.99,55.40,10
+15 central channels,CSP + LDA minus Temporal CNN,paired difference,6.18,13.32,0.69,12.03,12
+15 central channels,CSP + LDA minus LSTM,paired difference,8.44,12.70,3.02,13.75,13
+15 central channels,LSTM minus Temporal CNN,paired difference,-2.26,10.38,-6.95,1.90,7

@@ -1,0 +1,3601 @@
+fold,decoder,channels,subject,true_label,predicted_label,selected_epoch
+1,CSP + LDA,64 channels,S001,1,1,
+1,CSP + LDA,64 channels,S001,0,0,
+1,CSP + LDA,64 channels,S001,0,0,
+1,CSP + LDA,64 channels,S001,1,0,
+1,CSP + LDA,64 channels,S001,1,0,
+1,CSP + LDA,64 channels,S001,0,1,
+1,CSP + LDA,64 channels,S001,0,0,
+1,CSP + LDA,64 channels,S001,1,0,
+1,CSP + LDA,64 channels,S001,0,0,
+1,CSP + LDA,64 channels,S001,1,0,
+1,CSP + LDA,64 channels,S001,1,0,
+1,CSP + LDA,64 channels,S001,0,0,
+1,CSP + LDA,64 channels,S001,0,0,
+1,CSP + LDA,64 channels,S001,1,0,
+1,CSP + LDA,64 channels,S001,0,0,
+1,CSP + LDA,64 channels,S001,0,1,
+1,CSP + LDA,64 channels,S001,1,1,
+1,CSP + LDA,64 channels,S001,0,0,
+1,CSP + LDA,64 channels,S001,1,1,
+1,CSP + LDA,64 channels,S001,0,1,
+1,CSP + LDA,64 channels,S001,1,1,
+1,CSP + LDA,64 channels,S001,1,1,
+1,CSP + LDA,64 channels,S001,0,1,
+1,CSP + LDA,64 channels,S001,0,1,
+1,CSP + LDA,64 channels,S001,1,1,
+1,CSP + LDA,64 channels,S001,1,1,
+1,CSP + LDA,64 channels,S001,0,1,
+1,CSP + LDA,64 channels,S001,1,1,
+1,CSP + LDA,64 channels,S001,0,0,
+1,CSP + LDA,64 channels,S001,0,1,
+1,CSP + LDA,64 channels,S002,0,0,
+1,CSP + LDA,64 channels,S002,1,0,
+1,CSP + LDA,64 channels,S002,1,0,
+1,CSP + LDA,64 channels,S002,0,0,
+1,CSP + LDA,64 channels,S002,0,0,
+1,CSP + LDA,64 channels,S002,1,0,
+1,CSP + LDA,64 channels,S002,1,0,
+1,CSP + LDA,64 channels,S002,0,1,
+1,CSP + LDA,64 channels,S002,1,0,
+1,CSP + LDA,64 channels,S002,0,0,
+1,CSP + LDA,64 channels,S002,0,0,
+1,CSP + LDA,64 channels,S002,1,0,
+1,CSP + LDA,64 channels,S002,0,0,
+1,CSP + LDA,64 channels,S002,1,0,
+1,CSP + LDA,64 channels,S002,0,0,
+1,CSP + LDA,64 channels,S002,1,1,
+1,CSP + LDA,64 channels,S002,0,1,
+1,CSP + LDA,64 channels,S002,1,1,
+1,CSP + LDA,64 channels,S002,0,1,
+1,CSP + LDA,64 channels,S002,1,1,
+1,CSP + LDA,64 channels,S002,0,1,
+1,CSP + LDA,64 channels,S002,0,1,
+1,CSP + LDA,64 channels,S002,1,1,
+1,CSP + LDA,64 channels,S002,0,1,
+1,CSP + LDA,64 channels,S002,1,1,
+1,CSP + LDA,64 channels,S002,0,1,
+1,CSP + LDA,64 channels,S002,1,1,
+1,CSP + LDA,64 channels,S002,1,0,
+1,CSP + LDA,64 channels,S002,0,1,
+1,CSP + LDA,64 channels,S002,1,0,
+1,CSP + LDA,64 channels,S003,1,0,
+1,CSP + LDA,64 channels,S003,0,0,
+1,CSP + LDA,64 channels,S003,1,0,
+1,CSP + LDA,64 channels,S003,0,0,
+1,CSP + LDA,64 channels,S003,0,0,
+1,CSP + LDA,64 channels,S003,1,0,
+1,CSP + LDA,64 channels,S003,1,0,
+1,CSP + LDA,64 channels,S003,0,0,
+1,CSP + LDA,64 channels,S003,0,0,
+1,CSP + LDA,64 channels,S003,1,0,
+1,CSP + LDA,64 channels,S003,0,0,
+1,CSP + LDA,64 channels,S003,1,0,
+1,CSP + LDA,64 channels,S003,1,0,
+1,CSP + LDA,64 channels,S003,0,0,
+1,CSP + LDA,64 channels,S003,1,0,
+1,CSP + LDA,64 channels,S003,0,0,
+1,CSP + LDA,64 channels,S003,1,0,
+1,CSP + LDA,64 channels,S003,0,0,
+1,CSP + LDA,64 channels,S003,1,0,
+1,CSP + LDA,64 channels,S003,0,0,
+1,CSP + LDA,64 channels,S003,1,0,
+1,CSP + LDA,64 channels,S003,1,0,
+1,CSP + LDA,64 channels,S003,0,0,
+1,CSP + LDA,64 channels,S003,0,0,
+1,CSP + LDA,64 channels,S003,1,0,
+1,CSP + LDA,64 channels,S003,1,0,
+1,CSP + LDA,64 channels,S003,0,0,
+1,CSP + LDA,64 channels,S003,1,0,
+1,CSP + LDA,64 channels,S003,0,0,
+1,CSP + LDA,64 channels,S003,0,0,
+1,CSP + LDA,64 channels,S004,1,1,
+1,CSP + LDA,64 channels,S004,0,1,
+1,CSP + LDA,64 channels,S004,1,1,
+1,CSP + LDA,64 channels,S004,0,1,
+1,CSP + LDA,64 channels,S004,0,1,
+1,CSP + LDA,64 channels,S004,1,1,
+1,CSP + LDA,64 channels,S004,0,1,
+1,CSP + LDA,64 channels,S004,1,1,
+1,CSP + LDA,64 channels,S004,1,1,
+1,CSP + LDA,64 channels,S004,0,1,
+1,CSP + LDA,64 channels,S004,1,1,
+1,CSP + LDA,64 channels,S004,0,1,
+1,CSP + LDA,64 channels,S004,1,1,
+1,CSP + LDA,64 channels,S004,0,1,
+1,CSP + LDA,64 channels,S004,1,1,
+1,CSP + LDA,64 channels,S004,1,1,
+1,CSP + LDA,64 channels,S004,0,1,
+1,CSP + LDA,64 channels,S004,0,1,
+1,CSP + LDA,64 channels,S004,1,1,
+1,CSP + LDA,64 channels,S004,0,1,
+1,CSP + LDA,64 channels,S004,1,1,
+1,CSP + LDA,64 channels,S004,1,1,
+1,CSP + LDA,64 channels,S004,0,1,
+1,CSP + LDA,64 channels,S004,1,1,
+1,CSP + LDA,64 channels,S004,0,1,
+1,CSP + LDA,64 channels,S004,0,1,
+1,CSP + LDA,64 channels,S004,1,1,
+1,CSP + LDA,64 channels,S004,1,1,
+1,CSP + LDA,64 channels,S004,0,1,
+1,CSP + LDA,64 channels,S004,1,1,
+1,Temporal CNN,64 channels,S001,1,0,2.0
+1,Temporal CNN,64 channels,S001,0,0,2.0
+1,Temporal CNN,64 channels,S001,0,0,2.0
+1,Temporal CNN,64 channels,S001,1,0,2.0
+1,Temporal CNN,64 channels,S001,1,0,2.0
+1,Temporal CNN,64 channels,S001,0,0,2.0
+1,Temporal CNN,64 channels,S001,0,0,2.0
+1,Temporal CNN,64 channels,S001,1,0,2.0
+1,Temporal CNN,64 channels,S001,0,0,2.0
+1,Temporal CNN,64 channels,S001,1,0,2.0
+1,Temporal CNN,64 channels,S001,1,0,2.0
+1,Temporal CNN,64 channels,S001,0,0,2.0
+1,Temporal CNN,64 channels,S001,0,0,2.0
+1,Temporal CNN,64 channels,S001,1,0,2.0
+1,Temporal CNN,64 channels,S001,0,0,2.0
+1,Temporal CNN,64 channels,S001,0,0,2.0
+1,Temporal CNN,64 channels,S001,1,0,2.0
+1,Temporal CNN,64 channels,S001,0,0,2.0
+1,Temporal CNN,64 channels,S001,1,0,2.0
+1,Temporal CNN,64 channels,S001,0,0,2.0
+1,Temporal CNN,64 channels,S001,1,1,2.0
+1,Temporal CNN,64 channels,S001,1,0,2.0
+1,Temporal CNN,64 channels,S001,0,1,2.0
+1,Temporal CNN,64 channels,S001,0,0,2.0
+1,Temporal CNN,64 channels,S001,1,0,2.0
+1,Temporal CNN,64 channels,S001,1,1,2.0
+1,Temporal CNN,64 channels,S001,0,0,2.0
+1,Temporal CNN,64 channels,S001,1,0,2.0
+1,Temporal CNN,64 channels,S001,0,0,2.0
+1,Temporal CNN,64 channels,S001,0,0,2.0
+1,Temporal CNN,64 channels,S002,0,1,2.0
+1,Temporal CNN,64 channels,S002,1,0,2.0
+1,Temporal CNN,64 channels,S002,1,1,2.0
+1,Temporal CNN,64 channels,S002,0,1,2.0
+1,Temporal CNN,64 channels,S002,0,0,2.0
+1,Temporal CNN,64 channels,S002,1,0,2.0
+1,Temporal CNN,64 channels,S002,1,0,2.0
+1,Temporal CNN,64 channels,S002,0,0,2.0
+1,Temporal CNN,64 channels,S002,1,0,2.0
+1,Temporal CNN,64 channels,S002,0,0,2.0
+1,Temporal CNN,64 channels,S002,0,1,2.0
+1,Temporal CNN,64 channels,S002,1,0,2.0
+1,Temporal CNN,64 channels,S002,0,0,2.0
+1,Temporal CNN,64 channels,S002,1,0,2.0
+1,Temporal CNN,64 channels,S002,0,0,2.0
+1,Temporal CNN,64 channels,S002,1,0,2.0
+1,Temporal CNN,64 channels,S002,0,0,2.0
+1,Temporal CNN,64 channels,S002,1,1,2.0
+1,Temporal CNN,64 channels,S002,0,0,2.0
+1,Temporal CNN,64 channels,S002,1,0,2.0
+1,Temporal CNN,64 channels,S002,0,0,2.0
+1,Temporal CNN,64 channels,S002,0,1,2.0
+1,Temporal CNN,64 channels,S002,1,0,2.0
+1,Temporal CNN,64 channels,S002,0,1,2.0
+1,Temporal CNN,64 channels,S002,1,0,2.0
+1,Temporal CNN,64 channels,S002,0,0,2.0
+1,Temporal CNN,64 channels,S002,1,0,2.0
+1,Temporal CNN,64 channels,S002,1,0,2.0
+1,Temporal CNN,64 channels,S002,0,0,2.0
+1,Temporal CNN,64 channels,S002,1,0,2.0
+1,Temporal CNN,64 channels,S003,1,0,2.0
+1,Temporal CNN,64 channels,S003,0,0,2.0
+1,Temporal CNN,64 channels,S003,1,0,2.0
+1,Temporal CNN,64 channels,S003,0,0,2.0
+1,Temporal CNN,64 channels,S003,0,0,2.0
+1,Temporal CNN,64 channels,S003,1,0,2.0
+1,Temporal CNN,64 channels,S003,1,0,2.0
+1,Temporal CNN,64 channels,S003,0,0,2.0
+1,Temporal CNN,64 channels,S003,0,0,2.0
+1,Temporal CNN,64 channels,S003,1,1,2.0
+1,Temporal CNN,64 channels,S003,0,0,2.0
+1,Temporal CNN,64 channels,S003,1,1,2.0
+1,Temporal CNN,64 channels,S003,1,0,2.0
+1,Temporal CNN,64 channels,S003,0,0,2.0
+1,Temporal CNN,64 channels,S003,1,0,2.0
+1,Temporal CNN,64 channels,S003,0,1,2.0
+1,Temporal CNN,64 channels,S003,1,1,2.0
+1,Temporal CNN,64 channels,S003,0,1,2.0
+1,Temporal CNN,64 channels,S003,1,1,2.0
+1,Temporal CNN,64 channels,S003,0,0,2.0
+1,Temporal CNN,64 channels,S003,1,0,2.0
+1,Temporal CNN,64 channels,S003,1,1,2.0
+1,Temporal CNN,64 channels,S003,0,0,2.0
+1,Temporal CNN,64 channels,S003,0,0,2.0
+1,Temporal CNN,64 channels,S003,1,0,2.0
+1,Temporal CNN,64 channels,S003,1,0,2.0
+1,Temporal CNN,64 channels,S003,0,0,2.0
+1,Temporal CNN,64 channels,S003,1,0,2.0
+1,Temporal CNN,64 channels,S003,0,0,2.0
+1,Temporal CNN,64 channels,S003,0,0,2.0
+1,Temporal CNN,64 channels,S004,1,1,2.0
+1,Temporal CNN,64 channels,S004,0,1,2.0
+1,Temporal CNN,64 channels,S004,1,1,2.0
+1,Temporal CNN,64 channels,S004,0,1,2.0
+1,Temporal CNN,64 channels,S004,0,1,2.0
+1,Temporal CNN,64 channels,S004,1,1,2.0
+1,Temporal CNN,64 channels,S004,0,1,2.0
+1,Temporal CNN,64 channels,S004,1,0,2.0
+1,Temporal CNN,64 channels,S004,1,1,2.0
+1,Temporal CNN,64 channels,S004,0,1,2.0
+1,Temporal CNN,64 channels,S004,1,1,2.0
+1,Temporal CNN,64 channels,S004,0,1,2.0
+1,Temporal CNN,64 channels,S004,1,1,2.0
+1,Temporal CNN,64 channels,S004,0,1,2.0
+1,Temporal CNN,64 channels,S004,1,1,2.0
+1,Temporal CNN,64 channels,S004,1,1,2.0
+1,Temporal CNN,64 channels,S004,0,1,2.0
+1,Temporal CNN,64 channels,S004,0,1,2.0
+1,Temporal CNN,64 channels,S004,1,1,2.0
+1,Temporal CNN,64 channels,S004,0,1,2.0
+1,Temporal CNN,64 channels,S004,1,1,2.0
+1,Temporal CNN,64 channels,S004,1,0,2.0
+1,Temporal CNN,64 channels,S004,0,1,2.0
+1,Temporal CNN,64 channels,S004,1,1,2.0
+1,Temporal CNN,64 channels,S004,0,1,2.0
+1,Temporal CNN,64 channels,S004,0,1,2.0
+1,Temporal CNN,64 channels,S004,1,1,2.0
+1,Temporal CNN,64 channels,S004,1,0,2.0
+1,Temporal CNN,64 channels,S004,0,1,2.0
+1,Temporal CNN,64 channels,S004,1,1,2.0
+1,LSTM,64 channels,S001,1,1,22.0
+1,LSTM,64 channels,S001,0,0,22.0
+1,LSTM,64 channels,S001,0,1,22.0
+1,LSTM,64 channels,S001,1,1,22.0
+1,LSTM,64 channels,S001,1,0,22.0
+1,LSTM,64 channels,S001,0,1,22.0
+1,LSTM,64 channels,S001,0,0,22.0
+1,LSTM,64 channels,S001,1,0,22.0
+1,LSTM,64 channels,S001,0,0,22.0
+1,LSTM,64 channels,S001,1,0,22.0
+1,LSTM,64 channels,S001,1,0,22.0
+1,LSTM,64 channels,S001,0,0,22.0
+1,LSTM,64 channels,S001,0,0,22.0
+1,LSTM,64 channels,S001,1,0,22.0
+1,LSTM,64 channels,S001,0,0,22.0
+1,LSTM,64 channels,S001,0,1,22.0
+1,LSTM,64 channels,S001,1,1,22.0
+1,LSTM,64 channels,S001,0,1,22.0
+1,LSTM,64 channels,S001,1,1,22.0
+1,LSTM,64 channels,S001,0,1,22.0
+1,LSTM,64 channels,S001,1,1,22.0
+1,LSTM,64 channels,S001,1,1,22.0
+1,LSTM,64 channels,S001,0,1,22.0
+1,LSTM,64 channels,S001,0,0,22.0
+1,LSTM,64 channels,S001,1,0,22.0
+1,LSTM,64 channels,S001,1,1,22.0
+1,LSTM,64 channels,S001,0,1,22.0
+1,LSTM,64 channels,S001,1,1,22.0
+1,LSTM,64 channels,S001,0,0,22.0
+1,LSTM,64 channels,S001,0,1,22.0
+1,LSTM,64 channels,S002,0,0,22.0
+1,LSTM,64 channels,S002,1,0,22.0
+1,LSTM,64 channels,S002,1,0,22.0
+1,LSTM,64 channels,S002,0,1,22.0
+1,LSTM,64 channels,S002,0,0,22.0
+1,LSTM,64 channels,S002,1,1,22.0
+1,LSTM,64 channels,S002,1,0,22.0
+1,LSTM,64 channels,S002,0,0,22.0
+1,LSTM,64 channels,S002,1,0,22.0
+1,LSTM,64 channels,S002,0,0,22.0
+1,LSTM,64 channels,S002,0,0,22.0
+1,LSTM,64 channels,S002,1,0,22.0
+1,LSTM,64 channels,S002,0,1,22.0
+1,LSTM,64 channels,S002,1,0,22.0
+1,LSTM,64 channels,S002,0,0,22.0
+1,LSTM,64 channels,S002,1,0,22.0
+1,LSTM,64 channels,S002,0,0,22.0
+1,LSTM,64 channels,S002,1,1,22.0
+1,LSTM,64 channels,S002,0,0,22.0
+1,LSTM,64 channels,S002,1,1,22.0
+1,LSTM,64 channels,S002,0,0,22.0
+1,LSTM,64 channels,S002,0,0,22.0
+1,LSTM,64 channels,S002,1,0,22.0
+1,LSTM,64 channels,S002,0,0,22.0
+1,LSTM,64 channels,S002,1,0,22.0
+1,LSTM,64 channels,S002,0,0,22.0
+1,LSTM,64 channels,S002,1,0,22.0
+1,LSTM,64 channels,S002,1,0,22.0
+1,LSTM,64 channels,S002,0,0,22.0
+1,LSTM,64 channels,S002,1,1,22.0
+1,LSTM,64 channels,S003,1,0,22.0
+1,LSTM,64 channels,S003,0,1,22.0
+1,LSTM,64 channels,S003,1,1,22.0
+1,LSTM,64 channels,S003,0,1,22.0
+1,LSTM,64 channels,S003,0,0,22.0
+1,LSTM,64 channels,S003,1,1,22.0
+1,LSTM,64 channels,S003,1,1,22.0
+1,LSTM,64 channels,S003,0,0,22.0
+1,LSTM,64 channels,S003,0,0,22.0
+1,LSTM,64 channels,S003,1,1,22.0
+1,LSTM,64 channels,S003,0,1,22.0
+1,LSTM,64 channels,S003,1,0,22.0
+1,LSTM,64 channels,S003,1,0,22.0
+1,LSTM,64 channels,S003,0,0,22.0
+1,LSTM,64 channels,S003,1,1,22.0
+1,LSTM,64 channels,S003,0,1,22.0
+1,LSTM,64 channels,S003,1,0,22.0
+1,LSTM,64 channels,S003,0,0,22.0
+1,LSTM,64 channels,S003,1,1,22.0
+1,LSTM,64 channels,S003,0,0,22.0
+1,LSTM,64 channels,S003,1,0,22.0
+1,LSTM,64 channels,S003,1,0,22.0
+1,LSTM,64 channels,S003,0,0,22.0
+1,LSTM,64 channels,S003,0,0,22.0
+1,LSTM,64 channels,S003,1,0,22.0
+1,LSTM,64 channels,S003,1,1,22.0
+1,LSTM,64 channels,S003,0,0,22.0
+1,LSTM,64 channels,S003,1,0,22.0
+1,LSTM,64 channels,S003,0,1,22.0
+1,LSTM,64 channels,S003,0,1,22.0
+1,LSTM,64 channels,S004,1,1,22.0
+1,LSTM,64 channels,S004,0,1,22.0
+1,LSTM,64 channels,S004,1,1,22.0
+1,LSTM,64 channels,S004,0,1,22.0
+1,LSTM,64 channels,S004,0,1,22.0
+1,LSTM,64 channels,S004,1,1,22.0
+1,LSTM,64 channels,S004,0,1,22.0
+1,LSTM,64 channels,S004,1,1,22.0
+1,LSTM,64 channels,S004,1,1,22.0
+1,LSTM,64 channels,S004,0,1,22.0
+1,LSTM,64 channels,S004,1,1,22.0
+1,LSTM,64 channels,S004,0,1,22.0
+1,LSTM,64 channels,S004,1,1,22.0
+1,LSTM,64 channels,S004,0,1,22.0
+1,LSTM,64 channels,S004,1,1,22.0
+1,LSTM,64 channels,S004,1,1,22.0
+1,LSTM,64 channels,S004,0,0,22.0
+1,LSTM,64 channels,S004,0,1,22.0
+1,LSTM,64 channels,S004,1,1,22.0
+1,LSTM,64 channels,S004,0,1,22.0
+1,LSTM,64 channels,S004,1,1,22.0
+1,LSTM,64 channels,S004,1,1,22.0
+1,LSTM,64 channels,S004,0,0,22.0
+1,LSTM,64 channels,S004,1,0,22.0
+1,LSTM,64 channels,S004,0,1,22.0
+1,LSTM,64 channels,S004,0,1,22.0
+1,LSTM,64 channels,S004,1,1,22.0
+1,LSTM,64 channels,S004,1,1,22.0
+1,LSTM,64 channels,S004,0,1,22.0
+1,LSTM,64 channels,S004,1,1,22.0
+1,CSP + LDA,15 central channels,S001,1,0,
+1,CSP + LDA,15 central channels,S001,0,0,
+1,CSP + LDA,15 central channels,S001,0,0,
+1,CSP + LDA,15 central channels,S001,1,0,
+1,CSP + LDA,15 central channels,S001,1,0,
+1,CSP + LDA,15 central channels,S001,0,0,
+1,CSP + LDA,15 central channels,S001,0,0,
+1,CSP + LDA,15 central channels,S001,1,1,
+1,CSP + LDA,15 central channels,S001,0,0,
+1,CSP + LDA,15 central channels,S001,1,0,
+1,CSP + LDA,15 central channels,S001,1,1,
+1,CSP + LDA,15 central channels,S001,0,0,
+1,CSP + LDA,15 central channels,S001,0,0,
+1,CSP + LDA,15 central channels,S001,1,0,
+1,CSP + LDA,15 central channels,S001,0,0,
+1,CSP + LDA,15 central channels,S001,0,0,
+1,CSP + LDA,15 central channels,S001,1,1,
+1,CSP + LDA,15 central channels,S001,0,0,
+1,CSP + LDA,15 central channels,S001,1,1,
+1,CSP + LDA,15 central channels,S001,0,1,
+1,CSP + LDA,15 central channels,S001,1,0,
+1,CSP + LDA,15 central channels,S001,1,0,
+1,CSP + LDA,15 central channels,S001,0,0,
+1,CSP + LDA,15 central channels,S001,0,0,
+1,CSP + LDA,15 central channels,S001,1,0,
+1,CSP + LDA,15 central channels,S001,1,1,
+1,CSP + LDA,15 central channels,S001,0,0,
+1,CSP + LDA,15 central channels,S001,1,1,
+1,CSP + LDA,15 central channels,S001,0,0,
+1,CSP + LDA,15 central channels,S001,0,0,
+1,CSP + LDA,15 central channels,S002,0,0,
+1,CSP + LDA,15 central channels,S002,1,0,
+1,CSP + LDA,15 central channels,S002,1,0,
+1,CSP + LDA,15 central channels,S002,0,0,
+1,CSP + LDA,15 central channels,S002,0,0,
+1,CSP + LDA,15 central channels,S002,1,0,
+1,CSP + LDA,15 central channels,S002,1,0,
+1,CSP + LDA,15 central channels,S002,0,0,
+1,CSP + LDA,15 central channels,S002,1,0,
+1,CSP + LDA,15 central channels,S002,0,0,
+1,CSP + LDA,15 central channels,S002,0,0,
+1,CSP + LDA,15 central channels,S002,1,1,
+1,CSP + LDA,15 central channels,S002,0,0,
+1,CSP + LDA,15 central channels,S002,1,0,
+1,CSP + LDA,15 central channels,S002,0,0,
+1,CSP + LDA,15 central channels,S002,1,0,
+1,CSP + LDA,15 central channels,S002,0,0,
+1,CSP + LDA,15 central channels,S002,1,0,
+1,CSP + LDA,15 central channels,S002,0,0,
+1,CSP + LDA,15 central channels,S002,1,0,
+1,CSP + LDA,15 central channels,S002,0,0,
+1,CSP + LDA,15 central channels,S002,0,0,
+1,CSP + LDA,15 central channels,S002,1,0,
+1,CSP + LDA,15 central channels,S002,0,0,
+1,CSP + LDA,15 central channels,S002,1,1,
+1,CSP + LDA,15 central channels,S002,0,0,
+1,CSP + LDA,15 central channels,S002,1,0,
+1,CSP + LDA,15 central channels,S002,1,0,
+1,CSP + LDA,15 central channels,S002,0,0,
+1,CSP + LDA,15 central channels,S002,1,0,
+1,CSP + LDA,15 central channels,S003,1,0,
+1,CSP + LDA,15 central channels,S003,0,0,
+1,CSP + LDA,15 central channels,S003,1,0,
+1,CSP + LDA,15 central channels,S003,0,1,
+1,CSP + LDA,15 central channels,S003,0,0,
+1,CSP + LDA,15 central channels,S003,1,1,
+1,CSP + LDA,15 central channels,S003,1,0,
+1,CSP + LDA,15 central channels,S003,0,0,
+1,CSP + LDA,15 central channels,S003,0,0,
+1,CSP + LDA,15 central channels,S003,1,0,
+1,CSP + LDA,15 central channels,S003,0,1,
+1,CSP + LDA,15 central channels,S003,1,0,
+1,CSP + LDA,15 central channels,S003,1,0,
+1,CSP + LDA,15 central channels,S003,0,1,
+1,CSP + LDA,15 central channels,S003,1,1,
+1,CSP + LDA,15 central channels,S003,0,1,
+1,CSP + LDA,15 central channels,S003,1,0,
+1,CSP + LDA,15 central channels,S003,0,0,
+1,CSP + LDA,15 central channels,S003,1,1,
+1,CSP + LDA,15 central channels,S003,0,0,
+1,CSP + LDA,15 central channels,S003,1,0,
+1,CSP + LDA,15 central channels,S003,1,0,
+1,CSP + LDA,15 central channels,S003,0,0,
+1,CSP + LDA,15 central channels,S003,0,1,
+1,CSP + LDA,15 central channels,S003,1,1,
+1,CSP + LDA,15 central channels,S003,1,1,
+1,CSP + LDA,15 central channels,S003,0,1,
+1,CSP + LDA,15 central channels,S003,1,0,
+1,CSP + LDA,15 central channels,S003,0,0,
+1,CSP + LDA,15 central channels,S003,0,1,
+1,CSP + LDA,15 central channels,S004,1,1,
+1,CSP + LDA,15 central channels,S004,0,1,
+1,CSP + LDA,15 central channels,S004,1,1,
+1,CSP + LDA,15 central channels,S004,0,1,
+1,CSP + LDA,15 central channels,S004,0,1,
+1,CSP + LDA,15 central channels,S004,1,1,
+1,CSP + LDA,15 central channels,S004,0,0,
+1,CSP + LDA,15 central channels,S004,1,1,
+1,CSP + LDA,15 central channels,S004,1,0,
+1,CSP + LDA,15 central channels,S004,0,0,
+1,CSP + LDA,15 central channels,S004,1,1,
+1,CSP + LDA,15 central channels,S004,0,0,
+1,CSP + LDA,15 central channels,S004,1,1,
+1,CSP + LDA,15 central channels,S004,0,0,
+1,CSP + LDA,15 central channels,S004,1,0,
+1,CSP + LDA,15 central channels,S004,1,0,
+1,CSP + LDA,15 central channels,S004,0,0,
+1,CSP + LDA,15 central channels,S004,0,0,
+1,CSP + LDA,15 central channels,S004,1,1,
+1,CSP + LDA,15 central channels,S004,0,0,
+1,CSP + LDA,15 central channels,S004,1,1,
+1,CSP + LDA,15 central channels,S004,1,0,
+1,CSP + LDA,15 central channels,S004,0,0,
+1,CSP + LDA,15 central channels,S004,1,0,
+1,CSP + LDA,15 central channels,S004,0,0,
+1,CSP + LDA,15 central channels,S004,0,0,
+1,CSP + LDA,15 central channels,S004,1,1,
+1,CSP + LDA,15 central channels,S004,1,0,
+1,CSP + LDA,15 central channels,S004,0,0,
+1,CSP + LDA,15 central channels,S004,1,0,
+1,Temporal CNN,15 central channels,S001,1,0,22.0
+1,Temporal CNN,15 central channels,S001,0,0,22.0
+1,Temporal CNN,15 central channels,S001,0,0,22.0
+1,Temporal CNN,15 central channels,S001,1,0,22.0
+1,Temporal CNN,15 central channels,S001,1,1,22.0
+1,Temporal CNN,15 central channels,S001,0,0,22.0
+1,Temporal CNN,15 central channels,S001,0,0,22.0
+1,Temporal CNN,15 central channels,S001,1,0,22.0
+1,Temporal CNN,15 central channels,S001,0,0,22.0
+1,Temporal CNN,15 central channels,S001,1,0,22.0
+1,Temporal CNN,15 central channels,S001,1,0,22.0
+1,Temporal CNN,15 central channels,S001,0,0,22.0
+1,Temporal CNN,15 central channels,S001,0,0,22.0
+1,Temporal CNN,15 central channels,S001,1,0,22.0
+1,Temporal CNN,15 central channels,S001,0,0,22.0
+1,Temporal CNN,15 central channels,S001,0,0,22.0
+1,Temporal CNN,15 central channels,S001,1,1,22.0
+1,Temporal CNN,15 central channels,S001,0,0,22.0
+1,Temporal CNN,15 central channels,S001,1,1,22.0
+1,Temporal CNN,15 central channels,S001,0,1,22.0
+1,Temporal CNN,15 central channels,S001,1,0,22.0
+1,Temporal CNN,15 central channels,S001,1,0,22.0
+1,Temporal CNN,15 central channels,S001,0,0,22.0
+1,Temporal CNN,15 central channels,S001,0,0,22.0
+1,Temporal CNN,15 central channels,S001,1,0,22.0
+1,Temporal CNN,15 central channels,S001,1,0,22.0
+1,Temporal CNN,15 central channels,S001,0,0,22.0
+1,Temporal CNN,15 central channels,S001,1,1,22.0
+1,Temporal CNN,15 central channels,S001,0,0,22.0
+1,Temporal CNN,15 central channels,S001,0,0,22.0
+1,Temporal CNN,15 central channels,S002,0,1,22.0
+1,Temporal CNN,15 central channels,S002,1,0,22.0
+1,Temporal CNN,15 central channels,S002,1,0,22.0
+1,Temporal CNN,15 central channels,S002,0,0,22.0
+1,Temporal CNN,15 central channels,S002,0,0,22.0
+1,Temporal CNN,15 central channels,S002,1,1,22.0
+1,Temporal CNN,15 central channels,S002,1,0,22.0
+1,Temporal CNN,15 central channels,S002,0,0,22.0
+1,Temporal CNN,15 central channels,S002,1,0,22.0
+1,Temporal CNN,15 central channels,S002,0,0,22.0
+1,Temporal CNN,15 central channels,S002,0,0,22.0
+1,Temporal CNN,15 central channels,S002,1,1,22.0
+1,Temporal CNN,15 central channels,S002,0,0,22.0
+1,Temporal CNN,15 central channels,S002,1,0,22.0
+1,Temporal CNN,15 central channels,S002,0,0,22.0
+1,Temporal CNN,15 central channels,S002,1,0,22.0
+1,Temporal CNN,15 central channels,S002,0,0,22.0
+1,Temporal CNN,15 central channels,S002,1,0,22.0
+1,Temporal CNN,15 central channels,S002,0,0,22.0
+1,Temporal CNN,15 central channels,S002,1,0,22.0
+1,Temporal CNN,15 central channels,S002,0,0,22.0
+1,Temporal CNN,15 central channels,S002,0,0,22.0
+1,Temporal CNN,15 central channels,S002,1,0,22.0
+1,Temporal CNN,15 central channels,S002,0,0,22.0
+1,Temporal CNN,15 central channels,S002,1,0,22.0
+1,Temporal CNN,15 central channels,S002,0,0,22.0
+1,Temporal CNN,15 central channels,S002,1,0,22.0
+1,Temporal CNN,15 central channels,S002,1,0,22.0
+1,Temporal CNN,15 central channels,S002,0,0,22.0
+1,Temporal CNN,15 central channels,S002,1,0,22.0
+1,Temporal CNN,15 central channels,S003,1,0,22.0
+1,Temporal CNN,15 central channels,S003,0,0,22.0
+1,Temporal CNN,15 central channels,S003,1,0,22.0
+1,Temporal CNN,15 central channels,S003,0,0,22.0
+1,Temporal CNN,15 central channels,S003,0,0,22.0
+1,Temporal CNN,15 central channels,S003,1,1,22.0
+1,Temporal CNN,15 central channels,S003,1,0,22.0
+1,Temporal CNN,15 central channels,S003,0,0,22.0
+1,Temporal CNN,15 central channels,S003,0,0,22.0
+1,Temporal CNN,15 central channels,S003,1,0,22.0
+1,Temporal CNN,15 central channels,S003,0,1,22.0
+1,Temporal CNN,15 central channels,S003,1,0,22.0
+1,Temporal CNN,15 central channels,S003,1,0,22.0
+1,Temporal CNN,15 central channels,S003,0,1,22.0
+1,Temporal CNN,15 central channels,S003,1,1,22.0
+1,Temporal CNN,15 central channels,S003,0,1,22.0
+1,Temporal CNN,15 central channels,S003,1,0,22.0
+1,Temporal CNN,15 central channels,S003,0,0,22.0
+1,Temporal CNN,15 central channels,S003,1,0,22.0
+1,Temporal CNN,15 central channels,S003,0,0,22.0
+1,Temporal CNN,15 central channels,S003,1,0,22.0
+1,Temporal CNN,15 central channels,S003,1,1,22.0
+1,Temporal CNN,15 central channels,S003,0,0,22.0
+1,Temporal CNN,15 central channels,S003,0,0,22.0
+1,Temporal CNN,15 central channels,S003,1,0,22.0
+1,Temporal CNN,15 central channels,S003,1,1,22.0
+1,Temporal CNN,15 central channels,S003,0,0,22.0
+1,Temporal CNN,15 central channels,S003,1,0,22.0
+1,Temporal CNN,15 central channels,S003,0,0,22.0
+1,Temporal CNN,15 central channels,S003,0,0,22.0
+1,Temporal CNN,15 central channels,S004,1,0,22.0
+1,Temporal CNN,15 central channels,S004,0,0,22.0
+1,Temporal CNN,15 central channels,S004,1,0,22.0
+1,Temporal CNN,15 central channels,S004,0,0,22.0
+1,Temporal CNN,15 central channels,S004,0,0,22.0
+1,Temporal CNN,15 central channels,S004,1,0,22.0
+1,Temporal CNN,15 central channels,S004,0,0,22.0
+1,Temporal CNN,15 central channels,S004,1,0,22.0
+1,Temporal CNN,15 central channels,S004,1,0,22.0
+1,Temporal CNN,15 central channels,S004,0,0,22.0
+1,Temporal CNN,15 central channels,S004,1,0,22.0
+1,Temporal CNN,15 central channels,S004,0,0,22.0
+1,Temporal CNN,15 central channels,S004,1,0,22.0
+1,Temporal CNN,15 central channels,S004,0,0,22.0
+1,Temporal CNN,15 central channels,S004,1,0,22.0
+1,Temporal CNN,15 central channels,S004,1,0,22.0
+1,Temporal CNN,15 central channels,S004,0,0,22.0
+1,Temporal CNN,15 central channels,S004,0,0,22.0
+1,Temporal CNN,15 central channels,S004,1,1,22.0
+1,Temporal CNN,15 central channels,S004,0,0,22.0
+1,Temporal CNN,15 central channels,S004,1,0,22.0
+1,Temporal CNN,15 central channels,S004,1,1,22.0
+1,Temporal CNN,15 central channels,S004,0,0,22.0
+1,Temporal CNN,15 central channels,S004,1,0,22.0
+1,Temporal CNN,15 central channels,S004,0,0,22.0
+1,Temporal CNN,15 central channels,S004,0,0,22.0
+1,Temporal CNN,15 central channels,S004,1,0,22.0
+1,Temporal CNN,15 central channels,S004,1,0,22.0
+1,Temporal CNN,15 central channels,S004,0,0,22.0
+1,Temporal CNN,15 central channels,S004,1,0,22.0
+1,LSTM,15 central channels,S001,1,1,43.0
+1,LSTM,15 central channels,S001,0,0,43.0
+1,LSTM,15 central channels,S001,0,0,43.0
+1,LSTM,15 central channels,S001,1,0,43.0
+1,LSTM,15 central channels,S001,1,0,43.0
+1,LSTM,15 central channels,S001,0,0,43.0
+1,LSTM,15 central channels,S001,0,0,43.0
+1,LSTM,15 central channels,S001,1,0,43.0
+1,LSTM,15 central channels,S001,0,0,43.0
+1,LSTM,15 central channels,S001,1,0,43.0
+1,LSTM,15 central channels,S001,1,0,43.0
+1,LSTM,15 central channels,S001,0,0,43.0
+1,LSTM,15 central channels,S001,0,0,43.0
+1,LSTM,15 central channels,S001,1,0,43.0
+1,LSTM,15 central channels,S001,0,1,43.0
+1,LSTM,15 central channels,S001,0,0,43.0
+1,LSTM,15 central channels,S001,1,1,43.0
+1,LSTM,15 central channels,S001,0,0,43.0
+1,LSTM,15 central channels,S001,1,1,43.0
+1,LSTM,15 central channels,S001,0,1,43.0
+1,LSTM,15 central channels,S001,1,0,43.0
+1,LSTM,15 central channels,S001,1,0,43.0
+1,LSTM,15 central channels,S001,0,0,43.0
+1,LSTM,15 central channels,S001,0,0,43.0
+1,LSTM,15 central channels,S001,1,0,43.0
+1,LSTM,15 central channels,S001,1,0,43.0
+1,LSTM,15 central channels,S001,0,0,43.0
+1,LSTM,15 central channels,S001,1,0,43.0
+1,LSTM,15 central channels,S001,0,0,43.0
+1,LSTM,15 central channels,S001,0,0,43.0
+1,LSTM,15 central channels,S002,0,0,43.0
+1,LSTM,15 central channels,S002,1,0,43.0
+1,LSTM,15 central channels,S002,1,0,43.0
+1,LSTM,15 central channels,S002,0,0,43.0
+1,LSTM,15 central channels,S002,0,0,43.0
+1,LSTM,15 central channels,S002,1,1,43.0
+1,LSTM,15 central channels,S002,1,0,43.0
+1,LSTM,15 central channels,S002,0,0,43.0
+1,LSTM,15 central channels,S002,1,0,43.0
+1,LSTM,15 central channels,S002,0,0,43.0
+1,LSTM,15 central channels,S002,0,0,43.0
+1,LSTM,15 central channels,S002,1,1,43.0
+1,LSTM,15 central channels,S002,0,0,43.0
+1,LSTM,15 central channels,S002,1,0,43.0
+1,LSTM,15 central channels,S002,0,0,43.0
+1,LSTM,15 central channels,S002,1,0,43.0
+1,LSTM,15 central channels,S002,0,0,43.0
+1,LSTM,15 central channels,S002,1,0,43.0
+1,LSTM,15 central channels,S002,0,0,43.0
+1,LSTM,15 central channels,S002,1,1,43.0
+1,LSTM,15 central channels,S002,0,0,43.0
+1,LSTM,15 central channels,S002,0,0,43.0
+1,LSTM,15 central channels,S002,1,0,43.0
+1,LSTM,15 central channels,S002,0,0,43.0
+1,LSTM,15 central channels,S002,1,0,43.0
+1,LSTM,15 central channels,S002,0,0,43.0
+1,LSTM,15 central channels,S002,1,0,43.0
+1,LSTM,15 central channels,S002,1,0,43.0
+1,LSTM,15 central channels,S002,0,0,43.0
+1,LSTM,15 central channels,S002,1,0,43.0
+1,LSTM,15 central channels,S003,1,1,43.0
+1,LSTM,15 central channels,S003,0,1,43.0
+1,LSTM,15 central channels,S003,1,0,43.0
+1,LSTM,15 central channels,S003,0,1,43.0
+1,LSTM,15 central channels,S003,0,0,43.0
+1,LSTM,15 central channels,S003,1,1,43.0
+1,LSTM,15 central channels,S003,1,0,43.0
+1,LSTM,15 central channels,S003,0,0,43.0
+1,LSTM,15 central channels,S003,0,0,43.0
+1,LSTM,15 central channels,S003,1,1,43.0
+1,LSTM,15 central channels,S003,0,0,43.0
+1,LSTM,15 central channels,S003,1,0,43.0
+1,LSTM,15 central channels,S003,1,0,43.0
+1,LSTM,15 central channels,S003,0,1,43.0
+1,LSTM,15 central channels,S003,1,1,43.0
+1,LSTM,15 central channels,S003,0,0,43.0
+1,LSTM,15 central channels,S003,1,0,43.0
+1,LSTM,15 central channels,S003,0,0,43.0
+1,LSTM,15 central channels,S003,1,1,43.0
+1,LSTM,15 central channels,S003,0,0,43.0
+1,LSTM,15 central channels,S003,1,0,43.0
+1,LSTM,15 central channels,S003,1,1,43.0
+1,LSTM,15 central channels,S003,0,0,43.0
+1,LSTM,15 central channels,S003,0,0,43.0
+1,LSTM,15 central channels,S003,1,1,43.0
+1,LSTM,15 central channels,S003,1,1,43.0
+1,LSTM,15 central channels,S003,0,0,43.0
+1,LSTM,15 central channels,S003,1,0,43.0
+1,LSTM,15 central channels,S003,0,0,43.0
+1,LSTM,15 central channels,S003,0,1,43.0
+1,LSTM,15 central channels,S004,1,1,43.0
+1,LSTM,15 central channels,S004,0,0,43.0
+1,LSTM,15 central channels,S004,1,1,43.0
+1,LSTM,15 central channels,S004,0,1,43.0
+1,LSTM,15 central channels,S004,0,1,43.0
+1,LSTM,15 central channels,S004,1,0,43.0
+1,LSTM,15 central channels,S004,0,0,43.0
+1,LSTM,15 central channels,S004,1,0,43.0
+1,LSTM,15 central channels,S004,1,0,43.0
+1,LSTM,15 central channels,S004,0,0,43.0
+1,LSTM,15 central channels,S004,1,0,43.0
+1,LSTM,15 central channels,S004,0,0,43.0
+1,LSTM,15 central channels,S004,1,0,43.0
+1,LSTM,15 central channels,S004,0,0,43.0
+1,LSTM,15 central channels,S004,1,1,43.0
+1,LSTM,15 central channels,S004,1,1,43.0
+1,LSTM,15 central channels,S004,0,1,43.0
+1,LSTM,15 central channels,S004,0,1,43.0
+1,LSTM,15 central channels,S004,1,1,43.0
+1,LSTM,15 central channels,S004,0,0,43.0
+1,LSTM,15 central channels,S004,1,0,43.0
+1,LSTM,15 central channels,S004,1,0,43.0
+1,LSTM,15 central channels,S004,0,0,43.0
+1,LSTM,15 central channels,S004,1,0,43.0
+1,LSTM,15 central channels,S004,0,0,43.0
+1,LSTM,15 central channels,S004,0,0,43.0
+1,LSTM,15 central channels,S004,1,1,43.0
+1,LSTM,15 central channels,S004,1,0,43.0
+1,LSTM,15 central channels,S004,0,0,43.0
+1,LSTM,15 central channels,S004,1,0,43.0
+2,CSP + LDA,64 channels,S005,0,0,
+2,CSP + LDA,64 channels,S005,1,0,
+2,CSP + LDA,64 channels,S005,1,0,
+2,CSP + LDA,64 channels,S005,0,0,
+2,CSP + LDA,64 channels,S005,1,0,
+2,CSP + LDA,64 channels,S005,0,0,
+2,CSP + LDA,64 channels,S005,1,0,
+2,CSP + LDA,64 channels,S005,0,0,
+2,CSP + LDA,64 channels,S005,1,0,
+2,CSP + LDA,64 channels,S005,0,0,
+2,CSP + LDA,64 channels,S005,0,0,
+2,CSP + LDA,64 channels,S005,1,0,
+2,CSP + LDA,64 channels,S005,0,0,
+2,CSP + LDA,64 channels,S005,1,0,
+2,CSP + LDA,64 channels,S005,1,0,
+2,CSP + LDA,64 channels,S005,1,0,
+2,CSP + LDA,64 channels,S005,0,0,
+2,CSP + LDA,64 channels,S005,0,0,
+2,CSP + LDA,64 channels,S005,1,0,
+2,CSP + LDA,64 channels,S005,0,0,
+2,CSP + LDA,64 channels,S005,1,0,
+2,CSP + LDA,64 channels,S005,1,0,
+2,CSP + LDA,64 channels,S005,0,0,
+2,CSP + LDA,64 channels,S005,1,0,
+2,CSP + LDA,64 channels,S005,0,0,
+2,CSP + LDA,64 channels,S005,1,0,
+2,CSP + LDA,64 channels,S005,0,0,
+2,CSP + LDA,64 channels,S005,0,0,
+2,CSP + LDA,64 channels,S005,1,0,
+2,CSP + LDA,64 channels,S005,0,0,
+2,CSP + LDA,64 channels,S006,1,1,
+2,CSP + LDA,64 channels,S006,0,0,
+2,CSP + LDA,64 channels,S006,0,1,
+2,CSP + LDA,64 channels,S006,1,1,
+2,CSP + LDA,64 channels,S006,0,1,
+2,CSP + LDA,64 channels,S006,1,1,
+2,CSP + LDA,64 channels,S006,0,1,
+2,CSP + LDA,64 channels,S006,1,0,
+2,CSP + LDA,64 channels,S006,1,0,
+2,CSP + LDA,64 channels,S006,0,0,
+2,CSP + LDA,64 channels,S006,0,0,
+2,CSP + LDA,64 channels,S006,1,0,
+2,CSP + LDA,64 channels,S006,1,1,
+2,CSP + LDA,64 channels,S006,0,0,
+2,CSP + LDA,64 channels,S006,0,0,
+2,CSP + LDA,64 channels,S006,0,1,
+2,CSP + LDA,64 channels,S006,1,0,
+2,CSP + LDA,64 channels,S006,0,0,
+2,CSP + LDA,64 channels,S006,1,0,
+2,CSP + LDA,64 channels,S006,0,0,
+2,CSP + LDA,64 channels,S006,1,0,
+2,CSP + LDA,64 channels,S006,0,0,
+2,CSP + LDA,64 channels,S006,1,0,
+2,CSP + LDA,64 channels,S006,0,0,
+2,CSP + LDA,64 channels,S006,1,0,
+2,CSP + LDA,64 channels,S006,1,0,
+2,CSP + LDA,64 channels,S006,0,0,
+2,CSP + LDA,64 channels,S006,1,0,
+2,CSP + LDA,64 channels,S006,0,0,
+2,CSP + LDA,64 channels,S006,1,0,
+2,CSP + LDA,64 channels,S007,1,1,
+2,CSP + LDA,64 channels,S007,0,1,
+2,CSP + LDA,64 channels,S007,1,1,
+2,CSP + LDA,64 channels,S007,0,1,
+2,CSP + LDA,64 channels,S007,0,1,
+2,CSP + LDA,64 channels,S007,1,1,
+2,CSP + LDA,64 channels,S007,0,1,
+2,CSP + LDA,64 channels,S007,1,1,
+2,CSP + LDA,64 channels,S007,0,1,
+2,CSP + LDA,64 channels,S007,1,0,
+2,CSP + LDA,64 channels,S007,0,1,
+2,CSP + LDA,64 channels,S007,1,0,
+2,CSP + LDA,64 channels,S007,1,0,
+2,CSP + LDA,64 channels,S007,0,1,
+2,CSP + LDA,64 channels,S007,1,1,
+2,CSP + LDA,64 channels,S007,1,1,
+2,CSP + LDA,64 channels,S007,0,1,
+2,CSP + LDA,64 channels,S007,1,1,
+2,CSP + LDA,64 channels,S007,0,1,
+2,CSP + LDA,64 channels,S007,1,1,
+2,CSP + LDA,64 channels,S007,0,1,
+2,CSP + LDA,64 channels,S007,1,1,
+2,CSP + LDA,64 channels,S007,0,1,
+2,CSP + LDA,64 channels,S007,1,1,
+2,CSP + LDA,64 channels,S007,0,1,
+2,CSP + LDA,64 channels,S007,1,1,
+2,CSP + LDA,64 channels,S007,0,1,
+2,CSP + LDA,64 channels,S007,1,1,
+2,CSP + LDA,64 channels,S007,0,1,
+2,CSP + LDA,64 channels,S007,0,1,
+2,CSP + LDA,64 channels,S008,0,1,
+2,CSP + LDA,64 channels,S008,1,0,
+2,CSP + LDA,64 channels,S008,0,0,
+2,CSP + LDA,64 channels,S008,1,0,
+2,CSP + LDA,64 channels,S008,1,0,
+2,CSP + LDA,64 channels,S008,0,1,
+2,CSP + LDA,64 channels,S008,0,0,
+2,CSP + LDA,64 channels,S008,1,0,
+2,CSP + LDA,64 channels,S008,1,0,
+2,CSP + LDA,64 channels,S008,0,0,
+2,CSP + LDA,64 channels,S008,0,0,
+2,CSP + LDA,64 channels,S008,1,0,
+2,CSP + LDA,64 channels,S008,1,0,
+2,CSP + LDA,64 channels,S008,0,0,
+2,CSP + LDA,64 channels,S008,1,0,
+2,CSP + LDA,64 channels,S008,0,0,
+2,CSP + LDA,64 channels,S008,1,0,
+2,CSP + LDA,64 channels,S008,0,0,
+2,CSP + LDA,64 channels,S008,1,0,
+2,CSP + LDA,64 channels,S008,0,1,
+2,CSP + LDA,64 channels,S008,1,0,
+2,CSP + LDA,64 channels,S008,1,0,
+2,CSP + LDA,64 channels,S008,0,0,
+2,CSP + LDA,64 channels,S008,0,0,
+2,CSP + LDA,64 channels,S008,1,1,
+2,CSP + LDA,64 channels,S008,1,0,
+2,CSP + LDA,64 channels,S008,0,0,
+2,CSP + LDA,64 channels,S008,0,0,
+2,CSP + LDA,64 channels,S008,1,0,
+2,CSP + LDA,64 channels,S008,1,0,
+2,Temporal CNN,64 channels,S005,0,0,6.0
+2,Temporal CNN,64 channels,S005,1,0,6.0
+2,Temporal CNN,64 channels,S005,1,1,6.0
+2,Temporal CNN,64 channels,S005,0,0,6.0
+2,Temporal CNN,64 channels,S005,1,0,6.0
+2,Temporal CNN,64 channels,S005,0,0,6.0
+2,Temporal CNN,64 channels,S005,1,0,6.0
+2,Temporal CNN,64 channels,S005,0,0,6.0
+2,Temporal CNN,64 channels,S005,1,0,6.0
+2,Temporal CNN,64 channels,S005,0,1,6.0
+2,Temporal CNN,64 channels,S005,0,0,6.0
+2,Temporal CNN,64 channels,S005,1,0,6.0
+2,Temporal CNN,64 channels,S005,0,0,6.0
+2,Temporal CNN,64 channels,S005,1,0,6.0
+2,Temporal CNN,64 channels,S005,1,0,6.0
+2,Temporal CNN,64 channels,S005,1,0,6.0
+2,Temporal CNN,64 channels,S005,0,1,6.0
+2,Temporal CNN,64 channels,S005,0,1,6.0
+2,Temporal CNN,64 channels,S005,1,1,6.0
+2,Temporal CNN,64 channels,S005,0,0,6.0
+2,Temporal CNN,64 channels,S005,1,0,6.0
+2,Temporal CNN,64 channels,S005,1,0,6.0
+2,Temporal CNN,64 channels,S005,0,1,6.0
+2,Temporal CNN,64 channels,S005,1,1,6.0
+2,Temporal CNN,64 channels,S005,0,1,6.0
+2,Temporal CNN,64 channels,S005,1,0,6.0
+2,Temporal CNN,64 channels,S005,0,0,6.0
+2,Temporal CNN,64 channels,S005,0,0,6.0
+2,Temporal CNN,64 channels,S005,1,0,6.0
+2,Temporal CNN,64 channels,S005,0,0,6.0
+2,Temporal CNN,64 channels,S006,1,0,6.0
+2,Temporal CNN,64 channels,S006,0,0,6.0
+2,Temporal CNN,64 channels,S006,0,0,6.0
+2,Temporal CNN,64 channels,S006,1,1,6.0
+2,Temporal CNN,64 channels,S006,0,0,6.0
+2,Temporal CNN,64 channels,S006,1,0,6.0
+2,Temporal CNN,64 channels,S006,0,0,6.0
+2,Temporal CNN,64 channels,S006,1,1,6.0
+2,Temporal CNN,64 channels,S006,1,1,6.0
+2,Temporal CNN,64 channels,S006,0,0,6.0
+2,Temporal CNN,64 channels,S006,0,1,6.0
+2,Temporal CNN,64 channels,S006,1,0,6.0
+2,Temporal CNN,64 channels,S006,1,0,6.0
+2,Temporal CNN,64 channels,S006,0,1,6.0
+2,Temporal CNN,64 channels,S006,0,0,6.0
+2,Temporal CNN,64 channels,S006,0,0,6.0
+2,Temporal CNN,64 channels,S006,1,0,6.0
+2,Temporal CNN,64 channels,S006,0,0,6.0
+2,Temporal CNN,64 channels,S006,1,0,6.0
+2,Temporal CNN,64 channels,S006,0,0,6.0
+2,Temporal CNN,64 channels,S006,1,0,6.0
+2,Temporal CNN,64 channels,S006,0,0,6.0
+2,Temporal CNN,64 channels,S006,1,0,6.0
+2,Temporal CNN,64 channels,S006,0,0,6.0
+2,Temporal CNN,64 channels,S006,1,0,6.0
+2,Temporal CNN,64 channels,S006,1,0,6.0
+2,Temporal CNN,64 channels,S006,0,0,6.0
+2,Temporal CNN,64 channels,S006,1,0,6.0
+2,Temporal CNN,64 channels,S006,0,0,6.0
+2,Temporal CNN,64 channels,S006,1,0,6.0
+2,Temporal CNN,64 channels,S007,1,1,6.0
+2,Temporal CNN,64 channels,S007,0,1,6.0
+2,Temporal CNN,64 channels,S007,1,1,6.0
+2,Temporal CNN,64 channels,S007,0,1,6.0
+2,Temporal CNN,64 channels,S007,0,0,6.0
+2,Temporal CNN,64 channels,S007,1,1,6.0
+2,Temporal CNN,64 channels,S007,0,1,6.0
+2,Temporal CNN,64 channels,S007,1,0,6.0
+2,Temporal CNN,64 channels,S007,0,1,6.0
+2,Temporal CNN,64 channels,S007,1,1,6.0
+2,Temporal CNN,64 channels,S007,0,1,6.0
+2,Temporal CNN,64 channels,S007,1,1,6.0
+2,Temporal CNN,64 channels,S007,1,0,6.0
+2,Temporal CNN,64 channels,S007,0,1,6.0
+2,Temporal CNN,64 channels,S007,1,1,6.0
+2,Temporal CNN,64 channels,S007,1,1,6.0
+2,Temporal CNN,64 channels,S007,0,1,6.0
+2,Temporal CNN,64 channels,S007,1,0,6.0
+2,Temporal CNN,64 channels,S007,0,0,6.0
+2,Temporal CNN,64 channels,S007,1,1,6.0
+2,Temporal CNN,64 channels,S007,0,1,6.0
+2,Temporal CNN,64 channels,S007,1,1,6.0
+2,Temporal CNN,64 channels,S007,0,1,6.0
+2,Temporal CNN,64 channels,S007,1,1,6.0
+2,Temporal CNN,64 channels,S007,0,1,6.0
+2,Temporal CNN,64 channels,S007,1,1,6.0
+2,Temporal CNN,64 channels,S007,0,1,6.0
+2,Temporal CNN,64 channels,S007,1,1,6.0
+2,Temporal CNN,64 channels,S007,0,1,6.0
+2,Temporal CNN,64 channels,S007,0,1,6.0
+2,Temporal CNN,64 channels,S008,0,1,6.0
+2,Temporal CNN,64 channels,S008,1,1,6.0
+2,Temporal CNN,64 channels,S008,0,1,6.0
+2,Temporal CNN,64 channels,S008,1,1,6.0
+2,Temporal CNN,64 channels,S008,1,1,6.0
+2,Temporal CNN,64 channels,S008,0,0,6.0
+2,Temporal CNN,64 channels,S008,0,1,6.0
+2,Temporal CNN,64 channels,S008,1,1,6.0
+2,Temporal CNN,64 channels,S008,1,1,6.0
+2,Temporal CNN,64 channels,S008,0,1,6.0
+2,Temporal CNN,64 channels,S008,0,1,6.0
+2,Temporal CNN,64 channels,S008,1,1,6.0
+2,Temporal CNN,64 channels,S008,1,1,6.0
+2,Temporal CNN,64 channels,S008,0,1,6.0
+2,Temporal CNN,64 channels,S008,1,1,6.0
+2,Temporal CNN,64 channels,S008,0,1,6.0
+2,Temporal CNN,64 channels,S008,1,1,6.0
+2,Temporal CNN,64 channels,S008,0,1,6.0
+2,Temporal CNN,64 channels,S008,1,1,6.0
+2,Temporal CNN,64 channels,S008,0,1,6.0
+2,Temporal CNN,64 channels,S008,1,1,6.0
+2,Temporal CNN,64 channels,S008,1,1,6.0
+2,Temporal CNN,64 channels,S008,0,1,6.0
+2,Temporal CNN,64 channels,S008,0,1,6.0
+2,Temporal CNN,64 channels,S008,1,1,6.0
+2,Temporal CNN,64 channels,S008,1,1,6.0
+2,Temporal CNN,64 channels,S008,0,1,6.0
+2,Temporal CNN,64 channels,S008,0,1,6.0
+2,Temporal CNN,64 channels,S008,1,1,6.0
+2,Temporal CNN,64 channels,S008,1,1,6.0
+2,LSTM,64 channels,S005,0,0,29.0
+2,LSTM,64 channels,S005,1,0,29.0
+2,LSTM,64 channels,S005,1,0,29.0
+2,LSTM,64 channels,S005,0,0,29.0
+2,LSTM,64 channels,S005,1,0,29.0
+2,LSTM,64 channels,S005,0,0,29.0
+2,LSTM,64 channels,S005,1,0,29.0
+2,LSTM,64 channels,S005,0,0,29.0
+2,LSTM,64 channels,S005,1,0,29.0
+2,LSTM,64 channels,S005,0,0,29.0
+2,LSTM,64 channels,S005,0,0,29.0
+2,LSTM,64 channels,S005,1,0,29.0
+2,LSTM,64 channels,S005,0,0,29.0
+2,LSTM,64 channels,S005,1,0,29.0
+2,LSTM,64 channels,S005,1,0,29.0
+2,LSTM,64 channels,S005,1,0,29.0
+2,LSTM,64 channels,S005,0,0,29.0
+2,LSTM,64 channels,S005,0,0,29.0
+2,LSTM,64 channels,S005,1,0,29.0
+2,LSTM,64 channels,S005,0,0,29.0
+2,LSTM,64 channels,S005,1,0,29.0
+2,LSTM,64 channels,S005,1,0,29.0
+2,LSTM,64 channels,S005,0,0,29.0
+2,LSTM,64 channels,S005,1,0,29.0
+2,LSTM,64 channels,S005,0,0,29.0
+2,LSTM,64 channels,S005,1,0,29.0
+2,LSTM,64 channels,S005,0,0,29.0
+2,LSTM,64 channels,S005,0,0,29.0
+2,LSTM,64 channels,S005,1,1,29.0
+2,LSTM,64 channels,S005,0,0,29.0
+2,LSTM,64 channels,S006,1,0,29.0
+2,LSTM,64 channels,S006,0,0,29.0
+2,LSTM,64 channels,S006,0,0,29.0
+2,LSTM,64 channels,S006,1,0,29.0
+2,LSTM,64 channels,S006,0,0,29.0
+2,LSTM,64 channels,S006,1,0,29.0
+2,LSTM,64 channels,S006,0,0,29.0
+2,LSTM,64 channels,S006,1,1,29.0
+2,LSTM,64 channels,S006,1,0,29.0
+2,LSTM,64 channels,S006,0,0,29.0
+2,LSTM,64 channels,S006,0,0,29.0
+2,LSTM,64 channels,S006,1,0,29.0
+2,LSTM,64 channels,S006,1,0,29.0
+2,LSTM,64 channels,S006,0,1,29.0
+2,LSTM,64 channels,S006,0,0,29.0
+2,LSTM,64 channels,S006,0,0,29.0
+2,LSTM,64 channels,S006,1,0,29.0
+2,LSTM,64 channels,S006,0,0,29.0
+2,LSTM,64 channels,S006,1,0,29.0
+2,LSTM,64 channels,S006,0,0,29.0
+2,LSTM,64 channels,S006,1,0,29.0
+2,LSTM,64 channels,S006,0,0,29.0
+2,LSTM,64 channels,S006,1,0,29.0
+2,LSTM,64 channels,S006,0,0,29.0
+2,LSTM,64 channels,S006,1,0,29.0
+2,LSTM,64 channels,S006,1,0,29.0
+2,LSTM,64 channels,S006,0,0,29.0
+2,LSTM,64 channels,S006,1,0,29.0
+2,LSTM,64 channels,S006,0,0,29.0
+2,LSTM,64 channels,S006,1,0,29.0
+2,LSTM,64 channels,S007,1,1,29.0
+2,LSTM,64 channels,S007,0,0,29.0
+2,LSTM,64 channels,S007,1,1,29.0
+2,LSTM,64 channels,S007,0,0,29.0
+2,LSTM,64 channels,S007,0,0,29.0
+2,LSTM,64 channels,S007,1,0,29.0
+2,LSTM,64 channels,S007,0,0,29.0
+2,LSTM,64 channels,S007,1,0,29.0
+2,LSTM,64 channels,S007,0,0,29.0
+2,LSTM,64 channels,S007,1,0,29.0
+2,LSTM,64 channels,S007,0,0,29.0
+2,LSTM,64 channels,S007,1,1,29.0
+2,LSTM,64 channels,S007,1,0,29.0
+2,LSTM,64 channels,S007,0,0,29.0
+2,LSTM,64 channels,S007,1,1,29.0
+2,LSTM,64 channels,S007,1,1,29.0
+2,LSTM,64 channels,S007,0,0,29.0
+2,LSTM,64 channels,S007,1,0,29.0
+2,LSTM,64 channels,S007,0,0,29.0
+2,LSTM,64 channels,S007,1,1,29.0
+2,LSTM,64 channels,S007,0,1,29.0
+2,LSTM,64 channels,S007,1,0,29.0
+2,LSTM,64 channels,S007,0,0,29.0
+2,LSTM,64 channels,S007,1,1,29.0
+2,LSTM,64 channels,S007,0,0,29.0
+2,LSTM,64 channels,S007,1,0,29.0
+2,LSTM,64 channels,S007,0,0,29.0
+2,LSTM,64 channels,S007,1,1,29.0
+2,LSTM,64 channels,S007,0,1,29.0
+2,LSTM,64 channels,S007,0,1,29.0
+2,LSTM,64 channels,S008,0,1,29.0
+2,LSTM,64 channels,S008,1,1,29.0
+2,LSTM,64 channels,S008,0,0,29.0
+2,LSTM,64 channels,S008,1,1,29.0
+2,LSTM,64 channels,S008,1,0,29.0
+2,LSTM,64 channels,S008,0,0,29.0
+2,LSTM,64 channels,S008,0,0,29.0
+2,LSTM,64 channels,S008,1,1,29.0
+2,LSTM,64 channels,S008,1,0,29.0
+2,LSTM,64 channels,S008,0,0,29.0
+2,LSTM,64 channels,S008,0,1,29.0
+2,LSTM,64 channels,S008,1,0,29.0
+2,LSTM,64 channels,S008,1,0,29.0
+2,LSTM,64 channels,S008,0,0,29.0
+2,LSTM,64 channels,S008,1,0,29.0
+2,LSTM,64 channels,S008,0,1,29.0
+2,LSTM,64 channels,S008,1,1,29.0
+2,LSTM,64 channels,S008,0,1,29.0
+2,LSTM,64 channels,S008,1,1,29.0
+2,LSTM,64 channels,S008,0,1,29.0
+2,LSTM,64 channels,S008,1,0,29.0
+2,LSTM,64 channels,S008,1,1,29.0
+2,LSTM,64 channels,S008,0,1,29.0
+2,LSTM,64 channels,S008,0,1,29.0
+2,LSTM,64 channels,S008,1,1,29.0
+2,LSTM,64 channels,S008,1,0,29.0
+2,LSTM,64 channels,S008,0,1,29.0
+2,LSTM,64 channels,S008,0,1,29.0
+2,LSTM,64 channels,S008,1,1,29.0
+2,LSTM,64 channels,S008,1,1,29.0
+2,CSP + LDA,15 central channels,S005,0,1,
+2,CSP + LDA,15 central channels,S005,1,1,
+2,CSP + LDA,15 central channels,S005,1,1,
+2,CSP + LDA,15 central channels,S005,0,1,
+2,CSP + LDA,15 central channels,S005,1,1,
+2,CSP + LDA,15 central channels,S005,0,1,
+2,CSP + LDA,15 central channels,S005,1,1,
+2,CSP + LDA,15 central channels,S005,0,0,
+2,CSP + LDA,15 central channels,S005,1,1,
+2,CSP + LDA,15 central channels,S005,0,1,
+2,CSP + LDA,15 central channels,S005,0,1,
+2,CSP + LDA,15 central channels,S005,1,1,
+2,CSP + LDA,15 central channels,S005,0,1,
+2,CSP + LDA,15 central channels,S005,1,1,
+2,CSP + LDA,15 central channels,S005,1,1,
+2,CSP + LDA,15 central channels,S005,1,1,
+2,CSP + LDA,15 central channels,S005,0,1,
+2,CSP + LDA,15 central channels,S005,0,1,
+2,CSP + LDA,15 central channels,S005,1,1,
+2,CSP + LDA,15 central channels,S005,0,1,
+2,CSP + LDA,15 central channels,S005,1,1,
+2,CSP + LDA,15 central channels,S005,1,1,
+2,CSP + LDA,15 central channels,S005,0,1,
+2,CSP + LDA,15 central channels,S005,1,1,
+2,CSP + LDA,15 central channels,S005,0,0,
+2,CSP + LDA,15 central channels,S005,1,1,
+2,CSP + LDA,15 central channels,S005,0,0,
+2,CSP + LDA,15 central channels,S005,0,1,
+2,CSP + LDA,15 central channels,S005,1,1,
+2,CSP + LDA,15 central channels,S005,0,1,
+2,CSP + LDA,15 central channels,S006,1,0,
+2,CSP + LDA,15 central channels,S006,0,0,
+2,CSP + LDA,15 central channels,S006,0,0,
+2,CSP + LDA,15 central channels,S006,1,0,
+2,CSP + LDA,15 central channels,S006,0,0,
+2,CSP + LDA,15 central channels,S006,1,0,
+2,CSP + LDA,15 central channels,S006,0,0,
+2,CSP + LDA,15 central channels,S006,1,0,
+2,CSP + LDA,15 central channels,S006,1,0,
+2,CSP + LDA,15 central channels,S006,0,0,
+2,CSP + LDA,15 central channels,S006,0,0,
+2,CSP + LDA,15 central channels,S006,1,0,
+2,CSP + LDA,15 central channels,S006,1,0,
+2,CSP + LDA,15 central channels,S006,0,0,
+2,CSP + LDA,15 central channels,S006,0,0,
+2,CSP + LDA,15 central channels,S006,0,0,
+2,CSP + LDA,15 central channels,S006,1,1,
+2,CSP + LDA,15 central channels,S006,0,0,
+2,CSP + LDA,15 central channels,S006,1,0,
+2,CSP + LDA,15 central channels,S006,0,1,
+2,CSP + LDA,15 central channels,S006,1,0,
+2,CSP + LDA,15 central channels,S006,0,0,
+2,CSP + LDA,15 central channels,S006,1,0,
+2,CSP + LDA,15 central channels,S006,0,0,
+2,CSP + LDA,15 central channels,S006,1,1,
+2,CSP + LDA,15 central channels,S006,1,1,
+2,CSP + LDA,15 central channels,S006,0,0,
+2,CSP + LDA,15 central channels,S006,1,0,
+2,CSP + LDA,15 central channels,S006,0,0,
+2,CSP + LDA,15 central channels,S006,1,0,
+2,CSP + LDA,15 central channels,S007,1,0,
+2,CSP + LDA,15 central channels,S007,0,0,
+2,CSP + LDA,15 central channels,S007,1,1,
+2,CSP + LDA,15 central channels,S007,0,0,
+2,CSP + LDA,15 central channels,S007,0,0,
+2,CSP + LDA,15 central channels,S007,1,0,
+2,CSP + LDA,15 central channels,S007,0,0,
+2,CSP + LDA,15 central channels,S007,1,0,
+2,CSP + LDA,15 central channels,S007,0,0,
+2,CSP + LDA,15 central channels,S007,1,1,
+2,CSP + LDA,15 central channels,S007,0,0,
+2,CSP + LDA,15 central channels,S007,1,1,
+2,CSP + LDA,15 central channels,S007,1,0,
+2,CSP + LDA,15 central channels,S007,0,0,
+2,CSP + LDA,15 central channels,S007,1,1,
+2,CSP + LDA,15 central channels,S007,1,1,
+2,CSP + LDA,15 central channels,S007,0,0,
+2,CSP + LDA,15 central channels,S007,1,1,
+2,CSP + LDA,15 central channels,S007,0,0,
+2,CSP + LDA,15 central channels,S007,1,1,
+2,CSP + LDA,15 central channels,S007,0,0,
+2,CSP + LDA,15 central channels,S007,1,1,
+2,CSP + LDA,15 central channels,S007,0,0,
+2,CSP + LDA,15 central channels,S007,1,1,
+2,CSP + LDA,15 central channels,S007,0,0,
+2,CSP + LDA,15 central channels,S007,1,1,
+2,CSP + LDA,15 central channels,S007,0,0,
+2,CSP + LDA,15 central channels,S007,1,1,
+2,CSP + LDA,15 central channels,S007,0,1,
+2,CSP + LDA,15 central channels,S007,0,0,
+2,CSP + LDA,15 central channels,S008,0,0,
+2,CSP + LDA,15 central channels,S008,1,0,
+2,CSP + LDA,15 central channels,S008,0,0,
+2,CSP + LDA,15 central channels,S008,1,0,
+2,CSP + LDA,15 central channels,S008,1,0,
+2,CSP + LDA,15 central channels,S008,0,1,
+2,CSP + LDA,15 central channels,S008,0,0,
+2,CSP + LDA,15 central channels,S008,1,0,
+2,CSP + LDA,15 central channels,S008,1,0,
+2,CSP + LDA,15 central channels,S008,0,0,
+2,CSP + LDA,15 central channels,S008,0,0,
+2,CSP + LDA,15 central channels,S008,1,1,
+2,CSP + LDA,15 central channels,S008,1,0,
+2,CSP + LDA,15 central channels,S008,0,1,
+2,CSP + LDA,15 central channels,S008,1,0,
+2,CSP + LDA,15 central channels,S008,0,1,
+2,CSP + LDA,15 central channels,S008,1,1,
+2,CSP + LDA,15 central channels,S008,0,0,
+2,CSP + LDA,15 central channels,S008,1,1,
+2,CSP + LDA,15 central channels,S008,0,1,
+2,CSP + LDA,15 central channels,S008,1,1,
+2,CSP + LDA,15 central channels,S008,1,1,
+2,CSP + LDA,15 central channels,S008,0,1,
+2,CSP + LDA,15 central channels,S008,0,1,
+2,CSP + LDA,15 central channels,S008,1,0,
+2,CSP + LDA,15 central channels,S008,1,0,
+2,CSP + LDA,15 central channels,S008,0,1,
+2,CSP + LDA,15 central channels,S008,0,1,
+2,CSP + LDA,15 central channels,S008,1,1,
+2,CSP + LDA,15 central channels,S008,1,1,
+2,Temporal CNN,15 central channels,S005,0,1,10.0
+2,Temporal CNN,15 central channels,S005,1,0,10.0
+2,Temporal CNN,15 central channels,S005,1,0,10.0
+2,Temporal CNN,15 central channels,S005,0,1,10.0
+2,Temporal CNN,15 central channels,S005,1,1,10.0
+2,Temporal CNN,15 central channels,S005,0,1,10.0
+2,Temporal CNN,15 central channels,S005,1,1,10.0
+2,Temporal CNN,15 central channels,S005,0,1,10.0
+2,Temporal CNN,15 central channels,S005,1,1,10.0
+2,Temporal CNN,15 central channels,S005,0,0,10.0
+2,Temporal CNN,15 central channels,S005,0,1,10.0
+2,Temporal CNN,15 central channels,S005,1,1,10.0
+2,Temporal CNN,15 central channels,S005,0,0,10.0
+2,Temporal CNN,15 central channels,S005,1,1,10.0
+2,Temporal CNN,15 central channels,S005,1,0,10.0
+2,Temporal CNN,15 central channels,S005,1,1,10.0
+2,Temporal CNN,15 central channels,S005,0,0,10.0
+2,Temporal CNN,15 central channels,S005,0,1,10.0
+2,Temporal CNN,15 central channels,S005,1,1,10.0
+2,Temporal CNN,15 central channels,S005,0,1,10.0
+2,Temporal CNN,15 central channels,S005,1,0,10.0
+2,Temporal CNN,15 central channels,S005,1,1,10.0
+2,Temporal CNN,15 central channels,S005,0,0,10.0
+2,Temporal CNN,15 central channels,S005,1,1,10.0
+2,Temporal CNN,15 central channels,S005,0,0,10.0
+2,Temporal CNN,15 central channels,S005,1,0,10.0
+2,Temporal CNN,15 central channels,S005,0,1,10.0
+2,Temporal CNN,15 central channels,S005,0,1,10.0
+2,Temporal CNN,15 central channels,S005,1,1,10.0
+2,Temporal CNN,15 central channels,S005,0,0,10.0
+2,Temporal CNN,15 central channels,S006,1,1,10.0
+2,Temporal CNN,15 central channels,S006,0,0,10.0
+2,Temporal CNN,15 central channels,S006,0,0,10.0
+2,Temporal CNN,15 central channels,S006,1,0,10.0
+2,Temporal CNN,15 central channels,S006,0,0,10.0
+2,Temporal CNN,15 central channels,S006,1,1,10.0
+2,Temporal CNN,15 central channels,S006,0,0,10.0
+2,Temporal CNN,15 central channels,S006,1,0,10.0
+2,Temporal CNN,15 central channels,S006,1,1,10.0
+2,Temporal CNN,15 central channels,S006,0,0,10.0
+2,Temporal CNN,15 central channels,S006,0,0,10.0
+2,Temporal CNN,15 central channels,S006,1,0,10.0
+2,Temporal CNN,15 central channels,S006,1,1,10.0
+2,Temporal CNN,15 central channels,S006,0,0,10.0
+2,Temporal CNN,15 central channels,S006,0,0,10.0
+2,Temporal CNN,15 central channels,S006,0,1,10.0
+2,Temporal CNN,15 central channels,S006,1,0,10.0
+2,Temporal CNN,15 central channels,S006,0,0,10.0
+2,Temporal CNN,15 central channels,S006,1,0,10.0
+2,Temporal CNN,15 central channels,S006,0,0,10.0
+2,Temporal CNN,15 central channels,S006,1,0,10.0
+2,Temporal CNN,15 central channels,S006,0,0,10.0
+2,Temporal CNN,15 central channels,S006,1,0,10.0
+2,Temporal CNN,15 central channels,S006,0,0,10.0
+2,Temporal CNN,15 central channels,S006,1,0,10.0
+2,Temporal CNN,15 central channels,S006,1,0,10.0
+2,Temporal CNN,15 central channels,S006,0,0,10.0
+2,Temporal CNN,15 central channels,S006,1,0,10.0
+2,Temporal CNN,15 central channels,S006,0,0,10.0
+2,Temporal CNN,15 central channels,S006,1,0,10.0
+2,Temporal CNN,15 central channels,S007,1,0,10.0
+2,Temporal CNN,15 central channels,S007,0,1,10.0
+2,Temporal CNN,15 central channels,S007,1,1,10.0
+2,Temporal CNN,15 central channels,S007,0,0,10.0
+2,Temporal CNN,15 central channels,S007,0,0,10.0
+2,Temporal CNN,15 central channels,S007,1,0,10.0
+2,Temporal CNN,15 central channels,S007,0,0,10.0
+2,Temporal CNN,15 central channels,S007,1,0,10.0
+2,Temporal CNN,15 central channels,S007,0,1,10.0
+2,Temporal CNN,15 central channels,S007,1,0,10.0
+2,Temporal CNN,15 central channels,S007,0,0,10.0
+2,Temporal CNN,15 central channels,S007,1,0,10.0
+2,Temporal CNN,15 central channels,S007,1,0,10.0
+2,Temporal CNN,15 central channels,S007,0,1,10.0
+2,Temporal CNN,15 central channels,S007,1,1,10.0
+2,Temporal CNN,15 central channels,S007,1,1,10.0
+2,Temporal CNN,15 central channels,S007,0,0,10.0
+2,Temporal CNN,15 central channels,S007,1,0,10.0
+2,Temporal CNN,15 central channels,S007,0,0,10.0
+2,Temporal CNN,15 central channels,S007,1,1,10.0
+2,Temporal CNN,15 central channels,S007,0,0,10.0
+2,Temporal CNN,15 central channels,S007,1,1,10.0
+2,Temporal CNN,15 central channels,S007,0,0,10.0
+2,Temporal CNN,15 central channels,S007,1,1,10.0
+2,Temporal CNN,15 central channels,S007,0,0,10.0
+2,Temporal CNN,15 central channels,S007,1,0,10.0
+2,Temporal CNN,15 central channels,S007,0,0,10.0
+2,Temporal CNN,15 central channels,S007,1,0,10.0
+2,Temporal CNN,15 central channels,S007,0,0,10.0
+2,Temporal CNN,15 central channels,S007,0,0,10.0
+2,Temporal CNN,15 central channels,S008,0,1,10.0
+2,Temporal CNN,15 central channels,S008,1,1,10.0
+2,Temporal CNN,15 central channels,S008,0,0,10.0
+2,Temporal CNN,15 central channels,S008,1,1,10.0
+2,Temporal CNN,15 central channels,S008,1,1,10.0
+2,Temporal CNN,15 central channels,S008,0,1,10.0
+2,Temporal CNN,15 central channels,S008,0,1,10.0
+2,Temporal CNN,15 central channels,S008,1,1,10.0
+2,Temporal CNN,15 central channels,S008,1,1,10.0
+2,Temporal CNN,15 central channels,S008,0,1,10.0
+2,Temporal CNN,15 central channels,S008,0,1,10.0
+2,Temporal CNN,15 central channels,S008,1,1,10.0
+2,Temporal CNN,15 central channels,S008,1,1,10.0
+2,Temporal CNN,15 central channels,S008,0,1,10.0
+2,Temporal CNN,15 central channels,S008,1,1,10.0
+2,Temporal CNN,15 central channels,S008,0,1,10.0
+2,Temporal CNN,15 central channels,S008,1,1,10.0
+2,Temporal CNN,15 central channels,S008,0,1,10.0
+2,Temporal CNN,15 central channels,S008,1,1,10.0
+2,Temporal CNN,15 central channels,S008,0,1,10.0
+2,Temporal CNN,15 central channels,S008,1,1,10.0
+2,Temporal CNN,15 central channels,S008,1,1,10.0
+2,Temporal CNN,15 central channels,S008,0,1,10.0
+2,Temporal CNN,15 central channels,S008,0,1,10.0
+2,Temporal CNN,15 central channels,S008,1,1,10.0
+2,Temporal CNN,15 central channels,S008,1,1,10.0
+2,Temporal CNN,15 central channels,S008,0,1,10.0
+2,Temporal CNN,15 central channels,S008,0,1,10.0
+2,Temporal CNN,15 central channels,S008,1,1,10.0
+2,Temporal CNN,15 central channels,S008,1,1,10.0
+2,LSTM,15 central channels,S005,0,0,50.0
+2,LSTM,15 central channels,S005,1,0,50.0
+2,LSTM,15 central channels,S005,1,0,50.0
+2,LSTM,15 central channels,S005,0,0,50.0
+2,LSTM,15 central channels,S005,1,0,50.0
+2,LSTM,15 central channels,S005,0,0,50.0
+2,LSTM,15 central channels,S005,1,0,50.0
+2,LSTM,15 central channels,S005,0,0,50.0
+2,LSTM,15 central channels,S005,1,0,50.0
+2,LSTM,15 central channels,S005,0,0,50.0
+2,LSTM,15 central channels,S005,0,0,50.0
+2,LSTM,15 central channels,S005,1,0,50.0
+2,LSTM,15 central channels,S005,0,0,50.0
+2,LSTM,15 central channels,S005,1,0,50.0
+2,LSTM,15 central channels,S005,1,0,50.0
+2,LSTM,15 central channels,S005,1,0,50.0
+2,LSTM,15 central channels,S005,0,0,50.0
+2,LSTM,15 central channels,S005,0,0,50.0
+2,LSTM,15 central channels,S005,1,0,50.0
+2,LSTM,15 central channels,S005,0,0,50.0
+2,LSTM,15 central channels,S005,1,0,50.0
+2,LSTM,15 central channels,S005,1,0,50.0
+2,LSTM,15 central channels,S005,0,0,50.0
+2,LSTM,15 central channels,S005,1,0,50.0
+2,LSTM,15 central channels,S005,0,0,50.0
+2,LSTM,15 central channels,S005,1,0,50.0
+2,LSTM,15 central channels,S005,0,0,50.0
+2,LSTM,15 central channels,S005,0,0,50.0
+2,LSTM,15 central channels,S005,1,0,50.0
+2,LSTM,15 central channels,S005,0,0,50.0
+2,LSTM,15 central channels,S006,1,0,50.0
+2,LSTM,15 central channels,S006,0,0,50.0
+2,LSTM,15 central channels,S006,0,0,50.0
+2,LSTM,15 central channels,S006,1,0,50.0
+2,LSTM,15 central channels,S006,0,0,50.0
+2,LSTM,15 central channels,S006,1,0,50.0
+2,LSTM,15 central channels,S006,0,0,50.0
+2,LSTM,15 central channels,S006,1,0,50.0
+2,LSTM,15 central channels,S006,1,0,50.0
+2,LSTM,15 central channels,S006,0,0,50.0
+2,LSTM,15 central channels,S006,0,0,50.0
+2,LSTM,15 central channels,S006,1,0,50.0
+2,LSTM,15 central channels,S006,1,0,50.0
+2,LSTM,15 central channels,S006,0,0,50.0
+2,LSTM,15 central channels,S006,0,0,50.0
+2,LSTM,15 central channels,S006,0,0,50.0
+2,LSTM,15 central channels,S006,1,0,50.0
+2,LSTM,15 central channels,S006,0,0,50.0
+2,LSTM,15 central channels,S006,1,0,50.0
+2,LSTM,15 central channels,S006,0,0,50.0
+2,LSTM,15 central channels,S006,1,0,50.0
+2,LSTM,15 central channels,S006,0,0,50.0
+2,LSTM,15 central channels,S006,1,0,50.0
+2,LSTM,15 central channels,S006,0,0,50.0
+2,LSTM,15 central channels,S006,1,0,50.0
+2,LSTM,15 central channels,S006,1,0,50.0
+2,LSTM,15 central channels,S006,0,0,50.0
+2,LSTM,15 central channels,S006,1,0,50.0
+2,LSTM,15 central channels,S006,0,0,50.0
+2,LSTM,15 central channels,S006,1,0,50.0
+2,LSTM,15 central channels,S007,1,0,50.0
+2,LSTM,15 central channels,S007,0,0,50.0
+2,LSTM,15 central channels,S007,1,0,50.0
+2,LSTM,15 central channels,S007,0,0,50.0
+2,LSTM,15 central channels,S007,0,0,50.0
+2,LSTM,15 central channels,S007,1,0,50.0
+2,LSTM,15 central channels,S007,0,0,50.0
+2,LSTM,15 central channels,S007,1,0,50.0
+2,LSTM,15 central channels,S007,0,0,50.0
+2,LSTM,15 central channels,S007,1,0,50.0
+2,LSTM,15 central channels,S007,0,0,50.0
+2,LSTM,15 central channels,S007,1,0,50.0
+2,LSTM,15 central channels,S007,1,0,50.0
+2,LSTM,15 central channels,S007,0,1,50.0
+2,LSTM,15 central channels,S007,1,1,50.0
+2,LSTM,15 central channels,S007,1,0,50.0
+2,LSTM,15 central channels,S007,0,0,50.0
+2,LSTM,15 central channels,S007,1,0,50.0
+2,LSTM,15 central channels,S007,0,0,50.0
+2,LSTM,15 central channels,S007,1,1,50.0
+2,LSTM,15 central channels,S007,0,0,50.0
+2,LSTM,15 central channels,S007,1,1,50.0
+2,LSTM,15 central channels,S007,0,0,50.0
+2,LSTM,15 central channels,S007,1,1,50.0
+2,LSTM,15 central channels,S007,0,0,50.0
+2,LSTM,15 central channels,S007,1,0,50.0
+2,LSTM,15 central channels,S007,0,0,50.0
+2,LSTM,15 central channels,S007,1,0,50.0
+2,LSTM,15 central channels,S007,0,0,50.0
+2,LSTM,15 central channels,S007,0,0,50.0
+2,LSTM,15 central channels,S008,0,0,50.0
+2,LSTM,15 central channels,S008,1,0,50.0
+2,LSTM,15 central channels,S008,0,0,50.0
+2,LSTM,15 central channels,S008,1,0,50.0
+2,LSTM,15 central channels,S008,1,0,50.0
+2,LSTM,15 central channels,S008,0,0,50.0
+2,LSTM,15 central channels,S008,0,0,50.0
+2,LSTM,15 central channels,S008,1,0,50.0
+2,LSTM,15 central channels,S008,1,0,50.0
+2,LSTM,15 central channels,S008,0,0,50.0
+2,LSTM,15 central channels,S008,0,0,50.0
+2,LSTM,15 central channels,S008,1,0,50.0
+2,LSTM,15 central channels,S008,1,0,50.0
+2,LSTM,15 central channels,S008,0,1,50.0
+2,LSTM,15 central channels,S008,1,0,50.0
+2,LSTM,15 central channels,S008,0,1,50.0
+2,LSTM,15 central channels,S008,1,0,50.0
+2,LSTM,15 central channels,S008,0,0,50.0
+2,LSTM,15 central channels,S008,1,1,50.0
+2,LSTM,15 central channels,S008,0,1,50.0
+2,LSTM,15 central channels,S008,1,0,50.0
+2,LSTM,15 central channels,S008,1,0,50.0
+2,LSTM,15 central channels,S008,0,1,50.0
+2,LSTM,15 central channels,S008,0,1,50.0
+2,LSTM,15 central channels,S008,1,0,50.0
+2,LSTM,15 central channels,S008,1,0,50.0
+2,LSTM,15 central channels,S008,0,1,50.0
+2,LSTM,15 central channels,S008,0,1,50.0
+2,LSTM,15 central channels,S008,1,0,50.0
+2,LSTM,15 central channels,S008,1,0,50.0
+3,CSP + LDA,64 channels,S009,1,0,
+3,CSP + LDA,64 channels,S009,0,0,
+3,CSP + LDA,64 channels,S009,1,0,
+3,CSP + LDA,64 channels,S009,0,0,
+3,CSP + LDA,64 channels,S009,0,0,
+3,CSP + LDA,64 channels,S009,1,0,
+3,CSP + LDA,64 channels,S009,0,0,
+3,CSP + LDA,64 channels,S009,1,0,
+3,CSP + LDA,64 channels,S009,1,0,
+3,CSP + LDA,64 channels,S009,0,0,
+3,CSP + LDA,64 channels,S009,1,0,
+3,CSP + LDA,64 channels,S009,0,0,
+3,CSP + LDA,64 channels,S009,1,0,
+3,CSP + LDA,64 channels,S009,0,0,
+3,CSP + LDA,64 channels,S009,0,0,
+3,CSP + LDA,64 channels,S009,1,0,
+3,CSP + LDA,64 channels,S009,0,0,
+3,CSP + LDA,64 channels,S009,1,0,
+3,CSP + LDA,64 channels,S009,0,0,
+3,CSP + LDA,64 channels,S009,0,0,
+3,CSP + LDA,64 channels,S009,1,0,
+3,CSP + LDA,64 channels,S009,1,0,
+3,CSP + LDA,64 channels,S009,0,0,
+3,CSP + LDA,64 channels,S009,0,0,
+3,CSP + LDA,64 channels,S009,1,0,
+3,CSP + LDA,64 channels,S009,1,0,
+3,CSP + LDA,64 channels,S009,0,0,
+3,CSP + LDA,64 channels,S009,0,0,
+3,CSP + LDA,64 channels,S009,1,0,
+3,CSP + LDA,64 channels,S009,0,0,
+3,CSP + LDA,64 channels,S010,1,0,
+3,CSP + LDA,64 channels,S010,0,0,
+3,CSP + LDA,64 channels,S010,0,0,
+3,CSP + LDA,64 channels,S010,1,0,
+3,CSP + LDA,64 channels,S010,1,0,
+3,CSP + LDA,64 channels,S010,0,0,
+3,CSP + LDA,64 channels,S010,1,0,
+3,CSP + LDA,64 channels,S010,0,0,
+3,CSP + LDA,64 channels,S010,0,0,
+3,CSP + LDA,64 channels,S010,1,0,
+3,CSP + LDA,64 channels,S010,0,0,
+3,CSP + LDA,64 channels,S010,1,0,
+3,CSP + LDA,64 channels,S010,1,0,
+3,CSP + LDA,64 channels,S010,0,1,
+3,CSP + LDA,64 channels,S010,0,0,
+3,CSP + LDA,64 channels,S010,1,0,
+3,CSP + LDA,64 channels,S010,0,0,
+3,CSP + LDA,64 channels,S010,0,0,
+3,CSP + LDA,64 channels,S010,1,0,
+3,CSP + LDA,64 channels,S010,0,0,
+3,CSP + LDA,64 channels,S010,1,1,
+3,CSP + LDA,64 channels,S010,1,0,
+3,CSP + LDA,64 channels,S010,0,0,
+3,CSP + LDA,64 channels,S010,0,0,
+3,CSP + LDA,64 channels,S010,1,0,
+3,CSP + LDA,64 channels,S010,1,0,
+3,CSP + LDA,64 channels,S010,0,0,
+3,CSP + LDA,64 channels,S010,0,0,
+3,CSP + LDA,64 channels,S010,1,0,
+3,CSP + LDA,64 channels,S010,0,0,
+3,CSP + LDA,64 channels,S011,1,1,
+3,CSP + LDA,64 channels,S011,0,1,
+3,CSP + LDA,64 channels,S011,0,1,
+3,CSP + LDA,64 channels,S011,1,1,
+3,CSP + LDA,64 channels,S011,0,0,
+3,CSP + LDA,64 channels,S011,1,1,
+3,CSP + LDA,64 channels,S011,1,1,
+3,CSP + LDA,64 channels,S011,0,1,
+3,CSP + LDA,64 channels,S011,0,0,
+3,CSP + LDA,64 channels,S011,1,1,
+3,CSP + LDA,64 channels,S011,1,0,
+3,CSP + LDA,64 channels,S011,0,1,
+3,CSP + LDA,64 channels,S011,1,1,
+3,CSP + LDA,64 channels,S011,0,1,
+3,CSP + LDA,64 channels,S011,1,1,
+3,CSP + LDA,64 channels,S011,0,1,
+3,CSP + LDA,64 channels,S011,1,1,
+3,CSP + LDA,64 channels,S011,0,1,
+3,CSP + LDA,64 channels,S011,1,1,
+3,CSP + LDA,64 channels,S011,0,1,
+3,CSP + LDA,64 channels,S011,1,1,
+3,CSP + LDA,64 channels,S011,1,1,
+3,CSP + LDA,64 channels,S011,0,1,
+3,CSP + LDA,64 channels,S011,0,0,
+3,CSP + LDA,64 channels,S011,1,1,
+3,CSP + LDA,64 channels,S011,1,1,
+3,CSP + LDA,64 channels,S011,0,1,
+3,CSP + LDA,64 channels,S011,1,1,
+3,CSP + LDA,64 channels,S011,0,0,
+3,CSP + LDA,64 channels,S011,1,1,
+3,CSP + LDA,64 channels,S012,0,0,
+3,CSP + LDA,64 channels,S012,1,0,
+3,CSP + LDA,64 channels,S012,1,0,
+3,CSP + LDA,64 channels,S012,0,0,
+3,CSP + LDA,64 channels,S012,1,0,
+3,CSP + LDA,64 channels,S012,0,0,
+3,CSP + LDA,64 channels,S012,1,0,
+3,CSP + LDA,64 channels,S012,0,0,
+3,CSP + LDA,64 channels,S012,0,0,
+3,CSP + LDA,64 channels,S012,1,0,
+3,CSP + LDA,64 channels,S012,1,0,
+3,CSP + LDA,64 channels,S012,0,0,
+3,CSP + LDA,64 channels,S012,1,0,
+3,CSP + LDA,64 channels,S012,0,0,
+3,CSP + LDA,64 channels,S012,0,0,
+3,CSP + LDA,64 channels,S012,1,0,
+3,CSP + LDA,64 channels,S012,0,0,
+3,CSP + LDA,64 channels,S012,0,0,
+3,CSP + LDA,64 channels,S012,1,0,
+3,CSP + LDA,64 channels,S012,0,0,
+3,CSP + LDA,64 channels,S012,1,0,
+3,CSP + LDA,64 channels,S012,0,0,
+3,CSP + LDA,64 channels,S012,1,0,
+3,CSP + LDA,64 channels,S012,1,0,
+3,CSP + LDA,64 channels,S012,0,0,
+3,CSP + LDA,64 channels,S012,1,0,
+3,CSP + LDA,64 channels,S012,0,0,
+3,CSP + LDA,64 channels,S012,1,0,
+3,CSP + LDA,64 channels,S012,0,0,
+3,CSP + LDA,64 channels,S012,0,1,
+3,Temporal CNN,64 channels,S009,1,0,18.0
+3,Temporal CNN,64 channels,S009,0,1,18.0
+3,Temporal CNN,64 channels,S009,1,0,18.0
+3,Temporal CNN,64 channels,S009,0,1,18.0
+3,Temporal CNN,64 channels,S009,0,0,18.0
+3,Temporal CNN,64 channels,S009,1,0,18.0
+3,Temporal CNN,64 channels,S009,0,0,18.0
+3,Temporal CNN,64 channels,S009,1,0,18.0
+3,Temporal CNN,64 channels,S009,1,1,18.0
+3,Temporal CNN,64 channels,S009,0,0,18.0
+3,Temporal CNN,64 channels,S009,1,0,18.0
+3,Temporal CNN,64 channels,S009,0,1,18.0
+3,Temporal CNN,64 channels,S009,1,1,18.0
+3,Temporal CNN,64 channels,S009,0,0,18.0
+3,Temporal CNN,64 channels,S009,0,0,18.0
+3,Temporal CNN,64 channels,S009,1,1,18.0
+3,Temporal CNN,64 channels,S009,0,1,18.0
+3,Temporal CNN,64 channels,S009,1,0,18.0
+3,Temporal CNN,64 channels,S009,0,1,18.0
+3,Temporal CNN,64 channels,S009,0,1,18.0
+3,Temporal CNN,64 channels,S009,1,1,18.0
+3,Temporal CNN,64 channels,S009,1,1,18.0
+3,Temporal CNN,64 channels,S009,0,1,18.0
+3,Temporal CNN,64 channels,S009,0,0,18.0
+3,Temporal CNN,64 channels,S009,1,0,18.0
+3,Temporal CNN,64 channels,S009,1,0,18.0
+3,Temporal CNN,64 channels,S009,0,0,18.0
+3,Temporal CNN,64 channels,S009,0,0,18.0
+3,Temporal CNN,64 channels,S009,1,1,18.0
+3,Temporal CNN,64 channels,S009,0,0,18.0
+3,Temporal CNN,64 channels,S010,1,1,18.0
+3,Temporal CNN,64 channels,S010,0,1,18.0
+3,Temporal CNN,64 channels,S010,0,0,18.0
+3,Temporal CNN,64 channels,S010,1,1,18.0
+3,Temporal CNN,64 channels,S010,1,1,18.0
+3,Temporal CNN,64 channels,S010,0,0,18.0
+3,Temporal CNN,64 channels,S010,1,1,18.0
+3,Temporal CNN,64 channels,S010,0,0,18.0
+3,Temporal CNN,64 channels,S010,0,0,18.0
+3,Temporal CNN,64 channels,S010,1,1,18.0
+3,Temporal CNN,64 channels,S010,0,1,18.0
+3,Temporal CNN,64 channels,S010,1,1,18.0
+3,Temporal CNN,64 channels,S010,1,1,18.0
+3,Temporal CNN,64 channels,S010,0,0,18.0
+3,Temporal CNN,64 channels,S010,0,0,18.0
+3,Temporal CNN,64 channels,S010,1,1,18.0
+3,Temporal CNN,64 channels,S010,0,1,18.0
+3,Temporal CNN,64 channels,S010,0,1,18.0
+3,Temporal CNN,64 channels,S010,1,1,18.0
+3,Temporal CNN,64 channels,S010,0,0,18.0
+3,Temporal CNN,64 channels,S010,1,1,18.0
+3,Temporal CNN,64 channels,S010,1,1,18.0
+3,Temporal CNN,64 channels,S010,0,0,18.0
+3,Temporal CNN,64 channels,S010,0,0,18.0
+3,Temporal CNN,64 channels,S010,1,1,18.0
+3,Temporal CNN,64 channels,S010,1,1,18.0
+3,Temporal CNN,64 channels,S010,0,1,18.0
+3,Temporal CNN,64 channels,S010,0,0,18.0
+3,Temporal CNN,64 channels,S010,1,1,18.0
+3,Temporal CNN,64 channels,S010,0,0,18.0
+3,Temporal CNN,64 channels,S011,1,1,18.0
+3,Temporal CNN,64 channels,S011,0,0,18.0
+3,Temporal CNN,64 channels,S011,0,0,18.0
+3,Temporal CNN,64 channels,S011,1,0,18.0
+3,Temporal CNN,64 channels,S011,0,0,18.0
+3,Temporal CNN,64 channels,S011,1,0,18.0
+3,Temporal CNN,64 channels,S011,1,0,18.0
+3,Temporal CNN,64 channels,S011,0,0,18.0
+3,Temporal CNN,64 channels,S011,0,0,18.0
+3,Temporal CNN,64 channels,S011,1,0,18.0
+3,Temporal CNN,64 channels,S011,1,0,18.0
+3,Temporal CNN,64 channels,S011,0,0,18.0
+3,Temporal CNN,64 channels,S011,1,0,18.0
+3,Temporal CNN,64 channels,S011,0,1,18.0
+3,Temporal CNN,64 channels,S011,1,0,18.0
+3,Temporal CNN,64 channels,S011,0,0,18.0
+3,Temporal CNN,64 channels,S011,1,0,18.0
+3,Temporal CNN,64 channels,S011,0,0,18.0
+3,Temporal CNN,64 channels,S011,1,0,18.0
+3,Temporal CNN,64 channels,S011,0,0,18.0
+3,Temporal CNN,64 channels,S011,1,0,18.0
+3,Temporal CNN,64 channels,S011,1,0,18.0
+3,Temporal CNN,64 channels,S011,0,0,18.0
+3,Temporal CNN,64 channels,S011,0,0,18.0
+3,Temporal CNN,64 channels,S011,1,0,18.0
+3,Temporal CNN,64 channels,S011,1,0,18.0
+3,Temporal CNN,64 channels,S011,0,1,18.0
+3,Temporal CNN,64 channels,S011,1,0,18.0
+3,Temporal CNN,64 channels,S011,0,0,18.0
+3,Temporal CNN,64 channels,S011,1,1,18.0
+3,Temporal CNN,64 channels,S012,0,0,18.0
+3,Temporal CNN,64 channels,S012,1,0,18.0
+3,Temporal CNN,64 channels,S012,1,0,18.0
+3,Temporal CNN,64 channels,S012,0,0,18.0
+3,Temporal CNN,64 channels,S012,1,0,18.0
+3,Temporal CNN,64 channels,S012,0,0,18.0
+3,Temporal CNN,64 channels,S012,1,0,18.0
+3,Temporal CNN,64 channels,S012,0,0,18.0
+3,Temporal CNN,64 channels,S012,0,0,18.0
+3,Temporal CNN,64 channels,S012,1,0,18.0
+3,Temporal CNN,64 channels,S012,1,0,18.0
+3,Temporal CNN,64 channels,S012,0,0,18.0
+3,Temporal CNN,64 channels,S012,1,0,18.0
+3,Temporal CNN,64 channels,S012,0,0,18.0
+3,Temporal CNN,64 channels,S012,0,0,18.0
+3,Temporal CNN,64 channels,S012,1,0,18.0
+3,Temporal CNN,64 channels,S012,0,0,18.0
+3,Temporal CNN,64 channels,S012,0,0,18.0
+3,Temporal CNN,64 channels,S012,1,0,18.0
+3,Temporal CNN,64 channels,S012,0,0,18.0
+3,Temporal CNN,64 channels,S012,1,0,18.0
+3,Temporal CNN,64 channels,S012,0,0,18.0
+3,Temporal CNN,64 channels,S012,1,0,18.0
+3,Temporal CNN,64 channels,S012,1,0,18.0
+3,Temporal CNN,64 channels,S012,0,0,18.0
+3,Temporal CNN,64 channels,S012,1,0,18.0
+3,Temporal CNN,64 channels,S012,0,0,18.0
+3,Temporal CNN,64 channels,S012,1,0,18.0
+3,Temporal CNN,64 channels,S012,0,0,18.0
+3,Temporal CNN,64 channels,S012,0,0,18.0
+3,LSTM,64 channels,S009,1,0,32.0
+3,LSTM,64 channels,S009,0,0,32.0
+3,LSTM,64 channels,S009,1,0,32.0
+3,LSTM,64 channels,S009,0,1,32.0
+3,LSTM,64 channels,S009,0,0,32.0
+3,LSTM,64 channels,S009,1,1,32.0
+3,LSTM,64 channels,S009,0,1,32.0
+3,LSTM,64 channels,S009,1,1,32.0
+3,LSTM,64 channels,S009,1,1,32.0
+3,LSTM,64 channels,S009,0,0,32.0
+3,LSTM,64 channels,S009,1,0,32.0
+3,LSTM,64 channels,S009,0,1,32.0
+3,LSTM,64 channels,S009,1,0,32.0
+3,LSTM,64 channels,S009,0,1,32.0
+3,LSTM,64 channels,S009,0,1,32.0
+3,LSTM,64 channels,S009,1,1,32.0
+3,LSTM,64 channels,S009,0,0,32.0
+3,LSTM,64 channels,S009,1,1,32.0
+3,LSTM,64 channels,S009,0,0,32.0
+3,LSTM,64 channels,S009,0,0,32.0
+3,LSTM,64 channels,S009,1,1,32.0
+3,LSTM,64 channels,S009,1,0,32.0
+3,LSTM,64 channels,S009,0,0,32.0
+3,LSTM,64 channels,S009,0,0,32.0
+3,LSTM,64 channels,S009,1,0,32.0
+3,LSTM,64 channels,S009,1,0,32.0
+3,LSTM,64 channels,S009,0,0,32.0
+3,LSTM,64 channels,S009,0,0,32.0
+3,LSTM,64 channels,S009,1,0,32.0
+3,LSTM,64 channels,S009,0,0,32.0
+3,LSTM,64 channels,S010,1,1,32.0
+3,LSTM,64 channels,S010,0,1,32.0
+3,LSTM,64 channels,S010,0,0,32.0
+3,LSTM,64 channels,S010,1,1,32.0
+3,LSTM,64 channels,S010,1,1,32.0
+3,LSTM,64 channels,S010,0,0,32.0
+3,LSTM,64 channels,S010,1,1,32.0
+3,LSTM,64 channels,S010,0,0,32.0
+3,LSTM,64 channels,S010,0,1,32.0
+3,LSTM,64 channels,S010,1,1,32.0
+3,LSTM,64 channels,S010,0,1,32.0
+3,LSTM,64 channels,S010,1,1,32.0
+3,LSTM,64 channels,S010,1,1,32.0
+3,LSTM,64 channels,S010,0,1,32.0
+3,LSTM,64 channels,S010,0,1,32.0
+3,LSTM,64 channels,S010,1,1,32.0
+3,LSTM,64 channels,S010,0,1,32.0
+3,LSTM,64 channels,S010,0,0,32.0
+3,LSTM,64 channels,S010,1,1,32.0
+3,LSTM,64 channels,S010,0,0,32.0
+3,LSTM,64 channels,S010,1,1,32.0
+3,LSTM,64 channels,S010,1,1,32.0
+3,LSTM,64 channels,S010,0,0,32.0
+3,LSTM,64 channels,S010,0,0,32.0
+3,LSTM,64 channels,S010,1,1,32.0
+3,LSTM,64 channels,S010,1,1,32.0
+3,LSTM,64 channels,S010,0,1,32.0
+3,LSTM,64 channels,S010,0,0,32.0
+3,LSTM,64 channels,S010,1,1,32.0
+3,LSTM,64 channels,S010,0,1,32.0
+3,LSTM,64 channels,S011,1,1,32.0
+3,LSTM,64 channels,S011,0,1,32.0
+3,LSTM,64 channels,S011,0,1,32.0
+3,LSTM,64 channels,S011,1,1,32.0
+3,LSTM,64 channels,S011,0,1,32.0
+3,LSTM,64 channels,S011,1,1,32.0
+3,LSTM,64 channels,S011,1,1,32.0
+3,LSTM,64 channels,S011,0,1,32.0
+3,LSTM,64 channels,S011,0,1,32.0
+3,LSTM,64 channels,S011,1,1,32.0
+3,LSTM,64 channels,S011,1,1,32.0
+3,LSTM,64 channels,S011,0,1,32.0
+3,LSTM,64 channels,S011,1,1,32.0
+3,LSTM,64 channels,S011,0,1,32.0
+3,LSTM,64 channels,S011,1,1,32.0
+3,LSTM,64 channels,S011,0,1,32.0
+3,LSTM,64 channels,S011,1,1,32.0
+3,LSTM,64 channels,S011,0,1,32.0
+3,LSTM,64 channels,S011,1,1,32.0
+3,LSTM,64 channels,S011,0,1,32.0
+3,LSTM,64 channels,S011,1,1,32.0
+3,LSTM,64 channels,S011,1,1,32.0
+3,LSTM,64 channels,S011,0,1,32.0
+3,LSTM,64 channels,S011,0,0,32.0
+3,LSTM,64 channels,S011,1,1,32.0
+3,LSTM,64 channels,S011,1,1,32.0
+3,LSTM,64 channels,S011,0,1,32.0
+3,LSTM,64 channels,S011,1,1,32.0
+3,LSTM,64 channels,S011,0,1,32.0
+3,LSTM,64 channels,S011,1,1,32.0
+3,LSTM,64 channels,S012,0,1,32.0
+3,LSTM,64 channels,S012,1,0,32.0
+3,LSTM,64 channels,S012,1,0,32.0
+3,LSTM,64 channels,S012,0,0,32.0
+3,LSTM,64 channels,S012,1,0,32.0
+3,LSTM,64 channels,S012,0,1,32.0
+3,LSTM,64 channels,S012,1,1,32.0
+3,LSTM,64 channels,S012,0,0,32.0
+3,LSTM,64 channels,S012,0,0,32.0
+3,LSTM,64 channels,S012,1,0,32.0
+3,LSTM,64 channels,S012,1,1,32.0
+3,LSTM,64 channels,S012,0,0,32.0
+3,LSTM,64 channels,S012,1,1,32.0
+3,LSTM,64 channels,S012,0,0,32.0
+3,LSTM,64 channels,S012,0,0,32.0
+3,LSTM,64 channels,S012,1,0,32.0
+3,LSTM,64 channels,S012,0,0,32.0
+3,LSTM,64 channels,S012,0,0,32.0
+3,LSTM,64 channels,S012,1,0,32.0
+3,LSTM,64 channels,S012,0,0,32.0
+3,LSTM,64 channels,S012,1,0,32.0
+3,LSTM,64 channels,S012,0,1,32.0
+3,LSTM,64 channels,S012,1,0,32.0
+3,LSTM,64 channels,S012,1,0,32.0
+3,LSTM,64 channels,S012,0,0,32.0
+3,LSTM,64 channels,S012,1,1,32.0
+3,LSTM,64 channels,S012,0,1,32.0
+3,LSTM,64 channels,S012,1,0,32.0
+3,LSTM,64 channels,S012,0,0,32.0
+3,LSTM,64 channels,S012,0,0,32.0
+3,CSP + LDA,15 central channels,S009,1,1,
+3,CSP + LDA,15 central channels,S009,0,1,
+3,CSP + LDA,15 central channels,S009,1,1,
+3,CSP + LDA,15 central channels,S009,0,1,
+3,CSP + LDA,15 central channels,S009,0,1,
+3,CSP + LDA,15 central channels,S009,1,1,
+3,CSP + LDA,15 central channels,S009,0,1,
+3,CSP + LDA,15 central channels,S009,1,1,
+3,CSP + LDA,15 central channels,S009,1,1,
+3,CSP + LDA,15 central channels,S009,0,1,
+3,CSP + LDA,15 central channels,S009,1,1,
+3,CSP + LDA,15 central channels,S009,0,1,
+3,CSP + LDA,15 central channels,S009,1,1,
+3,CSP + LDA,15 central channels,S009,0,1,
+3,CSP + LDA,15 central channels,S009,0,1,
+3,CSP + LDA,15 central channels,S009,1,1,
+3,CSP + LDA,15 central channels,S009,0,1,
+3,CSP + LDA,15 central channels,S009,1,1,
+3,CSP + LDA,15 central channels,S009,0,1,
+3,CSP + LDA,15 central channels,S009,0,1,
+3,CSP + LDA,15 central channels,S009,1,1,
+3,CSP + LDA,15 central channels,S009,1,0,
+3,CSP + LDA,15 central channels,S009,0,1,
+3,CSP + LDA,15 central channels,S009,0,0,
+3,CSP + LDA,15 central channels,S009,1,0,
+3,CSP + LDA,15 central channels,S009,1,0,
+3,CSP + LDA,15 central channels,S009,0,0,
+3,CSP + LDA,15 central channels,S009,0,0,
+3,CSP + LDA,15 central channels,S009,1,1,
+3,CSP + LDA,15 central channels,S009,0,0,
+3,CSP + LDA,15 central channels,S010,1,0,
+3,CSP + LDA,15 central channels,S010,0,0,
+3,CSP + LDA,15 central channels,S010,0,0,
+3,CSP + LDA,15 central channels,S010,1,0,
+3,CSP + LDA,15 central channels,S010,1,0,
+3,CSP + LDA,15 central channels,S010,0,0,
+3,CSP + LDA,15 central channels,S010,1,0,
+3,CSP + LDA,15 central channels,S010,0,0,
+3,CSP + LDA,15 central channels,S010,0,0,
+3,CSP + LDA,15 central channels,S010,1,1,
+3,CSP + LDA,15 central channels,S010,0,0,
+3,CSP + LDA,15 central channels,S010,1,0,
+3,CSP + LDA,15 central channels,S010,1,0,
+3,CSP + LDA,15 central channels,S010,0,0,
+3,CSP + LDA,15 central channels,S010,0,0,
+3,CSP + LDA,15 central channels,S010,1,1,
+3,CSP + LDA,15 central channels,S010,0,0,
+3,CSP + LDA,15 central channels,S010,0,1,
+3,CSP + LDA,15 central channels,S010,1,1,
+3,CSP + LDA,15 central channels,S010,0,0,
+3,CSP + LDA,15 central channels,S010,1,1,
+3,CSP + LDA,15 central channels,S010,1,1,
+3,CSP + LDA,15 central channels,S010,0,0,
+3,CSP + LDA,15 central channels,S010,0,0,
+3,CSP + LDA,15 central channels,S010,1,1,
+3,CSP + LDA,15 central channels,S010,1,1,
+3,CSP + LDA,15 central channels,S010,0,1,
+3,CSP + LDA,15 central channels,S010,0,0,
+3,CSP + LDA,15 central channels,S010,1,1,
+3,CSP + LDA,15 central channels,S010,0,1,
+3,CSP + LDA,15 central channels,S011,1,1,
+3,CSP + LDA,15 central channels,S011,0,1,
+3,CSP + LDA,15 central channels,S011,0,1,
+3,CSP + LDA,15 central channels,S011,1,1,
+3,CSP + LDA,15 central channels,S011,0,1,
+3,CSP + LDA,15 central channels,S011,1,1,
+3,CSP + LDA,15 central channels,S011,1,1,
+3,CSP + LDA,15 central channels,S011,0,1,
+3,CSP + LDA,15 central channels,S011,0,1,
+3,CSP + LDA,15 central channels,S011,1,1,
+3,CSP + LDA,15 central channels,S011,1,1,
+3,CSP + LDA,15 central channels,S011,0,1,
+3,CSP + LDA,15 central channels,S011,1,1,
+3,CSP + LDA,15 central channels,S011,0,1,
+3,CSP + LDA,15 central channels,S011,1,1,
+3,CSP + LDA,15 central channels,S011,0,1,
+3,CSP + LDA,15 central channels,S011,1,1,
+3,CSP + LDA,15 central channels,S011,0,1,
+3,CSP + LDA,15 central channels,S011,1,0,
+3,CSP + LDA,15 central channels,S011,0,1,
+3,CSP + LDA,15 central channels,S011,1,1,
+3,CSP + LDA,15 central channels,S011,1,1,
+3,CSP + LDA,15 central channels,S011,0,0,
+3,CSP + LDA,15 central channels,S011,0,1,
+3,CSP + LDA,15 central channels,S011,1,1,
+3,CSP + LDA,15 central channels,S011,1,1,
+3,CSP + LDA,15 central channels,S011,0,0,
+3,CSP + LDA,15 central channels,S011,1,1,
+3,CSP + LDA,15 central channels,S011,0,1,
+3,CSP + LDA,15 central channels,S011,1,1,
+3,CSP + LDA,15 central channels,S012,0,1,
+3,CSP + LDA,15 central channels,S012,1,0,
+3,CSP + LDA,15 central channels,S012,1,1,
+3,CSP + LDA,15 central channels,S012,0,0,
+3,CSP + LDA,15 central channels,S012,1,0,
+3,CSP + LDA,15 central channels,S012,0,0,
+3,CSP + LDA,15 central channels,S012,1,0,
+3,CSP + LDA,15 central channels,S012,0,1,
+3,CSP + LDA,15 central channels,S012,0,0,
+3,CSP + LDA,15 central channels,S012,1,0,
+3,CSP + LDA,15 central channels,S012,1,1,
+3,CSP + LDA,15 central channels,S012,0,0,
+3,CSP + LDA,15 central channels,S012,1,1,
+3,CSP + LDA,15 central channels,S012,0,0,
+3,CSP + LDA,15 central channels,S012,0,0,
+3,CSP + LDA,15 central channels,S012,1,0,
+3,CSP + LDA,15 central channels,S012,0,0,
+3,CSP + LDA,15 central channels,S012,0,0,
+3,CSP + LDA,15 central channels,S012,1,0,
+3,CSP + LDA,15 central channels,S012,0,0,
+3,CSP + LDA,15 central channels,S012,1,1,
+3,CSP + LDA,15 central channels,S012,0,1,
+3,CSP + LDA,15 central channels,S012,1,1,
+3,CSP + LDA,15 central channels,S012,1,1,
+3,CSP + LDA,15 central channels,S012,0,1,
+3,CSP + LDA,15 central channels,S012,1,1,
+3,CSP + LDA,15 central channels,S012,0,0,
+3,CSP + LDA,15 central channels,S012,1,1,
+3,CSP + LDA,15 central channels,S012,0,1,
+3,CSP + LDA,15 central channels,S012,0,1,
+3,Temporal CNN,15 central channels,S009,1,1,22.0
+3,Temporal CNN,15 central channels,S009,0,1,22.0
+3,Temporal CNN,15 central channels,S009,1,1,22.0
+3,Temporal CNN,15 central channels,S009,0,1,22.0
+3,Temporal CNN,15 central channels,S009,0,1,22.0
+3,Temporal CNN,15 central channels,S009,1,1,22.0
+3,Temporal CNN,15 central channels,S009,0,1,22.0
+3,Temporal CNN,15 central channels,S009,1,1,22.0
+3,Temporal CNN,15 central channels,S009,1,1,22.0
+3,Temporal CNN,15 central channels,S009,0,0,22.0
+3,Temporal CNN,15 central channels,S009,1,1,22.0
+3,Temporal CNN,15 central channels,S009,0,1,22.0
+3,Temporal CNN,15 central channels,S009,1,1,22.0
+3,Temporal CNN,15 central channels,S009,0,1,22.0
+3,Temporal CNN,15 central channels,S009,0,0,22.0
+3,Temporal CNN,15 central channels,S009,1,1,22.0
+3,Temporal CNN,15 central channels,S009,0,1,22.0
+3,Temporal CNN,15 central channels,S009,1,1,22.0
+3,Temporal CNN,15 central channels,S009,0,1,22.0
+3,Temporal CNN,15 central channels,S009,0,1,22.0
+3,Temporal CNN,15 central channels,S009,1,1,22.0
+3,Temporal CNN,15 central channels,S009,1,1,22.0
+3,Temporal CNN,15 central channels,S009,0,1,22.0
+3,Temporal CNN,15 central channels,S009,0,1,22.0
+3,Temporal CNN,15 central channels,S009,1,0,22.0
+3,Temporal CNN,15 central channels,S009,1,0,22.0
+3,Temporal CNN,15 central channels,S009,0,0,22.0
+3,Temporal CNN,15 central channels,S009,0,0,22.0
+3,Temporal CNN,15 central channels,S009,1,1,22.0
+3,Temporal CNN,15 central channels,S009,0,1,22.0
+3,Temporal CNN,15 central channels,S010,1,1,22.0
+3,Temporal CNN,15 central channels,S010,0,1,22.0
+3,Temporal CNN,15 central channels,S010,0,1,22.0
+3,Temporal CNN,15 central channels,S010,1,1,22.0
+3,Temporal CNN,15 central channels,S010,1,1,22.0
+3,Temporal CNN,15 central channels,S010,0,0,22.0
+3,Temporal CNN,15 central channels,S010,1,0,22.0
+3,Temporal CNN,15 central channels,S010,0,0,22.0
+3,Temporal CNN,15 central channels,S010,0,0,22.0
+3,Temporal CNN,15 central channels,S010,1,1,22.0
+3,Temporal CNN,15 central channels,S010,0,1,22.0
+3,Temporal CNN,15 central channels,S010,1,1,22.0
+3,Temporal CNN,15 central channels,S010,1,1,22.0
+3,Temporal CNN,15 central channels,S010,0,0,22.0
+3,Temporal CNN,15 central channels,S010,0,0,22.0
+3,Temporal CNN,15 central channels,S010,1,1,22.0
+3,Temporal CNN,15 central channels,S010,0,0,22.0
+3,Temporal CNN,15 central channels,S010,0,1,22.0
+3,Temporal CNN,15 central channels,S010,1,1,22.0
+3,Temporal CNN,15 central channels,S010,0,0,22.0
+3,Temporal CNN,15 central channels,S010,1,1,22.0
+3,Temporal CNN,15 central channels,S010,1,1,22.0
+3,Temporal CNN,15 central channels,S010,0,0,22.0
+3,Temporal CNN,15 central channels,S010,0,1,22.0
+3,Temporal CNN,15 central channels,S010,1,1,22.0
+3,Temporal CNN,15 central channels,S010,1,1,22.0
+3,Temporal CNN,15 central channels,S010,0,1,22.0
+3,Temporal CNN,15 central channels,S010,0,0,22.0
+3,Temporal CNN,15 central channels,S010,1,1,22.0
+3,Temporal CNN,15 central channels,S010,0,0,22.0
+3,Temporal CNN,15 central channels,S011,1,1,22.0
+3,Temporal CNN,15 central channels,S011,0,1,22.0
+3,Temporal CNN,15 central channels,S011,0,1,22.0
+3,Temporal CNN,15 central channels,S011,1,1,22.0
+3,Temporal CNN,15 central channels,S011,0,1,22.0
+3,Temporal CNN,15 central channels,S011,1,1,22.0
+3,Temporal CNN,15 central channels,S011,1,1,22.0
+3,Temporal CNN,15 central channels,S011,0,1,22.0
+3,Temporal CNN,15 central channels,S011,0,1,22.0
+3,Temporal CNN,15 central channels,S011,1,1,22.0
+3,Temporal CNN,15 central channels,S011,1,1,22.0
+3,Temporal CNN,15 central channels,S011,0,1,22.0
+3,Temporal CNN,15 central channels,S011,1,1,22.0
+3,Temporal CNN,15 central channels,S011,0,1,22.0
+3,Temporal CNN,15 central channels,S011,1,1,22.0
+3,Temporal CNN,15 central channels,S011,0,1,22.0
+3,Temporal CNN,15 central channels,S011,1,1,22.0
+3,Temporal CNN,15 central channels,S011,0,1,22.0
+3,Temporal CNN,15 central channels,S011,1,1,22.0
+3,Temporal CNN,15 central channels,S011,0,1,22.0
+3,Temporal CNN,15 central channels,S011,1,1,22.0
+3,Temporal CNN,15 central channels,S011,1,1,22.0
+3,Temporal CNN,15 central channels,S011,0,1,22.0
+3,Temporal CNN,15 central channels,S011,0,0,22.0
+3,Temporal CNN,15 central channels,S011,1,1,22.0
+3,Temporal CNN,15 central channels,S011,1,1,22.0
+3,Temporal CNN,15 central channels,S011,0,1,22.0
+3,Temporal CNN,15 central channels,S011,1,1,22.0
+3,Temporal CNN,15 central channels,S011,0,1,22.0
+3,Temporal CNN,15 central channels,S011,1,1,22.0
+3,Temporal CNN,15 central channels,S012,0,1,22.0
+3,Temporal CNN,15 central channels,S012,1,0,22.0
+3,Temporal CNN,15 central channels,S012,1,1,22.0
+3,Temporal CNN,15 central channels,S012,0,1,22.0
+3,Temporal CNN,15 central channels,S012,1,1,22.0
+3,Temporal CNN,15 central channels,S012,0,1,22.0
+3,Temporal CNN,15 central channels,S012,1,1,22.0
+3,Temporal CNN,15 central channels,S012,0,1,22.0
+3,Temporal CNN,15 central channels,S012,0,0,22.0
+3,Temporal CNN,15 central channels,S012,1,1,22.0
+3,Temporal CNN,15 central channels,S012,1,1,22.0
+3,Temporal CNN,15 central channels,S012,0,0,22.0
+3,Temporal CNN,15 central channels,S012,1,0,22.0
+3,Temporal CNN,15 central channels,S012,0,1,22.0
+3,Temporal CNN,15 central channels,S012,0,1,22.0
+3,Temporal CNN,15 central channels,S012,1,1,22.0
+3,Temporal CNN,15 central channels,S012,0,1,22.0
+3,Temporal CNN,15 central channels,S012,0,1,22.0
+3,Temporal CNN,15 central channels,S012,1,0,22.0
+3,Temporal CNN,15 central channels,S012,0,1,22.0
+3,Temporal CNN,15 central channels,S012,1,0,22.0
+3,Temporal CNN,15 central channels,S012,0,1,22.0
+3,Temporal CNN,15 central channels,S012,1,1,22.0
+3,Temporal CNN,15 central channels,S012,1,1,22.0
+3,Temporal CNN,15 central channels,S012,0,0,22.0
+3,Temporal CNN,15 central channels,S012,1,1,22.0
+3,Temporal CNN,15 central channels,S012,0,1,22.0
+3,Temporal CNN,15 central channels,S012,1,1,22.0
+3,Temporal CNN,15 central channels,S012,0,1,22.0
+3,Temporal CNN,15 central channels,S012,0,1,22.0
+3,LSTM,15 central channels,S009,1,1,3.0
+3,LSTM,15 central channels,S009,0,1,3.0
+3,LSTM,15 central channels,S009,1,1,3.0
+3,LSTM,15 central channels,S009,0,1,3.0
+3,LSTM,15 central channels,S009,0,1,3.0
+3,LSTM,15 central channels,S009,1,1,3.0
+3,LSTM,15 central channels,S009,0,1,3.0
+3,LSTM,15 central channels,S009,1,1,3.0
+3,LSTM,15 central channels,S009,1,1,3.0
+3,LSTM,15 central channels,S009,0,1,3.0
+3,LSTM,15 central channels,S009,1,1,3.0
+3,LSTM,15 central channels,S009,0,1,3.0
+3,LSTM,15 central channels,S009,1,1,3.0
+3,LSTM,15 central channels,S009,0,1,3.0
+3,LSTM,15 central channels,S009,0,1,3.0
+3,LSTM,15 central channels,S009,1,1,3.0
+3,LSTM,15 central channels,S009,0,1,3.0
+3,LSTM,15 central channels,S009,1,1,3.0
+3,LSTM,15 central channels,S009,0,1,3.0
+3,LSTM,15 central channels,S009,0,1,3.0
+3,LSTM,15 central channels,S009,1,1,3.0
+3,LSTM,15 central channels,S009,1,1,3.0
+3,LSTM,15 central channels,S009,0,1,3.0
+3,LSTM,15 central channels,S009,0,1,3.0
+3,LSTM,15 central channels,S009,1,1,3.0
+3,LSTM,15 central channels,S009,1,1,3.0
+3,LSTM,15 central channels,S009,0,1,3.0
+3,LSTM,15 central channels,S009,0,1,3.0
+3,LSTM,15 central channels,S009,1,1,3.0
+3,LSTM,15 central channels,S009,0,1,3.0
+3,LSTM,15 central channels,S010,1,1,3.0
+3,LSTM,15 central channels,S010,0,1,3.0
+3,LSTM,15 central channels,S010,0,1,3.0
+3,LSTM,15 central channels,S010,1,1,3.0
+3,LSTM,15 central channels,S010,1,1,3.0
+3,LSTM,15 central channels,S010,0,1,3.0
+3,LSTM,15 central channels,S010,1,1,3.0
+3,LSTM,15 central channels,S010,0,1,3.0
+3,LSTM,15 central channels,S010,0,1,3.0
+3,LSTM,15 central channels,S010,1,1,3.0
+3,LSTM,15 central channels,S010,0,1,3.0
+3,LSTM,15 central channels,S010,1,1,3.0
+3,LSTM,15 central channels,S010,1,1,3.0
+3,LSTM,15 central channels,S010,0,1,3.0
+3,LSTM,15 central channels,S010,0,1,3.0
+3,LSTM,15 central channels,S010,1,1,3.0
+3,LSTM,15 central channels,S010,0,1,3.0
+3,LSTM,15 central channels,S010,0,1,3.0
+3,LSTM,15 central channels,S010,1,1,3.0
+3,LSTM,15 central channels,S010,0,1,3.0
+3,LSTM,15 central channels,S010,1,1,3.0
+3,LSTM,15 central channels,S010,1,1,3.0
+3,LSTM,15 central channels,S010,0,1,3.0
+3,LSTM,15 central channels,S010,0,1,3.0
+3,LSTM,15 central channels,S010,1,1,3.0
+3,LSTM,15 central channels,S010,1,1,3.0
+3,LSTM,15 central channels,S010,0,1,3.0
+3,LSTM,15 central channels,S010,0,1,3.0
+3,LSTM,15 central channels,S010,1,1,3.0
+3,LSTM,15 central channels,S010,0,1,3.0
+3,LSTM,15 central channels,S011,1,1,3.0
+3,LSTM,15 central channels,S011,0,1,3.0
+3,LSTM,15 central channels,S011,0,1,3.0
+3,LSTM,15 central channels,S011,1,1,3.0
+3,LSTM,15 central channels,S011,0,1,3.0
+3,LSTM,15 central channels,S011,1,1,3.0
+3,LSTM,15 central channels,S011,1,1,3.0
+3,LSTM,15 central channels,S011,0,1,3.0
+3,LSTM,15 central channels,S011,0,1,3.0
+3,LSTM,15 central channels,S011,1,1,3.0
+3,LSTM,15 central channels,S011,1,1,3.0
+3,LSTM,15 central channels,S011,0,1,3.0
+3,LSTM,15 central channels,S011,1,1,3.0
+3,LSTM,15 central channels,S011,0,1,3.0
+3,LSTM,15 central channels,S011,1,1,3.0
+3,LSTM,15 central channels,S011,0,1,3.0
+3,LSTM,15 central channels,S011,1,1,3.0
+3,LSTM,15 central channels,S011,0,1,3.0
+3,LSTM,15 central channels,S011,1,1,3.0
+3,LSTM,15 central channels,S011,0,1,3.0
+3,LSTM,15 central channels,S011,1,1,3.0
+3,LSTM,15 central channels,S011,1,1,3.0
+3,LSTM,15 central channels,S011,0,1,3.0
+3,LSTM,15 central channels,S011,0,1,3.0
+3,LSTM,15 central channels,S011,1,1,3.0
+3,LSTM,15 central channels,S011,1,1,3.0
+3,LSTM,15 central channels,S011,0,1,3.0
+3,LSTM,15 central channels,S011,1,1,3.0
+3,LSTM,15 central channels,S011,0,1,3.0
+3,LSTM,15 central channels,S011,1,1,3.0
+3,LSTM,15 central channels,S012,0,1,3.0
+3,LSTM,15 central channels,S012,1,1,3.0
+3,LSTM,15 central channels,S012,1,1,3.0
+3,LSTM,15 central channels,S012,0,1,3.0
+3,LSTM,15 central channels,S012,1,1,3.0
+3,LSTM,15 central channels,S012,0,1,3.0
+3,LSTM,15 central channels,S012,1,1,3.0
+3,LSTM,15 central channels,S012,0,1,3.0
+3,LSTM,15 central channels,S012,0,1,3.0
+3,LSTM,15 central channels,S012,1,1,3.0
+3,LSTM,15 central channels,S012,1,1,3.0
+3,LSTM,15 central channels,S012,0,1,3.0
+3,LSTM,15 central channels,S012,1,1,3.0
+3,LSTM,15 central channels,S012,0,1,3.0
+3,LSTM,15 central channels,S012,0,1,3.0
+3,LSTM,15 central channels,S012,1,1,3.0
+3,LSTM,15 central channels,S012,0,1,3.0
+3,LSTM,15 central channels,S012,0,1,3.0
+3,LSTM,15 central channels,S012,1,1,3.0
+3,LSTM,15 central channels,S012,0,1,3.0
+3,LSTM,15 central channels,S012,1,1,3.0
+3,LSTM,15 central channels,S012,0,1,3.0
+3,LSTM,15 central channels,S012,1,1,3.0
+3,LSTM,15 central channels,S012,1,1,3.0
+3,LSTM,15 central channels,S012,0,1,3.0
+3,LSTM,15 central channels,S012,1,1,3.0
+3,LSTM,15 central channels,S012,0,1,3.0
+3,LSTM,15 central channels,S012,1,1,3.0
+3,LSTM,15 central channels,S012,0,1,3.0
+3,LSTM,15 central channels,S012,0,1,3.0
+4,CSP + LDA,64 channels,S013,0,0,
+4,CSP + LDA,64 channels,S013,1,0,
+4,CSP + LDA,64 channels,S013,0,0,
+4,CSP + LDA,64 channels,S013,1,0,
+4,CSP + LDA,64 channels,S013,1,0,
+4,CSP + LDA,64 channels,S013,0,0,
+4,CSP + LDA,64 channels,S013,0,0,
+4,CSP + LDA,64 channels,S013,1,0,
+4,CSP + LDA,64 channels,S013,1,0,
+4,CSP + LDA,64 channels,S013,0,0,
+4,CSP + LDA,64 channels,S013,1,0,
+4,CSP + LDA,64 channels,S013,0,0,
+4,CSP + LDA,64 channels,S013,0,0,
+4,CSP + LDA,64 channels,S013,1,0,
+4,CSP + LDA,64 channels,S013,0,0,
+4,CSP + LDA,64 channels,S013,1,0,
+4,CSP + LDA,64 channels,S013,0,0,
+4,CSP + LDA,64 channels,S013,0,0,
+4,CSP + LDA,64 channels,S013,1,0,
+4,CSP + LDA,64 channels,S013,0,0,
+4,CSP + LDA,64 channels,S013,1,0,
+4,CSP + LDA,64 channels,S013,0,0,
+4,CSP + LDA,64 channels,S013,1,0,
+4,CSP + LDA,64 channels,S013,1,0,
+4,CSP + LDA,64 channels,S013,0,0,
+4,CSP + LDA,64 channels,S013,0,0,
+4,CSP + LDA,64 channels,S013,1,0,
+4,CSP + LDA,64 channels,S013,0,0,
+4,CSP + LDA,64 channels,S013,1,0,
+4,CSP + LDA,64 channels,S013,0,0,
+4,CSP + LDA,64 channels,S014,0,1,
+4,CSP + LDA,64 channels,S014,1,1,
+4,CSP + LDA,64 channels,S014,0,1,
+4,CSP + LDA,64 channels,S014,1,1,
+4,CSP + LDA,64 channels,S014,0,1,
+4,CSP + LDA,64 channels,S014,1,1,
+4,CSP + LDA,64 channels,S014,1,0,
+4,CSP + LDA,64 channels,S014,0,0,
+4,CSP + LDA,64 channels,S014,0,0,
+4,CSP + LDA,64 channels,S014,1,0,
+4,CSP + LDA,64 channels,S014,1,0,
+4,CSP + LDA,64 channels,S014,0,0,
+4,CSP + LDA,64 channels,S014,1,0,
+4,CSP + LDA,64 channels,S014,0,0,
+4,CSP + LDA,64 channels,S014,1,0,
+4,CSP + LDA,64 channels,S014,1,1,
+4,CSP + LDA,64 channels,S014,0,1,
+4,CSP + LDA,64 channels,S014,0,1,
+4,CSP + LDA,64 channels,S014,1,1,
+4,CSP + LDA,64 channels,S014,1,0,
+4,CSP + LDA,64 channels,S014,0,0,
+4,CSP + LDA,64 channels,S014,1,0,
+4,CSP + LDA,64 channels,S014,0,0,
+4,CSP + LDA,64 channels,S014,1,0,
+4,CSP + LDA,64 channels,S014,0,0,
+4,CSP + LDA,64 channels,S014,1,0,
+4,CSP + LDA,64 channels,S014,0,0,
+4,CSP + LDA,64 channels,S014,0,0,
+4,CSP + LDA,64 channels,S014,1,0,
+4,CSP + LDA,64 channels,S014,1,0,
+4,CSP + LDA,64 channels,S015,0,0,
+4,CSP + LDA,64 channels,S015,1,0,
+4,CSP + LDA,64 channels,S015,0,0,
+4,CSP + LDA,64 channels,S015,1,0,
+4,CSP + LDA,64 channels,S015,1,0,
+4,CSP + LDA,64 channels,S015,0,0,
+4,CSP + LDA,64 channels,S015,1,0,
+4,CSP + LDA,64 channels,S015,0,0,
+4,CSP + LDA,64 channels,S015,1,0,
+4,CSP + LDA,64 channels,S015,0,0,
+4,CSP + LDA,64 channels,S015,1,0,
+4,CSP + LDA,64 channels,S015,0,0,
+4,CSP + LDA,64 channels,S015,1,0,
+4,CSP + LDA,64 channels,S015,0,0,
+4,CSP + LDA,64 channels,S015,1,0,
+4,CSP + LDA,64 channels,S015,1,0,
+4,CSP + LDA,64 channels,S015,0,0,
+4,CSP + LDA,64 channels,S015,0,0,
+4,CSP + LDA,64 channels,S015,1,0,
+4,CSP + LDA,64 channels,S015,1,0,
+4,CSP + LDA,64 channels,S015,0,0,
+4,CSP + LDA,64 channels,S015,0,0,
+4,CSP + LDA,64 channels,S015,1,0,
+4,CSP + LDA,64 channels,S015,1,0,
+4,CSP + LDA,64 channels,S015,0,0,
+4,CSP + LDA,64 channels,S015,0,0,
+4,CSP + LDA,64 channels,S015,1,0,
+4,CSP + LDA,64 channels,S015,1,0,
+4,CSP + LDA,64 channels,S015,0,0,
+4,CSP + LDA,64 channels,S015,1,0,
+4,CSP + LDA,64 channels,S016,1,1,
+4,CSP + LDA,64 channels,S016,0,1,
+4,CSP + LDA,64 channels,S016,0,1,
+4,CSP + LDA,64 channels,S016,1,1,
+4,CSP + LDA,64 channels,S016,0,0,
+4,CSP + LDA,64 channels,S016,1,1,
+4,CSP + LDA,64 channels,S016,0,1,
+4,CSP + LDA,64 channels,S016,1,1,
+4,CSP + LDA,64 channels,S016,0,0,
+4,CSP + LDA,64 channels,S016,1,1,
+4,CSP + LDA,64 channels,S016,0,1,
+4,CSP + LDA,64 channels,S016,1,1,
+4,CSP + LDA,64 channels,S016,1,1,
+4,CSP + LDA,64 channels,S016,0,1,
+4,CSP + LDA,64 channels,S016,0,1,
+4,CSP + LDA,64 channels,S016,0,0,
+4,CSP + LDA,64 channels,S016,1,0,
+4,CSP + LDA,64 channels,S016,1,0,
+4,CSP + LDA,64 channels,S016,0,0,
+4,CSP + LDA,64 channels,S016,1,0,
+4,CSP + LDA,64 channels,S016,0,0,
+4,CSP + LDA,64 channels,S016,0,0,
+4,CSP + LDA,64 channels,S016,1,0,
+4,CSP + LDA,64 channels,S016,1,0,
+4,CSP + LDA,64 channels,S016,0,0,
+4,CSP + LDA,64 channels,S016,1,0,
+4,CSP + LDA,64 channels,S016,0,0,
+4,CSP + LDA,64 channels,S016,0,0,
+4,CSP + LDA,64 channels,S016,1,0,
+4,CSP + LDA,64 channels,S016,1,0,
+4,Temporal CNN,64 channels,S013,0,1,3.0
+4,Temporal CNN,64 channels,S013,1,1,3.0
+4,Temporal CNN,64 channels,S013,0,0,3.0
+4,Temporal CNN,64 channels,S013,1,1,3.0
+4,Temporal CNN,64 channels,S013,1,1,3.0
+4,Temporal CNN,64 channels,S013,0,1,3.0
+4,Temporal CNN,64 channels,S013,0,1,3.0
+4,Temporal CNN,64 channels,S013,1,1,3.0
+4,Temporal CNN,64 channels,S013,1,1,3.0
+4,Temporal CNN,64 channels,S013,0,1,3.0
+4,Temporal CNN,64 channels,S013,1,1,3.0
+4,Temporal CNN,64 channels,S013,0,1,3.0
+4,Temporal CNN,64 channels,S013,0,1,3.0
+4,Temporal CNN,64 channels,S013,1,1,3.0
+4,Temporal CNN,64 channels,S013,0,1,3.0
+4,Temporal CNN,64 channels,S013,1,1,3.0
+4,Temporal CNN,64 channels,S013,0,0,3.0
+4,Temporal CNN,64 channels,S013,0,1,3.0
+4,Temporal CNN,64 channels,S013,1,1,3.0
+4,Temporal CNN,64 channels,S013,0,0,3.0
+4,Temporal CNN,64 channels,S013,1,1,3.0
+4,Temporal CNN,64 channels,S013,0,1,3.0
+4,Temporal CNN,64 channels,S013,1,1,3.0
+4,Temporal CNN,64 channels,S013,1,1,3.0
+4,Temporal CNN,64 channels,S013,0,1,3.0
+4,Temporal CNN,64 channels,S013,0,1,3.0
+4,Temporal CNN,64 channels,S013,1,1,3.0
+4,Temporal CNN,64 channels,S013,0,1,3.0
+4,Temporal CNN,64 channels,S013,1,1,3.0
+4,Temporal CNN,64 channels,S013,0,0,3.0
+4,Temporal CNN,64 channels,S014,0,1,3.0
+4,Temporal CNN,64 channels,S014,1,1,3.0
+4,Temporal CNN,64 channels,S014,0,0,3.0
+4,Temporal CNN,64 channels,S014,1,1,3.0
+4,Temporal CNN,64 channels,S014,0,1,3.0
+4,Temporal CNN,64 channels,S014,1,1,3.0
+4,Temporal CNN,64 channels,S014,1,1,3.0
+4,Temporal CNN,64 channels,S014,0,1,3.0
+4,Temporal CNN,64 channels,S014,0,1,3.0
+4,Temporal CNN,64 channels,S014,1,1,3.0
+4,Temporal CNN,64 channels,S014,1,0,3.0
+4,Temporal CNN,64 channels,S014,0,0,3.0
+4,Temporal CNN,64 channels,S014,1,1,3.0
+4,Temporal CNN,64 channels,S014,0,0,3.0
+4,Temporal CNN,64 channels,S014,1,1,3.0
+4,Temporal CNN,64 channels,S014,1,1,3.0
+4,Temporal CNN,64 channels,S014,0,1,3.0
+4,Temporal CNN,64 channels,S014,0,1,3.0
+4,Temporal CNN,64 channels,S014,1,1,3.0
+4,Temporal CNN,64 channels,S014,1,0,3.0
+4,Temporal CNN,64 channels,S014,0,1,3.0
+4,Temporal CNN,64 channels,S014,1,1,3.0
+4,Temporal CNN,64 channels,S014,0,1,3.0
+4,Temporal CNN,64 channels,S014,1,0,3.0
+4,Temporal CNN,64 channels,S014,0,0,3.0
+4,Temporal CNN,64 channels,S014,1,0,3.0
+4,Temporal CNN,64 channels,S014,0,0,3.0
+4,Temporal CNN,64 channels,S014,0,1,3.0
+4,Temporal CNN,64 channels,S014,1,1,3.0
+4,Temporal CNN,64 channels,S014,1,0,3.0
+4,Temporal CNN,64 channels,S015,0,1,3.0
+4,Temporal CNN,64 channels,S015,1,1,3.0
+4,Temporal CNN,64 channels,S015,0,1,3.0
+4,Temporal CNN,64 channels,S015,1,1,3.0
+4,Temporal CNN,64 channels,S015,1,1,3.0
+4,Temporal CNN,64 channels,S015,0,1,3.0
+4,Temporal CNN,64 channels,S015,1,1,3.0
+4,Temporal CNN,64 channels,S015,0,1,3.0
+4,Temporal CNN,64 channels,S015,1,0,3.0
+4,Temporal CNN,64 channels,S015,0,1,3.0
+4,Temporal CNN,64 channels,S015,1,1,3.0
+4,Temporal CNN,64 channels,S015,0,1,3.0
+4,Temporal CNN,64 channels,S015,1,1,3.0
+4,Temporal CNN,64 channels,S015,0,1,3.0
+4,Temporal CNN,64 channels,S015,1,1,3.0
+4,Temporal CNN,64 channels,S015,1,1,3.0
+4,Temporal CNN,64 channels,S015,0,1,3.0
+4,Temporal CNN,64 channels,S015,0,1,3.0
+4,Temporal CNN,64 channels,S015,1,1,3.0
+4,Temporal CNN,64 channels,S015,1,1,3.0
+4,Temporal CNN,64 channels,S015,0,0,3.0
+4,Temporal CNN,64 channels,S015,0,1,3.0
+4,Temporal CNN,64 channels,S015,1,1,3.0
+4,Temporal CNN,64 channels,S015,1,1,3.0
+4,Temporal CNN,64 channels,S015,0,1,3.0
+4,Temporal CNN,64 channels,S015,0,1,3.0
+4,Temporal CNN,64 channels,S015,1,1,3.0
+4,Temporal CNN,64 channels,S015,1,1,3.0
+4,Temporal CNN,64 channels,S015,0,1,3.0
+4,Temporal CNN,64 channels,S015,1,1,3.0
+4,Temporal CNN,64 channels,S016,1,1,3.0
+4,Temporal CNN,64 channels,S016,0,1,3.0
+4,Temporal CNN,64 channels,S016,0,1,3.0
+4,Temporal CNN,64 channels,S016,1,1,3.0
+4,Temporal CNN,64 channels,S016,0,1,3.0
+4,Temporal CNN,64 channels,S016,1,1,3.0
+4,Temporal CNN,64 channels,S016,0,1,3.0
+4,Temporal CNN,64 channels,S016,1,1,3.0
+4,Temporal CNN,64 channels,S016,0,1,3.0
+4,Temporal CNN,64 channels,S016,1,1,3.0
+4,Temporal CNN,64 channels,S016,0,1,3.0
+4,Temporal CNN,64 channels,S016,1,1,3.0
+4,Temporal CNN,64 channels,S016,1,1,3.0
+4,Temporal CNN,64 channels,S016,0,1,3.0
+4,Temporal CNN,64 channels,S016,0,1,3.0
+4,Temporal CNN,64 channels,S016,0,1,3.0
+4,Temporal CNN,64 channels,S016,1,1,3.0
+4,Temporal CNN,64 channels,S016,1,1,3.0
+4,Temporal CNN,64 channels,S016,0,1,3.0
+4,Temporal CNN,64 channels,S016,1,1,3.0
+4,Temporal CNN,64 channels,S016,0,1,3.0
+4,Temporal CNN,64 channels,S016,0,1,3.0
+4,Temporal CNN,64 channels,S016,1,1,3.0
+4,Temporal CNN,64 channels,S016,1,0,3.0
+4,Temporal CNN,64 channels,S016,0,1,3.0
+4,Temporal CNN,64 channels,S016,1,1,3.0
+4,Temporal CNN,64 channels,S016,0,1,3.0
+4,Temporal CNN,64 channels,S016,0,0,3.0
+4,Temporal CNN,64 channels,S016,1,0,3.0
+4,Temporal CNN,64 channels,S016,1,1,3.0
+4,LSTM,64 channels,S013,0,0,10.0
+4,LSTM,64 channels,S013,1,0,10.0
+4,LSTM,64 channels,S013,0,0,10.0
+4,LSTM,64 channels,S013,1,0,10.0
+4,LSTM,64 channels,S013,1,0,10.0
+4,LSTM,64 channels,S013,0,0,10.0
+4,LSTM,64 channels,S013,0,0,10.0
+4,LSTM,64 channels,S013,1,0,10.0
+4,LSTM,64 channels,S013,1,0,10.0
+4,LSTM,64 channels,S013,0,0,10.0
+4,LSTM,64 channels,S013,1,0,10.0
+4,LSTM,64 channels,S013,0,0,10.0
+4,LSTM,64 channels,S013,0,0,10.0
+4,LSTM,64 channels,S013,1,0,10.0
+4,LSTM,64 channels,S013,0,0,10.0
+4,LSTM,64 channels,S013,1,0,10.0
+4,LSTM,64 channels,S013,0,0,10.0
+4,LSTM,64 channels,S013,0,0,10.0
+4,LSTM,64 channels,S013,1,0,10.0
+4,LSTM,64 channels,S013,0,0,10.0
+4,LSTM,64 channels,S013,1,0,10.0
+4,LSTM,64 channels,S013,0,0,10.0
+4,LSTM,64 channels,S013,1,0,10.0
+4,LSTM,64 channels,S013,1,0,10.0
+4,LSTM,64 channels,S013,0,0,10.0
+4,LSTM,64 channels,S013,0,0,10.0
+4,LSTM,64 channels,S013,1,0,10.0
+4,LSTM,64 channels,S013,0,0,10.0
+4,LSTM,64 channels,S013,1,0,10.0
+4,LSTM,64 channels,S013,0,0,10.0
+4,LSTM,64 channels,S014,0,0,10.0
+4,LSTM,64 channels,S014,1,0,10.0
+4,LSTM,64 channels,S014,0,0,10.0
+4,LSTM,64 channels,S014,1,0,10.0
+4,LSTM,64 channels,S014,0,0,10.0
+4,LSTM,64 channels,S014,1,0,10.0
+4,LSTM,64 channels,S014,1,0,10.0
+4,LSTM,64 channels,S014,0,0,10.0
+4,LSTM,64 channels,S014,0,0,10.0
+4,LSTM,64 channels,S014,1,0,10.0
+4,LSTM,64 channels,S014,1,1,10.0
+4,LSTM,64 channels,S014,0,0,10.0
+4,LSTM,64 channels,S014,1,1,10.0
+4,LSTM,64 channels,S014,0,1,10.0
+4,LSTM,64 channels,S014,1,0,10.0
+4,LSTM,64 channels,S014,1,0,10.0
+4,LSTM,64 channels,S014,0,1,10.0
+4,LSTM,64 channels,S014,0,0,10.0
+4,LSTM,64 channels,S014,1,1,10.0
+4,LSTM,64 channels,S014,1,1,10.0
+4,LSTM,64 channels,S014,0,0,10.0
+4,LSTM,64 channels,S014,1,1,10.0
+4,LSTM,64 channels,S014,0,0,10.0
+4,LSTM,64 channels,S014,1,1,10.0
+4,LSTM,64 channels,S014,0,0,10.0
+4,LSTM,64 channels,S014,1,1,10.0
+4,LSTM,64 channels,S014,0,0,10.0
+4,LSTM,64 channels,S014,0,1,10.0
+4,LSTM,64 channels,S014,1,1,10.0
+4,LSTM,64 channels,S014,1,0,10.0
+4,LSTM,64 channels,S015,0,1,10.0
+4,LSTM,64 channels,S015,1,1,10.0
+4,LSTM,64 channels,S015,0,1,10.0
+4,LSTM,64 channels,S015,1,1,10.0
+4,LSTM,64 channels,S015,1,1,10.0
+4,LSTM,64 channels,S015,0,1,10.0
+4,LSTM,64 channels,S015,1,1,10.0
+4,LSTM,64 channels,S015,0,1,10.0
+4,LSTM,64 channels,S015,1,1,10.0
+4,LSTM,64 channels,S015,0,1,10.0
+4,LSTM,64 channels,S015,1,1,10.0
+4,LSTM,64 channels,S015,0,1,10.0
+4,LSTM,64 channels,S015,1,1,10.0
+4,LSTM,64 channels,S015,0,0,10.0
+4,LSTM,64 channels,S015,1,1,10.0
+4,LSTM,64 channels,S015,1,1,10.0
+4,LSTM,64 channels,S015,0,0,10.0
+4,LSTM,64 channels,S015,0,1,10.0
+4,LSTM,64 channels,S015,1,1,10.0
+4,LSTM,64 channels,S015,1,1,10.0
+4,LSTM,64 channels,S015,0,0,10.0
+4,LSTM,64 channels,S015,0,1,10.0
+4,LSTM,64 channels,S015,1,1,10.0
+4,LSTM,64 channels,S015,1,0,10.0
+4,LSTM,64 channels,S015,0,1,10.0
+4,LSTM,64 channels,S015,0,1,10.0
+4,LSTM,64 channels,S015,1,1,10.0
+4,LSTM,64 channels,S015,1,1,10.0
+4,LSTM,64 channels,S015,0,1,10.0
+4,LSTM,64 channels,S015,1,1,10.0
+4,LSTM,64 channels,S016,1,0,10.0
+4,LSTM,64 channels,S016,0,0,10.0
+4,LSTM,64 channels,S016,0,1,10.0
+4,LSTM,64 channels,S016,1,0,10.0
+4,LSTM,64 channels,S016,0,0,10.0
+4,LSTM,64 channels,S016,1,0,10.0
+4,LSTM,64 channels,S016,0,0,10.0
+4,LSTM,64 channels,S016,1,1,10.0
+4,LSTM,64 channels,S016,0,0,10.0
+4,LSTM,64 channels,S016,1,0,10.0
+4,LSTM,64 channels,S016,0,1,10.0
+4,LSTM,64 channels,S016,1,0,10.0
+4,LSTM,64 channels,S016,1,0,10.0
+4,LSTM,64 channels,S016,0,0,10.0
+4,LSTM,64 channels,S016,0,0,10.0
+4,LSTM,64 channels,S016,0,0,10.0
+4,LSTM,64 channels,S016,1,0,10.0
+4,LSTM,64 channels,S016,1,0,10.0
+4,LSTM,64 channels,S016,0,0,10.0
+4,LSTM,64 channels,S016,1,0,10.0
+4,LSTM,64 channels,S016,0,0,10.0
+4,LSTM,64 channels,S016,0,0,10.0
+4,LSTM,64 channels,S016,1,0,10.0
+4,LSTM,64 channels,S016,1,0,10.0
+4,LSTM,64 channels,S016,0,0,10.0
+4,LSTM,64 channels,S016,1,0,10.0
+4,LSTM,64 channels,S016,0,0,10.0
+4,LSTM,64 channels,S016,0,0,10.0
+4,LSTM,64 channels,S016,1,0,10.0
+4,LSTM,64 channels,S016,1,0,10.0
+4,CSP + LDA,15 central channels,S013,0,0,
+4,CSP + LDA,15 central channels,S013,1,0,
+4,CSP + LDA,15 central channels,S013,0,0,
+4,CSP + LDA,15 central channels,S013,1,1,
+4,CSP + LDA,15 central channels,S013,1,0,
+4,CSP + LDA,15 central channels,S013,0,0,
+4,CSP + LDA,15 central channels,S013,0,0,
+4,CSP + LDA,15 central channels,S013,1,0,
+4,CSP + LDA,15 central channels,S013,1,0,
+4,CSP + LDA,15 central channels,S013,0,0,
+4,CSP + LDA,15 central channels,S013,1,0,
+4,CSP + LDA,15 central channels,S013,0,0,
+4,CSP + LDA,15 central channels,S013,0,0,
+4,CSP + LDA,15 central channels,S013,1,0,
+4,CSP + LDA,15 central channels,S013,0,1,
+4,CSP + LDA,15 central channels,S013,1,0,
+4,CSP + LDA,15 central channels,S013,0,0,
+4,CSP + LDA,15 central channels,S013,0,0,
+4,CSP + LDA,15 central channels,S013,1,1,
+4,CSP + LDA,15 central channels,S013,0,0,
+4,CSP + LDA,15 central channels,S013,1,1,
+4,CSP + LDA,15 central channels,S013,0,0,
+4,CSP + LDA,15 central channels,S013,1,0,
+4,CSP + LDA,15 central channels,S013,1,0,
+4,CSP + LDA,15 central channels,S013,0,0,
+4,CSP + LDA,15 central channels,S013,0,0,
+4,CSP + LDA,15 central channels,S013,1,0,
+4,CSP + LDA,15 central channels,S013,0,0,
+4,CSP + LDA,15 central channels,S013,1,0,
+4,CSP + LDA,15 central channels,S013,0,0,
+4,CSP + LDA,15 central channels,S014,0,0,
+4,CSP + LDA,15 central channels,S014,1,1,
+4,CSP + LDA,15 central channels,S014,0,0,
+4,CSP + LDA,15 central channels,S014,1,1,
+4,CSP + LDA,15 central channels,S014,0,1,
+4,CSP + LDA,15 central channels,S014,1,1,
+4,CSP + LDA,15 central channels,S014,1,1,
+4,CSP + LDA,15 central channels,S014,0,0,
+4,CSP + LDA,15 central channels,S014,0,1,
+4,CSP + LDA,15 central channels,S014,1,1,
+4,CSP + LDA,15 central channels,S014,1,0,
+4,CSP + LDA,15 central channels,S014,0,0,
+4,CSP + LDA,15 central channels,S014,1,1,
+4,CSP + LDA,15 central channels,S014,0,0,
+4,CSP + LDA,15 central channels,S014,1,1,
+4,CSP + LDA,15 central channels,S014,1,0,
+4,CSP + LDA,15 central channels,S014,0,0,
+4,CSP + LDA,15 central channels,S014,0,0,
+4,CSP + LDA,15 central channels,S014,1,1,
+4,CSP + LDA,15 central channels,S014,1,1,
+4,CSP + LDA,15 central channels,S014,0,0,
+4,CSP + LDA,15 central channels,S014,1,0,
+4,CSP + LDA,15 central channels,S014,0,0,
+4,CSP + LDA,15 central channels,S014,1,1,
+4,CSP + LDA,15 central channels,S014,0,0,
+4,CSP + LDA,15 central channels,S014,1,1,
+4,CSP + LDA,15 central channels,S014,0,0,
+4,CSP + LDA,15 central channels,S014,0,0,
+4,CSP + LDA,15 central channels,S014,1,1,
+4,CSP + LDA,15 central channels,S014,1,1,
+4,CSP + LDA,15 central channels,S015,0,0,
+4,CSP + LDA,15 central channels,S015,1,1,
+4,CSP + LDA,15 central channels,S015,0,1,
+4,CSP + LDA,15 central channels,S015,1,1,
+4,CSP + LDA,15 central channels,S015,1,1,
+4,CSP + LDA,15 central channels,S015,0,1,
+4,CSP + LDA,15 central channels,S015,1,1,
+4,CSP + LDA,15 central channels,S015,0,1,
+4,CSP + LDA,15 central channels,S015,1,1,
+4,CSP + LDA,15 central channels,S015,0,1,
+4,CSP + LDA,15 central channels,S015,1,1,
+4,CSP + LDA,15 central channels,S015,0,1,
+4,CSP + LDA,15 central channels,S015,1,1,
+4,CSP + LDA,15 central channels,S015,0,0,
+4,CSP + LDA,15 central channels,S015,1,1,
+4,CSP + LDA,15 central channels,S015,1,1,
+4,CSP + LDA,15 central channels,S015,0,1,
+4,CSP + LDA,15 central channels,S015,0,1,
+4,CSP + LDA,15 central channels,S015,1,1,
+4,CSP + LDA,15 central channels,S015,1,1,
+4,CSP + LDA,15 central channels,S015,0,0,
+4,CSP + LDA,15 central channels,S015,0,1,
+4,CSP + LDA,15 central channels,S015,1,1,
+4,CSP + LDA,15 central channels,S015,1,1,
+4,CSP + LDA,15 central channels,S015,0,1,
+4,CSP + LDA,15 central channels,S015,0,1,
+4,CSP + LDA,15 central channels,S015,1,1,
+4,CSP + LDA,15 central channels,S015,1,1,
+4,CSP + LDA,15 central channels,S015,0,1,
+4,CSP + LDA,15 central channels,S015,1,1,
+4,CSP + LDA,15 central channels,S016,1,0,
+4,CSP + LDA,15 central channels,S016,0,0,
+4,CSP + LDA,15 central channels,S016,0,0,
+4,CSP + LDA,15 central channels,S016,1,1,
+4,CSP + LDA,15 central channels,S016,0,0,
+4,CSP + LDA,15 central channels,S016,1,1,
+4,CSP + LDA,15 central channels,S016,0,0,
+4,CSP + LDA,15 central channels,S016,1,0,
+4,CSP + LDA,15 central channels,S016,0,0,
+4,CSP + LDA,15 central channels,S016,1,0,
+4,CSP + LDA,15 central channels,S016,0,0,
+4,CSP + LDA,15 central channels,S016,1,1,
+4,CSP + LDA,15 central channels,S016,1,1,
+4,CSP + LDA,15 central channels,S016,0,0,
+4,CSP + LDA,15 central channels,S016,0,0,
+4,CSP + LDA,15 central channels,S016,0,0,
+4,CSP + LDA,15 central channels,S016,1,0,
+4,CSP + LDA,15 central channels,S016,1,1,
+4,CSP + LDA,15 central channels,S016,0,0,
+4,CSP + LDA,15 central channels,S016,1,0,
+4,CSP + LDA,15 central channels,S016,0,0,
+4,CSP + LDA,15 central channels,S016,0,0,
+4,CSP + LDA,15 central channels,S016,1,1,
+4,CSP + LDA,15 central channels,S016,1,1,
+4,CSP + LDA,15 central channels,S016,0,0,
+4,CSP + LDA,15 central channels,S016,1,1,
+4,CSP + LDA,15 central channels,S016,0,0,
+4,CSP + LDA,15 central channels,S016,0,0,
+4,CSP + LDA,15 central channels,S016,1,0,
+4,CSP + LDA,15 central channels,S016,1,1,
+4,Temporal CNN,15 central channels,S013,0,0,2.0
+4,Temporal CNN,15 central channels,S013,1,0,2.0
+4,Temporal CNN,15 central channels,S013,0,0,2.0
+4,Temporal CNN,15 central channels,S013,1,0,2.0
+4,Temporal CNN,15 central channels,S013,1,0,2.0
+4,Temporal CNN,15 central channels,S013,0,0,2.0
+4,Temporal CNN,15 central channels,S013,0,0,2.0
+4,Temporal CNN,15 central channels,S013,1,0,2.0
+4,Temporal CNN,15 central channels,S013,1,0,2.0
+4,Temporal CNN,15 central channels,S013,0,0,2.0
+4,Temporal CNN,15 central channels,S013,1,0,2.0
+4,Temporal CNN,15 central channels,S013,0,0,2.0
+4,Temporal CNN,15 central channels,S013,0,0,2.0
+4,Temporal CNN,15 central channels,S013,1,0,2.0
+4,Temporal CNN,15 central channels,S013,0,0,2.0
+4,Temporal CNN,15 central channels,S013,1,0,2.0
+4,Temporal CNN,15 central channels,S013,0,0,2.0
+4,Temporal CNN,15 central channels,S013,0,0,2.0
+4,Temporal CNN,15 central channels,S013,1,0,2.0
+4,Temporal CNN,15 central channels,S013,0,0,2.0
+4,Temporal CNN,15 central channels,S013,1,0,2.0
+4,Temporal CNN,15 central channels,S013,0,0,2.0
+4,Temporal CNN,15 central channels,S013,1,0,2.0
+4,Temporal CNN,15 central channels,S013,1,0,2.0
+4,Temporal CNN,15 central channels,S013,0,0,2.0
+4,Temporal CNN,15 central channels,S013,0,0,2.0
+4,Temporal CNN,15 central channels,S013,1,0,2.0
+4,Temporal CNN,15 central channels,S013,0,0,2.0
+4,Temporal CNN,15 central channels,S013,1,0,2.0
+4,Temporal CNN,15 central channels,S013,0,0,2.0
+4,Temporal CNN,15 central channels,S014,0,0,2.0
+4,Temporal CNN,15 central channels,S014,1,0,2.0
+4,Temporal CNN,15 central channels,S014,0,0,2.0
+4,Temporal CNN,15 central channels,S014,1,0,2.0
+4,Temporal CNN,15 central channels,S014,0,0,2.0
+4,Temporal CNN,15 central channels,S014,1,0,2.0
+4,Temporal CNN,15 central channels,S014,1,0,2.0
+4,Temporal CNN,15 central channels,S014,0,0,2.0
+4,Temporal CNN,15 central channels,S014,0,0,2.0
+4,Temporal CNN,15 central channels,S014,1,0,2.0
+4,Temporal CNN,15 central channels,S014,1,0,2.0
+4,Temporal CNN,15 central channels,S014,0,0,2.0
+4,Temporal CNN,15 central channels,S014,1,0,2.0
+4,Temporal CNN,15 central channels,S014,0,0,2.0
+4,Temporal CNN,15 central channels,S014,1,0,2.0
+4,Temporal CNN,15 central channels,S014,1,0,2.0
+4,Temporal CNN,15 central channels,S014,0,0,2.0
+4,Temporal CNN,15 central channels,S014,0,0,2.0
+4,Temporal CNN,15 central channels,S014,1,0,2.0
+4,Temporal CNN,15 central channels,S014,1,0,2.0
+4,Temporal CNN,15 central channels,S014,0,0,2.0
+4,Temporal CNN,15 central channels,S014,1,0,2.0
+4,Temporal CNN,15 central channels,S014,0,0,2.0
+4,Temporal CNN,15 central channels,S014,1,0,2.0
+4,Temporal CNN,15 central channels,S014,0,0,2.0
+4,Temporal CNN,15 central channels,S014,1,0,2.0
+4,Temporal CNN,15 central channels,S014,0,0,2.0
+4,Temporal CNN,15 central channels,S014,0,0,2.0
+4,Temporal CNN,15 central channels,S014,1,0,2.0
+4,Temporal CNN,15 central channels,S014,1,0,2.0
+4,Temporal CNN,15 central channels,S015,0,0,2.0
+4,Temporal CNN,15 central channels,S015,1,0,2.0
+4,Temporal CNN,15 central channels,S015,0,0,2.0
+4,Temporal CNN,15 central channels,S015,1,0,2.0
+4,Temporal CNN,15 central channels,S015,1,0,2.0
+4,Temporal CNN,15 central channels,S015,0,0,2.0
+4,Temporal CNN,15 central channels,S015,1,0,2.0
+4,Temporal CNN,15 central channels,S015,0,0,2.0
+4,Temporal CNN,15 central channels,S015,1,0,2.0
+4,Temporal CNN,15 central channels,S015,0,0,2.0
+4,Temporal CNN,15 central channels,S015,1,0,2.0
+4,Temporal CNN,15 central channels,S015,0,0,2.0
+4,Temporal CNN,15 central channels,S015,1,0,2.0
+4,Temporal CNN,15 central channels,S015,0,0,2.0
+4,Temporal CNN,15 central channels,S015,1,0,2.0
+4,Temporal CNN,15 central channels,S015,1,0,2.0
+4,Temporal CNN,15 central channels,S015,0,0,2.0
+4,Temporal CNN,15 central channels,S015,0,0,2.0
+4,Temporal CNN,15 central channels,S015,1,0,2.0
+4,Temporal CNN,15 central channels,S015,1,0,2.0
+4,Temporal CNN,15 central channels,S015,0,0,2.0
+4,Temporal CNN,15 central channels,S015,0,0,2.0
+4,Temporal CNN,15 central channels,S015,1,0,2.0
+4,Temporal CNN,15 central channels,S015,1,0,2.0
+4,Temporal CNN,15 central channels,S015,0,0,2.0
+4,Temporal CNN,15 central channels,S015,0,0,2.0
+4,Temporal CNN,15 central channels,S015,1,0,2.0
+4,Temporal CNN,15 central channels,S015,1,0,2.0
+4,Temporal CNN,15 central channels,S015,0,0,2.0
+4,Temporal CNN,15 central channels,S015,1,0,2.0
+4,Temporal CNN,15 central channels,S016,1,0,2.0
+4,Temporal CNN,15 central channels,S016,0,0,2.0
+4,Temporal CNN,15 central channels,S016,0,0,2.0
+4,Temporal CNN,15 central channels,S016,1,0,2.0
+4,Temporal CNN,15 central channels,S016,0,0,2.0
+4,Temporal CNN,15 central channels,S016,1,0,2.0
+4,Temporal CNN,15 central channels,S016,0,0,2.0
+4,Temporal CNN,15 central channels,S016,1,0,2.0
+4,Temporal CNN,15 central channels,S016,0,0,2.0
+4,Temporal CNN,15 central channels,S016,1,0,2.0
+4,Temporal CNN,15 central channels,S016,0,0,2.0
+4,Temporal CNN,15 central channels,S016,1,0,2.0
+4,Temporal CNN,15 central channels,S016,1,0,2.0
+4,Temporal CNN,15 central channels,S016,0,0,2.0
+4,Temporal CNN,15 central channels,S016,0,0,2.0
+4,Temporal CNN,15 central channels,S016,0,0,2.0
+4,Temporal CNN,15 central channels,S016,1,0,2.0
+4,Temporal CNN,15 central channels,S016,1,0,2.0
+4,Temporal CNN,15 central channels,S016,0,0,2.0
+4,Temporal CNN,15 central channels,S016,1,0,2.0
+4,Temporal CNN,15 central channels,S016,0,0,2.0
+4,Temporal CNN,15 central channels,S016,0,0,2.0
+4,Temporal CNN,15 central channels,S016,1,0,2.0
+4,Temporal CNN,15 central channels,S016,1,0,2.0
+4,Temporal CNN,15 central channels,S016,0,0,2.0
+4,Temporal CNN,15 central channels,S016,1,0,2.0
+4,Temporal CNN,15 central channels,S016,0,0,2.0
+4,Temporal CNN,15 central channels,S016,0,0,2.0
+4,Temporal CNN,15 central channels,S016,1,0,2.0
+4,Temporal CNN,15 central channels,S016,1,0,2.0
+4,LSTM,15 central channels,S013,0,0,31.0
+4,LSTM,15 central channels,S013,1,0,31.0
+4,LSTM,15 central channels,S013,0,0,31.0
+4,LSTM,15 central channels,S013,1,0,31.0
+4,LSTM,15 central channels,S013,1,0,31.0
+4,LSTM,15 central channels,S013,0,0,31.0
+4,LSTM,15 central channels,S013,0,0,31.0
+4,LSTM,15 central channels,S013,1,0,31.0
+4,LSTM,15 central channels,S013,1,0,31.0
+4,LSTM,15 central channels,S013,0,0,31.0
+4,LSTM,15 central channels,S013,1,0,31.0
+4,LSTM,15 central channels,S013,0,0,31.0
+4,LSTM,15 central channels,S013,0,0,31.0
+4,LSTM,15 central channels,S013,1,0,31.0
+4,LSTM,15 central channels,S013,0,0,31.0
+4,LSTM,15 central channels,S013,1,0,31.0
+4,LSTM,15 central channels,S013,0,0,31.0
+4,LSTM,15 central channels,S013,0,0,31.0
+4,LSTM,15 central channels,S013,1,1,31.0
+4,LSTM,15 central channels,S013,0,0,31.0
+4,LSTM,15 central channels,S013,1,1,31.0
+4,LSTM,15 central channels,S013,0,0,31.0
+4,LSTM,15 central channels,S013,1,0,31.0
+4,LSTM,15 central channels,S013,1,0,31.0
+4,LSTM,15 central channels,S013,0,0,31.0
+4,LSTM,15 central channels,S013,0,0,31.0
+4,LSTM,15 central channels,S013,1,1,31.0
+4,LSTM,15 central channels,S013,0,0,31.0
+4,LSTM,15 central channels,S013,1,0,31.0
+4,LSTM,15 central channels,S013,0,0,31.0
+4,LSTM,15 central channels,S014,0,0,31.0
+4,LSTM,15 central channels,S014,1,0,31.0
+4,LSTM,15 central channels,S014,0,0,31.0
+4,LSTM,15 central channels,S014,1,1,31.0
+4,LSTM,15 central channels,S014,0,1,31.0
+4,LSTM,15 central channels,S014,1,1,31.0
+4,LSTM,15 central channels,S014,1,1,31.0
+4,LSTM,15 central channels,S014,0,0,31.0
+4,LSTM,15 central channels,S014,0,0,31.0
+4,LSTM,15 central channels,S014,1,0,31.0
+4,LSTM,15 central channels,S014,1,0,31.0
+4,LSTM,15 central channels,S014,0,0,31.0
+4,LSTM,15 central channels,S014,1,1,31.0
+4,LSTM,15 central channels,S014,0,0,31.0
+4,LSTM,15 central channels,S014,1,0,31.0
+4,LSTM,15 central channels,S014,1,0,31.0
+4,LSTM,15 central channels,S014,0,0,31.0
+4,LSTM,15 central channels,S014,0,0,31.0
+4,LSTM,15 central channels,S014,1,0,31.0
+4,LSTM,15 central channels,S014,1,0,31.0
+4,LSTM,15 central channels,S014,0,0,31.0
+4,LSTM,15 central channels,S014,1,0,31.0
+4,LSTM,15 central channels,S014,0,1,31.0
+4,LSTM,15 central channels,S014,1,0,31.0
+4,LSTM,15 central channels,S014,0,0,31.0
+4,LSTM,15 central channels,S014,1,0,31.0
+4,LSTM,15 central channels,S014,0,0,31.0
+4,LSTM,15 central channels,S014,0,0,31.0
+4,LSTM,15 central channels,S014,1,0,31.0
+4,LSTM,15 central channels,S014,1,0,31.0
+4,LSTM,15 central channels,S015,0,0,31.0
+4,LSTM,15 central channels,S015,1,0,31.0
+4,LSTM,15 central channels,S015,0,0,31.0
+4,LSTM,15 central channels,S015,1,0,31.0
+4,LSTM,15 central channels,S015,1,1,31.0
+4,LSTM,15 central channels,S015,0,0,31.0
+4,LSTM,15 central channels,S015,1,0,31.0
+4,LSTM,15 central channels,S015,0,0,31.0
+4,LSTM,15 central channels,S015,1,1,31.0
+4,LSTM,15 central channels,S015,0,1,31.0
+4,LSTM,15 central channels,S015,1,1,31.0
+4,LSTM,15 central channels,S015,0,0,31.0
+4,LSTM,15 central channels,S015,1,0,31.0
+4,LSTM,15 central channels,S015,0,0,31.0
+4,LSTM,15 central channels,S015,1,1,31.0
+4,LSTM,15 central channels,S015,1,0,31.0
+4,LSTM,15 central channels,S015,0,1,31.0
+4,LSTM,15 central channels,S015,0,0,31.0
+4,LSTM,15 central channels,S015,1,0,31.0
+4,LSTM,15 central channels,S015,1,0,31.0
+4,LSTM,15 central channels,S015,0,0,31.0
+4,LSTM,15 central channels,S015,0,0,31.0
+4,LSTM,15 central channels,S015,1,0,31.0
+4,LSTM,15 central channels,S015,1,0,31.0
+4,LSTM,15 central channels,S015,0,0,31.0
+4,LSTM,15 central channels,S015,0,0,31.0
+4,LSTM,15 central channels,S015,1,1,31.0
+4,LSTM,15 central channels,S015,1,1,31.0
+4,LSTM,15 central channels,S015,0,0,31.0
+4,LSTM,15 central channels,S015,1,0,31.0
+4,LSTM,15 central channels,S016,1,0,31.0
+4,LSTM,15 central channels,S016,0,0,31.0
+4,LSTM,15 central channels,S016,0,1,31.0
+4,LSTM,15 central channels,S016,1,0,31.0
+4,LSTM,15 central channels,S016,0,0,31.0
+4,LSTM,15 central channels,S016,1,0,31.0
+4,LSTM,15 central channels,S016,0,0,31.0
+4,LSTM,15 central channels,S016,1,1,31.0
+4,LSTM,15 central channels,S016,0,1,31.0
+4,LSTM,15 central channels,S016,1,0,31.0
+4,LSTM,15 central channels,S016,0,0,31.0
+4,LSTM,15 central channels,S016,1,1,31.0
+4,LSTM,15 central channels,S016,1,1,31.0
+4,LSTM,15 central channels,S016,0,0,31.0
+4,LSTM,15 central channels,S016,0,0,31.0
+4,LSTM,15 central channels,S016,0,0,31.0
+4,LSTM,15 central channels,S016,1,0,31.0
+4,LSTM,15 central channels,S016,1,0,31.0
+4,LSTM,15 central channels,S016,0,1,31.0
+4,LSTM,15 central channels,S016,1,0,31.0
+4,LSTM,15 central channels,S016,0,0,31.0
+4,LSTM,15 central channels,S016,0,0,31.0
+4,LSTM,15 central channels,S016,1,0,31.0
+4,LSTM,15 central channels,S016,1,0,31.0
+4,LSTM,15 central channels,S016,0,1,31.0
+4,LSTM,15 central channels,S016,1,1,31.0
+4,LSTM,15 central channels,S016,0,0,31.0
+4,LSTM,15 central channels,S016,0,0,31.0
+4,LSTM,15 central channels,S016,1,0,31.0
+4,LSTM,15 central channels,S016,1,1,31.0
+5,CSP + LDA,64 channels,S017,1,1,
+5,CSP + LDA,64 channels,S017,0,1,
+5,CSP + LDA,64 channels,S017,0,1,
+5,CSP + LDA,64 channels,S017,1,1,
+5,CSP + LDA,64 channels,S017,0,1,
+5,CSP + LDA,64 channels,S017,1,1,
+5,CSP + LDA,64 channels,S017,0,1,
+5,CSP + LDA,64 channels,S017,1,1,
+5,CSP + LDA,64 channels,S017,0,1,
+5,CSP + LDA,64 channels,S017,1,1,
+5,CSP + LDA,64 channels,S017,1,1,
+5,CSP + LDA,64 channels,S017,0,1,
+5,CSP + LDA,64 channels,S017,1,1,
+5,CSP + LDA,64 channels,S017,0,1,
+5,CSP + LDA,64 channels,S017,0,1,
+5,CSP + LDA,64 channels,S017,0,1,
+5,CSP + LDA,64 channels,S017,1,1,
+5,CSP + LDA,64 channels,S017,0,1,
+5,CSP + LDA,64 channels,S017,1,1,
+5,CSP + LDA,64 channels,S017,1,1,
+5,CSP + LDA,64 channels,S017,0,1,
+5,CSP + LDA,64 channels,S017,1,1,
+5,CSP + LDA,64 channels,S017,0,1,
+5,CSP + LDA,64 channels,S017,0,1,
+5,CSP + LDA,64 channels,S017,1,0,
+5,CSP + LDA,64 channels,S017,1,1,
+5,CSP + LDA,64 channels,S017,0,1,
+5,CSP + LDA,64 channels,S017,0,1,
+5,CSP + LDA,64 channels,S017,1,1,
+5,CSP + LDA,64 channels,S017,0,1,
+5,CSP + LDA,64 channels,S018,1,1,
+5,CSP + LDA,64 channels,S018,0,1,
+5,CSP + LDA,64 channels,S018,0,1,
+5,CSP + LDA,64 channels,S018,1,1,
+5,CSP + LDA,64 channels,S018,0,1,
+5,CSP + LDA,64 channels,S018,1,1,
+5,CSP + LDA,64 channels,S018,1,1,
+5,CSP + LDA,64 channels,S018,0,1,
+5,CSP + LDA,64 channels,S018,1,1,
+5,CSP + LDA,64 channels,S018,0,1,
+5,CSP + LDA,64 channels,S018,0,1,
+5,CSP + LDA,64 channels,S018,1,1,
+5,CSP + LDA,64 channels,S018,1,1,
+5,CSP + LDA,64 channels,S018,0,1,
+5,CSP + LDA,64 channels,S018,0,1,
+5,CSP + LDA,64 channels,S018,1,1,
+5,CSP + LDA,64 channels,S018,0,1,
+5,CSP + LDA,64 channels,S018,1,1,
+5,CSP + LDA,64 channels,S018,0,1,
+5,CSP + LDA,64 channels,S018,1,1,
+5,CSP + LDA,64 channels,S018,0,1,
+5,CSP + LDA,64 channels,S018,1,1,
+5,CSP + LDA,64 channels,S018,0,1,
+5,CSP + LDA,64 channels,S018,0,1,
+5,CSP + LDA,64 channels,S018,1,1,
+5,CSP + LDA,64 channels,S018,1,1,
+5,CSP + LDA,64 channels,S018,0,1,
+5,CSP + LDA,64 channels,S018,0,1,
+5,CSP + LDA,64 channels,S018,1,1,
+5,CSP + LDA,64 channels,S018,1,1,
+5,CSP + LDA,64 channels,S019,1,1,
+5,CSP + LDA,64 channels,S019,0,0,
+5,CSP + LDA,64 channels,S019,0,1,
+5,CSP + LDA,64 channels,S019,1,1,
+5,CSP + LDA,64 channels,S019,0,0,
+5,CSP + LDA,64 channels,S019,1,1,
+5,CSP + LDA,64 channels,S019,0,0,
+5,CSP + LDA,64 channels,S019,1,1,
+5,CSP + LDA,64 channels,S019,0,0,
+5,CSP + LDA,64 channels,S019,1,0,
+5,CSP + LDA,64 channels,S019,0,0,
+5,CSP + LDA,64 channels,S019,1,0,
+5,CSP + LDA,64 channels,S019,0,0,
+5,CSP + LDA,64 channels,S019,1,0,
+5,CSP + LDA,64 channels,S019,0,0,
+5,CSP + LDA,64 channels,S019,1,1,
+5,CSP + LDA,64 channels,S019,0,0,
+5,CSP + LDA,64 channels,S019,1,0,
+5,CSP + LDA,64 channels,S019,0,0,
+5,CSP + LDA,64 channels,S019,0,0,
+5,CSP + LDA,64 channels,S019,1,0,
+5,CSP + LDA,64 channels,S019,0,0,
+5,CSP + LDA,64 channels,S019,1,0,
+5,CSP + LDA,64 channels,S019,0,0,
+5,CSP + LDA,64 channels,S019,1,0,
+5,CSP + LDA,64 channels,S019,0,0,
+5,CSP + LDA,64 channels,S019,1,0,
+5,CSP + LDA,64 channels,S019,0,0,
+5,CSP + LDA,64 channels,S019,1,0,
+5,CSP + LDA,64 channels,S019,0,0,
+5,CSP + LDA,64 channels,S020,0,1,
+5,CSP + LDA,64 channels,S020,1,1,
+5,CSP + LDA,64 channels,S020,1,1,
+5,CSP + LDA,64 channels,S020,0,1,
+5,CSP + LDA,64 channels,S020,1,1,
+5,CSP + LDA,64 channels,S020,0,1,
+5,CSP + LDA,64 channels,S020,1,1,
+5,CSP + LDA,64 channels,S020,0,1,
+5,CSP + LDA,64 channels,S020,1,1,
+5,CSP + LDA,64 channels,S020,0,1,
+5,CSP + LDA,64 channels,S020,1,1,
+5,CSP + LDA,64 channels,S020,0,1,
+5,CSP + LDA,64 channels,S020,1,1,
+5,CSP + LDA,64 channels,S020,0,1,
+5,CSP + LDA,64 channels,S020,1,1,
+5,CSP + LDA,64 channels,S020,1,1,
+5,CSP + LDA,64 channels,S020,0,1,
+5,CSP + LDA,64 channels,S020,1,1,
+5,CSP + LDA,64 channels,S020,0,1,
+5,CSP + LDA,64 channels,S020,1,1,
+5,CSP + LDA,64 channels,S020,0,1,
+5,CSP + LDA,64 channels,S020,0,1,
+5,CSP + LDA,64 channels,S020,1,1,
+5,CSP + LDA,64 channels,S020,1,1,
+5,CSP + LDA,64 channels,S020,0,1,
+5,CSP + LDA,64 channels,S020,1,1,
+5,CSP + LDA,64 channels,S020,0,1,
+5,CSP + LDA,64 channels,S020,1,1,
+5,CSP + LDA,64 channels,S020,0,1,
+5,CSP + LDA,64 channels,S020,1,1,
+5,Temporal CNN,64 channels,S017,1,0,5.0
+5,Temporal CNN,64 channels,S017,0,1,5.0
+5,Temporal CNN,64 channels,S017,0,0,5.0
+5,Temporal CNN,64 channels,S017,1,1,5.0
+5,Temporal CNN,64 channels,S017,0,0,5.0
+5,Temporal CNN,64 channels,S017,1,1,5.0
+5,Temporal CNN,64 channels,S017,0,1,5.0
+5,Temporal CNN,64 channels,S017,1,1,5.0
+5,Temporal CNN,64 channels,S017,0,0,5.0
+5,Temporal CNN,64 channels,S017,1,0,5.0
+5,Temporal CNN,64 channels,S017,1,1,5.0
+5,Temporal CNN,64 channels,S017,0,0,5.0
+5,Temporal CNN,64 channels,S017,1,0,5.0
+5,Temporal CNN,64 channels,S017,0,1,5.0
+5,Temporal CNN,64 channels,S017,0,0,5.0
+5,Temporal CNN,64 channels,S017,0,0,5.0
+5,Temporal CNN,64 channels,S017,1,1,5.0
+5,Temporal CNN,64 channels,S017,0,1,5.0
+5,Temporal CNN,64 channels,S017,1,0,5.0
+5,Temporal CNN,64 channels,S017,1,1,5.0
+5,Temporal CNN,64 channels,S017,0,0,5.0
+5,Temporal CNN,64 channels,S017,1,1,5.0
+5,Temporal CNN,64 channels,S017,0,1,5.0
+5,Temporal CNN,64 channels,S017,0,0,5.0
+5,Temporal CNN,64 channels,S017,1,0,5.0
+5,Temporal CNN,64 channels,S017,1,1,5.0
+5,Temporal CNN,64 channels,S017,0,0,5.0
+5,Temporal CNN,64 channels,S017,0,0,5.0
+5,Temporal CNN,64 channels,S017,1,0,5.0
+5,Temporal CNN,64 channels,S017,0,1,5.0
+5,Temporal CNN,64 channels,S018,1,1,5.0
+5,Temporal CNN,64 channels,S018,0,1,5.0
+5,Temporal CNN,64 channels,S018,0,1,5.0
+5,Temporal CNN,64 channels,S018,1,1,5.0
+5,Temporal CNN,64 channels,S018,0,1,5.0
+5,Temporal CNN,64 channels,S018,1,1,5.0
+5,Temporal CNN,64 channels,S018,1,1,5.0
+5,Temporal CNN,64 channels,S018,0,1,5.0
+5,Temporal CNN,64 channels,S018,1,1,5.0
+5,Temporal CNN,64 channels,S018,0,1,5.0
+5,Temporal CNN,64 channels,S018,0,1,5.0
+5,Temporal CNN,64 channels,S018,1,1,5.0
+5,Temporal CNN,64 channels,S018,1,1,5.0
+5,Temporal CNN,64 channels,S018,0,1,5.0
+5,Temporal CNN,64 channels,S018,0,1,5.0
+5,Temporal CNN,64 channels,S018,1,1,5.0
+5,Temporal CNN,64 channels,S018,0,1,5.0
+5,Temporal CNN,64 channels,S018,1,1,5.0
+5,Temporal CNN,64 channels,S018,0,1,5.0
+5,Temporal CNN,64 channels,S018,1,1,5.0
+5,Temporal CNN,64 channels,S018,0,1,5.0
+5,Temporal CNN,64 channels,S018,1,1,5.0
+5,Temporal CNN,64 channels,S018,0,1,5.0
+5,Temporal CNN,64 channels,S018,0,1,5.0
+5,Temporal CNN,64 channels,S018,1,1,5.0
+5,Temporal CNN,64 channels,S018,1,1,5.0
+5,Temporal CNN,64 channels,S018,0,1,5.0
+5,Temporal CNN,64 channels,S018,0,1,5.0
+5,Temporal CNN,64 channels,S018,1,1,5.0
+5,Temporal CNN,64 channels,S018,1,1,5.0
+5,Temporal CNN,64 channels,S019,1,1,5.0
+5,Temporal CNN,64 channels,S019,0,0,5.0
+5,Temporal CNN,64 channels,S019,0,0,5.0
+5,Temporal CNN,64 channels,S019,1,0,5.0
+5,Temporal CNN,64 channels,S019,0,1,5.0
+5,Temporal CNN,64 channels,S019,1,0,5.0
+5,Temporal CNN,64 channels,S019,0,0,5.0
+5,Temporal CNN,64 channels,S019,1,0,5.0
+5,Temporal CNN,64 channels,S019,0,0,5.0
+5,Temporal CNN,64 channels,S019,1,0,5.0
+5,Temporal CNN,64 channels,S019,0,1,5.0
+5,Temporal CNN,64 channels,S019,1,0,5.0
+5,Temporal CNN,64 channels,S019,0,0,5.0
+5,Temporal CNN,64 channels,S019,1,0,5.0
+5,Temporal CNN,64 channels,S019,0,1,5.0
+5,Temporal CNN,64 channels,S019,1,1,5.0
+5,Temporal CNN,64 channels,S019,0,1,5.0
+5,Temporal CNN,64 channels,S019,1,0,5.0
+5,Temporal CNN,64 channels,S019,0,1,5.0
+5,Temporal CNN,64 channels,S019,0,0,5.0
+5,Temporal CNN,64 channels,S019,1,0,5.0
+5,Temporal CNN,64 channels,S019,0,0,5.0
+5,Temporal CNN,64 channels,S019,1,0,5.0
+5,Temporal CNN,64 channels,S019,0,1,5.0
+5,Temporal CNN,64 channels,S019,1,0,5.0
+5,Temporal CNN,64 channels,S019,0,1,5.0
+5,Temporal CNN,64 channels,S019,1,1,5.0
+5,Temporal CNN,64 channels,S019,0,0,5.0
+5,Temporal CNN,64 channels,S019,1,0,5.0
+5,Temporal CNN,64 channels,S019,0,0,5.0
+5,Temporal CNN,64 channels,S020,0,0,5.0
+5,Temporal CNN,64 channels,S020,1,1,5.0
+5,Temporal CNN,64 channels,S020,1,1,5.0
+5,Temporal CNN,64 channels,S020,0,1,5.0
+5,Temporal CNN,64 channels,S020,1,1,5.0
+5,Temporal CNN,64 channels,S020,0,1,5.0
+5,Temporal CNN,64 channels,S020,1,1,5.0
+5,Temporal CNN,64 channels,S020,0,1,5.0
+5,Temporal CNN,64 channels,S020,1,1,5.0
+5,Temporal CNN,64 channels,S020,0,1,5.0
+5,Temporal CNN,64 channels,S020,1,1,5.0
+5,Temporal CNN,64 channels,S020,0,1,5.0
+5,Temporal CNN,64 channels,S020,1,1,5.0
+5,Temporal CNN,64 channels,S020,0,1,5.0
+5,Temporal CNN,64 channels,S020,1,1,5.0
+5,Temporal CNN,64 channels,S020,1,1,5.0
+5,Temporal CNN,64 channels,S020,0,1,5.0
+5,Temporal CNN,64 channels,S020,1,1,5.0
+5,Temporal CNN,64 channels,S020,0,1,5.0
+5,Temporal CNN,64 channels,S020,1,0,5.0
+5,Temporal CNN,64 channels,S020,0,1,5.0
+5,Temporal CNN,64 channels,S020,0,1,5.0
+5,Temporal CNN,64 channels,S020,1,1,5.0
+5,Temporal CNN,64 channels,S020,1,1,5.0
+5,Temporal CNN,64 channels,S020,0,1,5.0
+5,Temporal CNN,64 channels,S020,1,1,5.0
+5,Temporal CNN,64 channels,S020,0,1,5.0
+5,Temporal CNN,64 channels,S020,1,1,5.0
+5,Temporal CNN,64 channels,S020,0,1,5.0
+5,Temporal CNN,64 channels,S020,1,1,5.0
+5,LSTM,64 channels,S017,1,0,16.0
+5,LSTM,64 channels,S017,0,0,16.0
+5,LSTM,64 channels,S017,0,0,16.0
+5,LSTM,64 channels,S017,1,0,16.0
+5,LSTM,64 channels,S017,0,0,16.0
+5,LSTM,64 channels,S017,1,0,16.0
+5,LSTM,64 channels,S017,0,1,16.0
+5,LSTM,64 channels,S017,1,0,16.0
+5,LSTM,64 channels,S017,0,0,16.0
+5,LSTM,64 channels,S017,1,0,16.0
+5,LSTM,64 channels,S017,1,0,16.0
+5,LSTM,64 channels,S017,0,0,16.0
+5,LSTM,64 channels,S017,1,1,16.0
+5,LSTM,64 channels,S017,0,0,16.0
+5,LSTM,64 channels,S017,0,0,16.0
+5,LSTM,64 channels,S017,0,0,16.0
+5,LSTM,64 channels,S017,1,0,16.0
+5,LSTM,64 channels,S017,0,0,16.0
+5,LSTM,64 channels,S017,1,1,16.0
+5,LSTM,64 channels,S017,1,0,16.0
+5,LSTM,64 channels,S017,0,0,16.0
+5,LSTM,64 channels,S017,1,1,16.0
+5,LSTM,64 channels,S017,0,0,16.0
+5,LSTM,64 channels,S017,0,0,16.0
+5,LSTM,64 channels,S017,1,0,16.0
+5,LSTM,64 channels,S017,1,0,16.0
+5,LSTM,64 channels,S017,0,0,16.0
+5,LSTM,64 channels,S017,0,0,16.0
+5,LSTM,64 channels,S017,1,0,16.0
+5,LSTM,64 channels,S017,0,0,16.0
+5,LSTM,64 channels,S018,1,1,16.0
+5,LSTM,64 channels,S018,0,1,16.0
+5,LSTM,64 channels,S018,0,1,16.0
+5,LSTM,64 channels,S018,1,1,16.0
+5,LSTM,64 channels,S018,0,1,16.0
+5,LSTM,64 channels,S018,1,1,16.0
+5,LSTM,64 channels,S018,1,1,16.0
+5,LSTM,64 channels,S018,0,1,16.0
+5,LSTM,64 channels,S018,1,1,16.0
+5,LSTM,64 channels,S018,0,1,16.0
+5,LSTM,64 channels,S018,0,1,16.0
+5,LSTM,64 channels,S018,1,1,16.0
+5,LSTM,64 channels,S018,1,1,16.0
+5,LSTM,64 channels,S018,0,1,16.0
+5,LSTM,64 channels,S018,0,1,16.0
+5,LSTM,64 channels,S018,1,1,16.0
+5,LSTM,64 channels,S018,0,1,16.0
+5,LSTM,64 channels,S018,1,1,16.0
+5,LSTM,64 channels,S018,0,1,16.0
+5,LSTM,64 channels,S018,1,1,16.0
+5,LSTM,64 channels,S018,0,1,16.0
+5,LSTM,64 channels,S018,1,1,16.0
+5,LSTM,64 channels,S018,0,1,16.0
+5,LSTM,64 channels,S018,0,1,16.0
+5,LSTM,64 channels,S018,1,1,16.0
+5,LSTM,64 channels,S018,1,1,16.0
+5,LSTM,64 channels,S018,0,1,16.0
+5,LSTM,64 channels,S018,0,1,16.0
+5,LSTM,64 channels,S018,1,1,16.0
+5,LSTM,64 channels,S018,1,1,16.0
+5,LSTM,64 channels,S019,1,1,16.0
+5,LSTM,64 channels,S019,0,0,16.0
+5,LSTM,64 channels,S019,0,1,16.0
+5,LSTM,64 channels,S019,1,1,16.0
+5,LSTM,64 channels,S019,0,1,16.0
+5,LSTM,64 channels,S019,1,1,16.0
+5,LSTM,64 channels,S019,0,1,16.0
+5,LSTM,64 channels,S019,1,1,16.0
+5,LSTM,64 channels,S019,0,1,16.0
+5,LSTM,64 channels,S019,1,1,16.0
+5,LSTM,64 channels,S019,0,0,16.0
+5,LSTM,64 channels,S019,1,1,16.0
+5,LSTM,64 channels,S019,0,1,16.0
+5,LSTM,64 channels,S019,1,0,16.0
+5,LSTM,64 channels,S019,0,1,16.0
+5,LSTM,64 channels,S019,1,1,16.0
+5,LSTM,64 channels,S019,0,1,16.0
+5,LSTM,64 channels,S019,1,1,16.0
+5,LSTM,64 channels,S019,0,0,16.0
+5,LSTM,64 channels,S019,0,0,16.0
+5,LSTM,64 channels,S019,1,0,16.0
+5,LSTM,64 channels,S019,0,0,16.0
+5,LSTM,64 channels,S019,1,0,16.0
+5,LSTM,64 channels,S019,0,0,16.0
+5,LSTM,64 channels,S019,1,1,16.0
+5,LSTM,64 channels,S019,0,0,16.0
+5,LSTM,64 channels,S019,1,0,16.0
+5,LSTM,64 channels,S019,0,0,16.0
+5,LSTM,64 channels,S019,1,0,16.0
+5,LSTM,64 channels,S019,0,1,16.0
+5,LSTM,64 channels,S020,0,1,16.0
+5,LSTM,64 channels,S020,1,1,16.0
+5,LSTM,64 channels,S020,1,1,16.0
+5,LSTM,64 channels,S020,0,1,16.0
+5,LSTM,64 channels,S020,1,1,16.0
+5,LSTM,64 channels,S020,0,1,16.0
+5,LSTM,64 channels,S020,1,1,16.0
+5,LSTM,64 channels,S020,0,1,16.0
+5,LSTM,64 channels,S020,1,1,16.0
+5,LSTM,64 channels,S020,0,1,16.0
+5,LSTM,64 channels,S020,1,1,16.0
+5,LSTM,64 channels,S020,0,1,16.0
+5,LSTM,64 channels,S020,1,1,16.0
+5,LSTM,64 channels,S020,0,1,16.0
+5,LSTM,64 channels,S020,1,1,16.0
+5,LSTM,64 channels,S020,1,1,16.0
+5,LSTM,64 channels,S020,0,1,16.0
+5,LSTM,64 channels,S020,1,1,16.0
+5,LSTM,64 channels,S020,0,1,16.0
+5,LSTM,64 channels,S020,1,1,16.0
+5,LSTM,64 channels,S020,0,1,16.0
+5,LSTM,64 channels,S020,0,1,16.0
+5,LSTM,64 channels,S020,1,1,16.0
+5,LSTM,64 channels,S020,1,1,16.0
+5,LSTM,64 channels,S020,0,1,16.0
+5,LSTM,64 channels,S020,1,1,16.0
+5,LSTM,64 channels,S020,0,1,16.0
+5,LSTM,64 channels,S020,1,1,16.0
+5,LSTM,64 channels,S020,0,1,16.0
+5,LSTM,64 channels,S020,1,1,16.0
+5,CSP + LDA,15 central channels,S017,1,0,
+5,CSP + LDA,15 central channels,S017,0,0,
+5,CSP + LDA,15 central channels,S017,0,0,
+5,CSP + LDA,15 central channels,S017,1,0,
+5,CSP + LDA,15 central channels,S017,0,0,
+5,CSP + LDA,15 central channels,S017,1,0,
+5,CSP + LDA,15 central channels,S017,0,0,
+5,CSP + LDA,15 central channels,S017,1,0,
+5,CSP + LDA,15 central channels,S017,0,0,
+5,CSP + LDA,15 central channels,S017,1,0,
+5,CSP + LDA,15 central channels,S017,1,0,
+5,CSP + LDA,15 central channels,S017,0,0,
+5,CSP + LDA,15 central channels,S017,1,0,
+5,CSP + LDA,15 central channels,S017,0,0,
+5,CSP + LDA,15 central channels,S017,0,1,
+5,CSP + LDA,15 central channels,S017,0,0,
+5,CSP + LDA,15 central channels,S017,1,0,
+5,CSP + LDA,15 central channels,S017,0,1,
+5,CSP + LDA,15 central channels,S017,1,1,
+5,CSP + LDA,15 central channels,S017,1,0,
+5,CSP + LDA,15 central channels,S017,0,0,
+5,CSP + LDA,15 central channels,S017,1,0,
+5,CSP + LDA,15 central channels,S017,0,0,
+5,CSP + LDA,15 central channels,S017,0,0,
+5,CSP + LDA,15 central channels,S017,1,0,
+5,CSP + LDA,15 central channels,S017,1,0,
+5,CSP + LDA,15 central channels,S017,0,0,
+5,CSP + LDA,15 central channels,S017,0,0,
+5,CSP + LDA,15 central channels,S017,1,1,
+5,CSP + LDA,15 central channels,S017,0,0,
+5,CSP + LDA,15 central channels,S018,1,1,
+5,CSP + LDA,15 central channels,S018,0,1,
+5,CSP + LDA,15 central channels,S018,0,1,
+5,CSP + LDA,15 central channels,S018,1,1,
+5,CSP + LDA,15 central channels,S018,0,1,
+5,CSP + LDA,15 central channels,S018,1,1,
+5,CSP + LDA,15 central channels,S018,1,1,
+5,CSP + LDA,15 central channels,S018,0,1,
+5,CSP + LDA,15 central channels,S018,1,1,
+5,CSP + LDA,15 central channels,S018,0,1,
+5,CSP + LDA,15 central channels,S018,0,1,
+5,CSP + LDA,15 central channels,S018,1,1,
+5,CSP + LDA,15 central channels,S018,1,1,
+5,CSP + LDA,15 central channels,S018,0,1,
+5,CSP + LDA,15 central channels,S018,0,1,
+5,CSP + LDA,15 central channels,S018,1,1,
+5,CSP + LDA,15 central channels,S018,0,1,
+5,CSP + LDA,15 central channels,S018,1,1,
+5,CSP + LDA,15 central channels,S018,0,1,
+5,CSP + LDA,15 central channels,S018,1,1,
+5,CSP + LDA,15 central channels,S018,0,1,
+5,CSP + LDA,15 central channels,S018,1,1,
+5,CSP + LDA,15 central channels,S018,0,1,
+5,CSP + LDA,15 central channels,S018,0,1,
+5,CSP + LDA,15 central channels,S018,1,1,
+5,CSP + LDA,15 central channels,S018,1,1,
+5,CSP + LDA,15 central channels,S018,0,1,
+5,CSP + LDA,15 central channels,S018,0,1,
+5,CSP + LDA,15 central channels,S018,1,1,
+5,CSP + LDA,15 central channels,S018,1,1,
+5,CSP + LDA,15 central channels,S019,1,0,
+5,CSP + LDA,15 central channels,S019,0,0,
+5,CSP + LDA,15 central channels,S019,0,1,
+5,CSP + LDA,15 central channels,S019,1,1,
+5,CSP + LDA,15 central channels,S019,0,1,
+5,CSP + LDA,15 central channels,S019,1,1,
+5,CSP + LDA,15 central channels,S019,0,0,
+5,CSP + LDA,15 central channels,S019,1,1,
+5,CSP + LDA,15 central channels,S019,0,0,
+5,CSP + LDA,15 central channels,S019,1,1,
+5,CSP + LDA,15 central channels,S019,0,0,
+5,CSP + LDA,15 central channels,S019,1,1,
+5,CSP + LDA,15 central channels,S019,0,0,
+5,CSP + LDA,15 central channels,S019,1,0,
+5,CSP + LDA,15 central channels,S019,0,0,
+5,CSP + LDA,15 central channels,S019,1,1,
+5,CSP + LDA,15 central channels,S019,0,0,
+5,CSP + LDA,15 central channels,S019,1,1,
+5,CSP + LDA,15 central channels,S019,0,1,
+5,CSP + LDA,15 central channels,S019,0,0,
+5,CSP + LDA,15 central channels,S019,1,1,
+5,CSP + LDA,15 central channels,S019,0,0,
+5,CSP + LDA,15 central channels,S019,1,0,
+5,CSP + LDA,15 central channels,S019,0,0,
+5,CSP + LDA,15 central channels,S019,1,1,
+5,CSP + LDA,15 central channels,S019,0,0,
+5,CSP + LDA,15 central channels,S019,1,1,
+5,CSP + LDA,15 central channels,S019,0,1,
+5,CSP + LDA,15 central channels,S019,1,1,
+5,CSP + LDA,15 central channels,S019,0,0,
+5,CSP + LDA,15 central channels,S020,0,1,
+5,CSP + LDA,15 central channels,S020,1,1,
+5,CSP + LDA,15 central channels,S020,1,1,
+5,CSP + LDA,15 central channels,S020,0,1,
+5,CSP + LDA,15 central channels,S020,1,0,
+5,CSP + LDA,15 central channels,S020,0,1,
+5,CSP + LDA,15 central channels,S020,1,0,
+5,CSP + LDA,15 central channels,S020,0,1,
+5,CSP + LDA,15 central channels,S020,1,0,
+5,CSP + LDA,15 central channels,S020,0,0,
+5,CSP + LDA,15 central channels,S020,1,0,
+5,CSP + LDA,15 central channels,S020,0,0,
+5,CSP + LDA,15 central channels,S020,1,0,
+5,CSP + LDA,15 central channels,S020,0,1,
+5,CSP + LDA,15 central channels,S020,1,0,
+5,CSP + LDA,15 central channels,S020,1,0,
+5,CSP + LDA,15 central channels,S020,0,0,
+5,CSP + LDA,15 central channels,S020,1,1,
+5,CSP + LDA,15 central channels,S020,0,0,
+5,CSP + LDA,15 central channels,S020,1,0,
+5,CSP + LDA,15 central channels,S020,0,0,
+5,CSP + LDA,15 central channels,S020,0,0,
+5,CSP + LDA,15 central channels,S020,1,0,
+5,CSP + LDA,15 central channels,S020,1,0,
+5,CSP + LDA,15 central channels,S020,0,0,
+5,CSP + LDA,15 central channels,S020,1,1,
+5,CSP + LDA,15 central channels,S020,0,0,
+5,CSP + LDA,15 central channels,S020,1,0,
+5,CSP + LDA,15 central channels,S020,0,0,
+5,CSP + LDA,15 central channels,S020,1,0,
+5,Temporal CNN,15 central channels,S017,1,1,20.0
+5,Temporal CNN,15 central channels,S017,0,0,20.0
+5,Temporal CNN,15 central channels,S017,0,1,20.0
+5,Temporal CNN,15 central channels,S017,1,1,20.0
+5,Temporal CNN,15 central channels,S017,0,1,20.0
+5,Temporal CNN,15 central channels,S017,1,1,20.0
+5,Temporal CNN,15 central channels,S017,0,0,20.0
+5,Temporal CNN,15 central channels,S017,1,1,20.0
+5,Temporal CNN,15 central channels,S017,0,1,20.0
+5,Temporal CNN,15 central channels,S017,1,1,20.0
+5,Temporal CNN,15 central channels,S017,1,1,20.0
+5,Temporal CNN,15 central channels,S017,0,0,20.0
+5,Temporal CNN,15 central channels,S017,1,0,20.0
+5,Temporal CNN,15 central channels,S017,0,1,20.0
+5,Temporal CNN,15 central channels,S017,0,1,20.0
+5,Temporal CNN,15 central channels,S017,0,0,20.0
+5,Temporal CNN,15 central channels,S017,1,1,20.0
+5,Temporal CNN,15 central channels,S017,0,1,20.0
+5,Temporal CNN,15 central channels,S017,1,1,20.0
+5,Temporal CNN,15 central channels,S017,1,1,20.0
+5,Temporal CNN,15 central channels,S017,0,1,20.0
+5,Temporal CNN,15 central channels,S017,1,1,20.0
+5,Temporal CNN,15 central channels,S017,0,1,20.0
+5,Temporal CNN,15 central channels,S017,0,1,20.0
+5,Temporal CNN,15 central channels,S017,1,0,20.0
+5,Temporal CNN,15 central channels,S017,1,1,20.0
+5,Temporal CNN,15 central channels,S017,0,1,20.0
+5,Temporal CNN,15 central channels,S017,0,0,20.0
+5,Temporal CNN,15 central channels,S017,1,1,20.0
+5,Temporal CNN,15 central channels,S017,0,1,20.0
+5,Temporal CNN,15 central channels,S018,1,0,20.0
+5,Temporal CNN,15 central channels,S018,0,0,20.0
+5,Temporal CNN,15 central channels,S018,0,0,20.0
+5,Temporal CNN,15 central channels,S018,1,0,20.0
+5,Temporal CNN,15 central channels,S018,0,0,20.0
+5,Temporal CNN,15 central channels,S018,1,0,20.0
+5,Temporal CNN,15 central channels,S018,1,0,20.0
+5,Temporal CNN,15 central channels,S018,0,0,20.0
+5,Temporal CNN,15 central channels,S018,1,0,20.0
+5,Temporal CNN,15 central channels,S018,0,0,20.0
+5,Temporal CNN,15 central channels,S018,0,0,20.0
+5,Temporal CNN,15 central channels,S018,1,0,20.0
+5,Temporal CNN,15 central channels,S018,1,0,20.0
+5,Temporal CNN,15 central channels,S018,0,0,20.0
+5,Temporal CNN,15 central channels,S018,0,0,20.0
+5,Temporal CNN,15 central channels,S018,1,0,20.0
+5,Temporal CNN,15 central channels,S018,0,0,20.0
+5,Temporal CNN,15 central channels,S018,1,0,20.0
+5,Temporal CNN,15 central channels,S018,0,0,20.0
+5,Temporal CNN,15 central channels,S018,1,0,20.0
+5,Temporal CNN,15 central channels,S018,0,0,20.0
+5,Temporal CNN,15 central channels,S018,1,0,20.0
+5,Temporal CNN,15 central channels,S018,0,0,20.0
+5,Temporal CNN,15 central channels,S018,0,0,20.0
+5,Temporal CNN,15 central channels,S018,1,0,20.0
+5,Temporal CNN,15 central channels,S018,1,0,20.0
+5,Temporal CNN,15 central channels,S018,0,0,20.0
+5,Temporal CNN,15 central channels,S018,0,0,20.0
+5,Temporal CNN,15 central channels,S018,1,0,20.0
+5,Temporal CNN,15 central channels,S018,1,0,20.0
+5,Temporal CNN,15 central channels,S019,1,1,20.0
+5,Temporal CNN,15 central channels,S019,0,1,20.0
+5,Temporal CNN,15 central channels,S019,0,1,20.0
+5,Temporal CNN,15 central channels,S019,1,1,20.0
+5,Temporal CNN,15 central channels,S019,0,1,20.0
+5,Temporal CNN,15 central channels,S019,1,1,20.0
+5,Temporal CNN,15 central channels,S019,0,1,20.0
+5,Temporal CNN,15 central channels,S019,1,1,20.0
+5,Temporal CNN,15 central channels,S019,0,1,20.0
+5,Temporal CNN,15 central channels,S019,1,1,20.0
+5,Temporal CNN,15 central channels,S019,0,1,20.0
+5,Temporal CNN,15 central channels,S019,1,1,20.0
+5,Temporal CNN,15 central channels,S019,0,1,20.0
+5,Temporal CNN,15 central channels,S019,1,1,20.0
+5,Temporal CNN,15 central channels,S019,0,1,20.0
+5,Temporal CNN,15 central channels,S019,1,1,20.0
+5,Temporal CNN,15 central channels,S019,0,1,20.0
+5,Temporal CNN,15 central channels,S019,1,1,20.0
+5,Temporal CNN,15 central channels,S019,0,1,20.0
+5,Temporal CNN,15 central channels,S019,0,0,20.0
+5,Temporal CNN,15 central channels,S019,1,1,20.0
+5,Temporal CNN,15 central channels,S019,0,1,20.0
+5,Temporal CNN,15 central channels,S019,1,1,20.0
+5,Temporal CNN,15 central channels,S019,0,1,20.0
+5,Temporal CNN,15 central channels,S019,1,1,20.0
+5,Temporal CNN,15 central channels,S019,0,1,20.0
+5,Temporal CNN,15 central channels,S019,1,1,20.0
+5,Temporal CNN,15 central channels,S019,0,1,20.0
+5,Temporal CNN,15 central channels,S019,1,1,20.0
+5,Temporal CNN,15 central channels,S019,0,1,20.0
+5,Temporal CNN,15 central channels,S020,0,0,20.0
+5,Temporal CNN,15 central channels,S020,1,0,20.0
+5,Temporal CNN,15 central channels,S020,1,0,20.0
+5,Temporal CNN,15 central channels,S020,0,0,20.0
+5,Temporal CNN,15 central channels,S020,1,0,20.0
+5,Temporal CNN,15 central channels,S020,0,0,20.0
+5,Temporal CNN,15 central channels,S020,1,0,20.0
+5,Temporal CNN,15 central channels,S020,0,0,20.0
+5,Temporal CNN,15 central channels,S020,1,0,20.0
+5,Temporal CNN,15 central channels,S020,0,0,20.0
+5,Temporal CNN,15 central channels,S020,1,0,20.0
+5,Temporal CNN,15 central channels,S020,0,0,20.0
+5,Temporal CNN,15 central channels,S020,1,0,20.0
+5,Temporal CNN,15 central channels,S020,0,0,20.0
+5,Temporal CNN,15 central channels,S020,1,0,20.0
+5,Temporal CNN,15 central channels,S020,1,0,20.0
+5,Temporal CNN,15 central channels,S020,0,0,20.0
+5,Temporal CNN,15 central channels,S020,1,0,20.0
+5,Temporal CNN,15 central channels,S020,0,0,20.0
+5,Temporal CNN,15 central channels,S020,1,0,20.0
+5,Temporal CNN,15 central channels,S020,0,0,20.0
+5,Temporal CNN,15 central channels,S020,0,0,20.0
+5,Temporal CNN,15 central channels,S020,1,0,20.0
+5,Temporal CNN,15 central channels,S020,1,0,20.0
+5,Temporal CNN,15 central channels,S020,0,0,20.0
+5,Temporal CNN,15 central channels,S020,1,0,20.0
+5,Temporal CNN,15 central channels,S020,0,0,20.0
+5,Temporal CNN,15 central channels,S020,1,0,20.0
+5,Temporal CNN,15 central channels,S020,0,0,20.0
+5,Temporal CNN,15 central channels,S020,1,0,20.0
+5,LSTM,15 central channels,S017,1,0,32.0
+5,LSTM,15 central channels,S017,0,0,32.0
+5,LSTM,15 central channels,S017,0,0,32.0
+5,LSTM,15 central channels,S017,1,0,32.0
+5,LSTM,15 central channels,S017,0,1,32.0
+5,LSTM,15 central channels,S017,1,0,32.0
+5,LSTM,15 central channels,S017,0,0,32.0
+5,LSTM,15 central channels,S017,1,0,32.0
+5,LSTM,15 central channels,S017,0,0,32.0
+5,LSTM,15 central channels,S017,1,0,32.0
+5,LSTM,15 central channels,S017,1,0,32.0
+5,LSTM,15 central channels,S017,0,0,32.0
+5,LSTM,15 central channels,S017,1,0,32.0
+5,LSTM,15 central channels,S017,0,0,32.0
+5,LSTM,15 central channels,S017,0,1,32.0
+5,LSTM,15 central channels,S017,0,0,32.0
+5,LSTM,15 central channels,S017,1,1,32.0
+5,LSTM,15 central channels,S017,0,1,32.0
+5,LSTM,15 central channels,S017,1,1,32.0
+5,LSTM,15 central channels,S017,1,0,32.0
+5,LSTM,15 central channels,S017,0,0,32.0
+5,LSTM,15 central channels,S017,1,1,32.0
+5,LSTM,15 central channels,S017,0,0,32.0
+5,LSTM,15 central channels,S017,0,0,32.0
+5,LSTM,15 central channels,S017,1,0,32.0
+5,LSTM,15 central channels,S017,1,0,32.0
+5,LSTM,15 central channels,S017,0,0,32.0
+5,LSTM,15 central channels,S017,0,0,32.0
+5,LSTM,15 central channels,S017,1,0,32.0
+5,LSTM,15 central channels,S017,0,0,32.0
+5,LSTM,15 central channels,S018,1,1,32.0
+5,LSTM,15 central channels,S018,0,1,32.0
+5,LSTM,15 central channels,S018,0,0,32.0
+5,LSTM,15 central channels,S018,1,1,32.0
+5,LSTM,15 central channels,S018,0,1,32.0
+5,LSTM,15 central channels,S018,1,1,32.0
+5,LSTM,15 central channels,S018,1,1,32.0
+5,LSTM,15 central channels,S018,0,1,32.0
+5,LSTM,15 central channels,S018,1,0,32.0
+5,LSTM,15 central channels,S018,0,0,32.0
+5,LSTM,15 central channels,S018,0,1,32.0
+5,LSTM,15 central channels,S018,1,1,32.0
+5,LSTM,15 central channels,S018,1,0,32.0
+5,LSTM,15 central channels,S018,0,1,32.0
+5,LSTM,15 central channels,S018,0,0,32.0
+5,LSTM,15 central channels,S018,1,1,32.0
+5,LSTM,15 central channels,S018,0,1,32.0
+5,LSTM,15 central channels,S018,1,1,32.0
+5,LSTM,15 central channels,S018,0,1,32.0
+5,LSTM,15 central channels,S018,1,0,32.0
+5,LSTM,15 central channels,S018,0,1,32.0
+5,LSTM,15 central channels,S018,1,1,32.0
+5,LSTM,15 central channels,S018,0,0,32.0
+5,LSTM,15 central channels,S018,0,0,32.0
+5,LSTM,15 central channels,S018,1,0,32.0
+5,LSTM,15 central channels,S018,1,1,32.0
+5,LSTM,15 central channels,S018,0,1,32.0
+5,LSTM,15 central channels,S018,0,1,32.0
+5,LSTM,15 central channels,S018,1,0,32.0
+5,LSTM,15 central channels,S018,1,1,32.0
+5,LSTM,15 central channels,S019,1,0,32.0
+5,LSTM,15 central channels,S019,0,1,32.0
+5,LSTM,15 central channels,S019,0,0,32.0
+5,LSTM,15 central channels,S019,1,1,32.0
+5,LSTM,15 central channels,S019,0,1,32.0
+5,LSTM,15 central channels,S019,1,0,32.0
+5,LSTM,15 central channels,S019,0,1,32.0
+5,LSTM,15 central channels,S019,1,0,32.0
+5,LSTM,15 central channels,S019,0,0,32.0
+5,LSTM,15 central channels,S019,1,0,32.0
+5,LSTM,15 central channels,S019,0,0,32.0
+5,LSTM,15 central channels,S019,1,1,32.0
+5,LSTM,15 central channels,S019,0,0,32.0
+5,LSTM,15 central channels,S019,1,0,32.0
+5,LSTM,15 central channels,S019,0,1,32.0
+5,LSTM,15 central channels,S019,1,0,32.0
+5,LSTM,15 central channels,S019,0,0,32.0
+5,LSTM,15 central channels,S019,1,0,32.0
+5,LSTM,15 central channels,S019,0,0,32.0
+5,LSTM,15 central channels,S019,0,0,32.0
+5,LSTM,15 central channels,S019,1,1,32.0
+5,LSTM,15 central channels,S019,0,0,32.0
+5,LSTM,15 central channels,S019,1,0,32.0
+5,LSTM,15 central channels,S019,0,0,32.0
+5,LSTM,15 central channels,S019,1,0,32.0
+5,LSTM,15 central channels,S019,0,0,32.0
+5,LSTM,15 central channels,S019,1,1,32.0
+5,LSTM,15 central channels,S019,0,1,32.0
+5,LSTM,15 central channels,S019,1,0,32.0
+5,LSTM,15 central channels,S019,0,0,32.0
+5,LSTM,15 central channels,S020,0,1,32.0
+5,LSTM,15 central channels,S020,1,1,32.0
+5,LSTM,15 central channels,S020,1,1,32.0
+5,LSTM,15 central channels,S020,0,1,32.0
+5,LSTM,15 central channels,S020,1,1,32.0
+5,LSTM,15 central channels,S020,0,0,32.0
+5,LSTM,15 central channels,S020,1,1,32.0
+5,LSTM,15 central channels,S020,0,0,32.0
+5,LSTM,15 central channels,S020,1,0,32.0
+5,LSTM,15 central channels,S020,0,1,32.0
+5,LSTM,15 central channels,S020,1,1,32.0
+5,LSTM,15 central channels,S020,0,1,32.0
+5,LSTM,15 central channels,S020,1,0,32.0
+5,LSTM,15 central channels,S020,0,1,32.0
+5,LSTM,15 central channels,S020,1,1,32.0
+5,LSTM,15 central channels,S020,1,1,32.0
+5,LSTM,15 central channels,S020,0,1,32.0
+5,LSTM,15 central channels,S020,1,1,32.0
+5,LSTM,15 central channels,S020,0,1,32.0
+5,LSTM,15 central channels,S020,1,1,32.0
+5,LSTM,15 central channels,S020,0,1,32.0
+5,LSTM,15 central channels,S020,0,1,32.0
+5,LSTM,15 central channels,S020,1,1,32.0
+5,LSTM,15 central channels,S020,1,1,32.0
+5,LSTM,15 central channels,S020,0,1,32.0
+5,LSTM,15 central channels,S020,1,1,32.0
+5,LSTM,15 central channels,S020,0,1,32.0
+5,LSTM,15 central channels,S020,1,0,32.0
+5,LSTM,15 central channels,S020,0,1,32.0
+5,LSTM,15 central channels,S020,1,1,32.0
