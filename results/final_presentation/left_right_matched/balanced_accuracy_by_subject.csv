@@ -1,0 +1,121 @@
+channels,decoder,subject,balanced_accuracy_pct
+15 central channels,CSP + LDA,S001,68.30
+15 central channels,CSP + LDA,S002,56.67
+15 central channels,CSP + LDA,S003,43.33
+15 central channels,CSP + LDA,S004,67.41
+15 central channels,CSP + LDA,S005,60.00
+15 central channels,CSP + LDA,S006,56.67
+15 central channels,CSP + LDA,S007,83.33
+15 central channels,CSP + LDA,S008,43.30
+15 central channels,CSP + LDA,S009,51.79
+15 central channels,CSP + LDA,S010,69.20
+15 central channels,CSP + LDA,S011,54.02
+15 central channels,CSP + LDA,S012,59.82
+15 central channels,CSP + LDA,S013,57.59
+15 central channels,CSP + LDA,S014,83.48
+15 central channels,CSP + LDA,S015,60.71
+15 central channels,CSP + LDA,S016,80.00
+15 central channels,CSP + LDA,S017,50.89
+15 central channels,CSP + LDA,S018,50.00
+15 central channels,CSP + LDA,S019,76.79
+15 central channels,CSP + LDA,S020,44.64
+15 central channels,LSTM,S001,54.46
+15 central channels,LSTM,S002,60.00
+15 central channels,LSTM,S003,63.33
+15 central channels,LSTM,S004,54.46
+15 central channels,LSTM,S005,50.00
+15 central channels,LSTM,S006,50.00
+15 central channels,LSTM,S007,60.00
+15 central channels,LSTM,S008,28.12
+15 central channels,LSTM,S009,50.00
+15 central channels,LSTM,S010,50.00
+15 central channels,LSTM,S011,50.00
+15 central channels,LSTM,S012,50.00
+15 central channels,LSTM,S013,60.71
+15 central channels,LSTM,S014,55.36
+15 central channels,LSTM,S015,61.61
+15 central channels,LSTM,S016,53.33
+15 central channels,LSTM,S017,51.34
+15 central channels,LSTM,S018,50.00
+15 central channels,LSTM,S019,48.66
+15 central channels,LSTM,S020,47.77
+15 central channels,Temporal CNN,S001,61.16
+15 central channels,Temporal CNN,S002,53.33
+15 central channels,Temporal CNN,S003,53.33
+15 central channels,Temporal CNN,S004,56.25
+15 central channels,Temporal CNN,S005,53.33
+15 central channels,Temporal CNN,S006,60.00
+15 central channels,Temporal CNN,S007,60.00
+15 central channels,Temporal CNN,S008,53.57
+15 central channels,Temporal CNN,S009,55.36
+15 central channels,Temporal CNN,S010,77.68
+15 central channels,Temporal CNN,S011,53.57
+15 central channels,Temporal CNN,S012,45.09
+15 central channels,Temporal CNN,S013,50.00
+15 central channels,Temporal CNN,S014,50.00
+15 central channels,Temporal CNN,S015,50.00
+15 central channels,Temporal CNN,S016,50.00
+15 central channels,Temporal CNN,S017,58.48
+15 central channels,Temporal CNN,S018,50.00
+15 central channels,Temporal CNN,S019,53.12
+15 central channels,Temporal CNN,S020,50.00
+64 channels,CSP + LDA,S001,56.70
+64 channels,CSP + LDA,S002,43.33
+64 channels,CSP + LDA,S003,50.00
+64 channels,CSP + LDA,S004,50.00
+64 channels,CSP + LDA,S005,50.00
+64 channels,CSP + LDA,S006,50.00
+64 channels,CSP + LDA,S007,40.00
+64 channels,CSP + LDA,S008,42.41
+64 channels,CSP + LDA,S009,50.00
+64 channels,CSP + LDA,S010,50.45
+64 channels,CSP + LDA,S011,61.16
+64 channels,CSP + LDA,S012,46.88
+64 channels,CSP + LDA,S013,50.00
+64 channels,CSP + LDA,S014,47.77
+64 channels,CSP + LDA,S015,50.00
+64 channels,CSP + LDA,S016,53.33
+64 channels,CSP + LDA,S017,46.43
+64 channels,CSP + LDA,S018,50.00
+64 channels,CSP + LDA,S019,64.73
+64 channels,CSP + LDA,S020,50.00
+64 channels,LSTM,S001,53.57
+64 channels,LSTM,S002,56.67
+64 channels,LSTM,S003,53.33
+64 channels,LSTM,S004,54.02
+64 channels,LSTM,S005,53.33
+64 channels,LSTM,S006,50.00
+64 channels,LSTM,S007,66.67
+64 channels,LSTM,S008,45.98
+64 channels,LSTM,S009,55.80
+64 channels,LSTM,S010,75.00
+64 channels,LSTM,S011,53.57
+64 channels,LSTM,S012,51.79
+64 channels,LSTM,S013,50.00
+64 channels,LSTM,S014,64.29
+64 channels,LSTM,S015,57.59
+64 channels,LSTM,S016,46.67
+64 channels,LSTM,S017,57.59
+64 channels,LSTM,S018,50.00
+64 channels,LSTM,S019,57.14
+64 channels,LSTM,S020,50.00
+64 channels,Temporal CNN,S001,54.02
+64 channels,Temporal CNN,S002,40.00
+64 channels,Temporal CNN,S003,60.00
+64 channels,Temporal CNN,S004,40.62
+64 channels,Temporal CNN,S005,43.33
+64 channels,Temporal CNN,S006,53.33
+64 channels,Temporal CNN,S007,46.67
+64 channels,Temporal CNN,S008,53.57
+64 channels,Temporal CNN,S009,49.55
+64 channels,Temporal CNN,S010,84.38
+64 channels,Temporal CNN,S011,49.11
+64 channels,Temporal CNN,S012,50.00
+64 channels,Temporal CNN,S013,62.50
+64 channels,Temporal CNN,S014,52.23
+64 channels,Temporal CNN,S015,50.45
+64 channels,Temporal CNN,S016,46.67
+64 channels,Temporal CNN,S017,59.82
+64 channels,Temporal CNN,S018,50.00
+64 channels,Temporal CNN,S019,38.84
+64 channels,Temporal CNN,S020,50.45

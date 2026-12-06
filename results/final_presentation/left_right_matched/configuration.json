@@ -1,0 +1,85 @@
+{
+  "participants": [
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006",
+    "S007",
+    "S008",
+    "S009",
+    "S010",
+    "S011",
+    "S012",
+    "S013",
+    "S014",
+    "S015",
+    "S016",
+    "S017",
+    "S018",
+    "S019",
+    "S020"
+  ],
+  "runs": [
+    3,
+    7
+  ],
+  "folds": [
+    [
+      "S001",
+      "S002",
+      "S003",
+      "S004"
+    ],
+    [
+      "S005",
+      "S006",
+      "S007",
+      "S008"
+    ],
+    [
+      "S009",
+      "S010",
+      "S011",
+      "S012"
+    ],
+    [
+      "S013",
+      "S014",
+      "S015",
+      "S016"
+    ],
+    [
+      "S017",
+      "S018",
+      "S019",
+      "S020"
+    ]
+  ],
+  "training_participants_per_fold": 12,
+  "early_stopping_participants_per_fold": 4,
+  "test_participants_per_fold": 4,
+  "channel_sets": {
+    "64 channels": 64,
+    "15 central channels": [
+      "FC3",
+      "FC1",
+      "FCz",
+      "FC2",
+      "FC4",
+      "C3",
+      "C1",
+      "Cz",
+      "C2",
+      "C4",
+      "CP3",
+      "CP1",
+      "CPz",
+      "CP2",
+      "CP4"
+    ]
+  },
+  "seed": 42,
+  "bootstrap_resamples": 10000
+}
