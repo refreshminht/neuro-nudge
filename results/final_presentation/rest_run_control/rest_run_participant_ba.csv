@@ -1,0 +1,197 @@
+period,task,subject,balanced_accuracy_pct,model
+rest,R03 vs R04,S036,71.11,Ordinary CNN
+rest,R03 vs R04,S037,57.78,Ordinary CNN
+rest,R03 vs R04,S038,82.22,Ordinary CNN
+rest,R03 vs R04,S039,82.22,Ordinary CNN
+rest,R03 vs R04,S040,50.00,Ordinary CNN
+rest,R03 vs R04,S041,56.67,Ordinary CNN
+rest,R03 vs R04,S042,50.00,Ordinary CNN
+rest,R03 vs R04,S036,60.00,RMS-normalized CNN
+rest,R03 vs R04,S037,63.33,RMS-normalized CNN
+rest,R03 vs R04,S038,72.22,RMS-normalized CNN
+rest,R03 vs R04,S039,76.67,RMS-normalized CNN
+rest,R03 vs R04,S040,61.11,RMS-normalized CNN
+rest,R03 vs R04,S041,60.00,RMS-normalized CNN
+rest,R03 vs R04,S042,45.56,RMS-normalized CNN
+rest,R03 vs R07,S036,45.56,Ordinary CNN
+rest,R03 vs R07,S037,52.22,Ordinary CNN
+rest,R03 vs R07,S038,66.67,Ordinary CNN
+rest,R03 vs R07,S039,63.33,Ordinary CNN
+rest,R03 vs R07,S040,60.00,Ordinary CNN
+rest,R03 vs R07,S041,53.33,Ordinary CNN
+rest,R03 vs R07,S042,57.78,Ordinary CNN
+rest,R03 vs R07,S036,54.44,RMS-normalized CNN
+rest,R03 vs R07,S037,65.56,RMS-normalized CNN
+rest,R03 vs R07,S038,63.33,RMS-normalized CNN
+rest,R03 vs R07,S039,68.89,RMS-normalized CNN
+rest,R03 vs R07,S040,66.67,RMS-normalized CNN
+rest,R03 vs R07,S041,48.89,RMS-normalized CNN
+rest,R03 vs R07,S042,63.33,RMS-normalized CNN
+rest,R03 vs R08,S036,76.67,Ordinary CNN
+rest,R03 vs R08,S037,50.00,Ordinary CNN
+rest,R03 vs R08,S038,71.11,Ordinary CNN
+rest,R03 vs R08,S039,67.78,Ordinary CNN
+rest,R03 vs R08,S040,56.67,Ordinary CNN
+rest,R03 vs R08,S041,60.00,Ordinary CNN
+rest,R03 vs R08,S042,66.67,Ordinary CNN
+rest,R03 vs R08,S036,62.22,RMS-normalized CNN
+rest,R03 vs R08,S037,56.67,RMS-normalized CNN
+rest,R03 vs R08,S038,83.33,RMS-normalized CNN
+rest,R03 vs R08,S039,65.56,RMS-normalized CNN
+rest,R03 vs R08,S040,65.56,RMS-normalized CNN
+rest,R03 vs R08,S041,57.78,RMS-normalized CNN
+rest,R03 vs R08,S042,58.89,RMS-normalized CNN
+rest,R04 vs R07,S036,38.89,Ordinary CNN
+rest,R04 vs R07,S037,50.00,Ordinary CNN
+rest,R04 vs R07,S038,73.33,Ordinary CNN
+rest,R04 vs R07,S039,61.11,Ordinary CNN
+rest,R04 vs R07,S040,61.11,Ordinary CNN
+rest,R04 vs R07,S041,56.67,Ordinary CNN
+rest,R04 vs R07,S042,68.89,Ordinary CNN
+rest,R04 vs R07,S036,40.00,RMS-normalized CNN
+rest,R04 vs R07,S037,62.22,RMS-normalized CNN
+rest,R04 vs R07,S038,66.67,RMS-normalized CNN
+rest,R04 vs R07,S039,68.89,RMS-normalized CNN
+rest,R04 vs R07,S040,48.89,RMS-normalized CNN
+rest,R04 vs R07,S041,42.22,RMS-normalized CNN
+rest,R04 vs R07,S042,53.33,RMS-normalized CNN
+rest,R04 vs R08,S036,51.11,Ordinary CNN
+rest,R04 vs R08,S037,50.00,Ordinary CNN
+rest,R04 vs R08,S038,53.33,Ordinary CNN
+rest,R04 vs R08,S039,56.67,Ordinary CNN
+rest,R04 vs R08,S040,56.67,Ordinary CNN
+rest,R04 vs R08,S041,48.89,Ordinary CNN
+rest,R04 vs R08,S042,67.78,Ordinary CNN
+rest,R04 vs R08,S036,38.89,RMS-normalized CNN
+rest,R04 vs R08,S037,53.33,RMS-normalized CNN
+rest,R04 vs R08,S038,62.22,RMS-normalized CNN
+rest,R04 vs R08,S039,64.44,RMS-normalized CNN
+rest,R04 vs R08,S040,40.00,RMS-normalized CNN
+rest,R04 vs R08,S041,44.44,RMS-normalized CNN
+rest,R04 vs R08,S042,63.33,RMS-normalized CNN
+rest,R07 vs R08,S036,50.00,Ordinary CNN
+rest,R07 vs R08,S037,50.00,Ordinary CNN
+rest,R07 vs R08,S038,53.33,Ordinary CNN
+rest,R07 vs R08,S039,50.00,Ordinary CNN
+rest,R07 vs R08,S040,52.22,Ordinary CNN
+rest,R07 vs R08,S041,50.00,Ordinary CNN
+rest,R07 vs R08,S042,52.22,Ordinary CNN
+rest,R07 vs R08,S036,46.67,RMS-normalized CNN
+rest,R07 vs R08,S037,54.44,RMS-normalized CNN
+rest,R07 vs R08,S038,53.33,RMS-normalized CNN
+rest,R07 vs R08,S039,50.00,RMS-normalized CNN
+rest,R07 vs R08,S040,51.11,RMS-normalized CNN
+rest,R07 vs R08,S041,51.11,RMS-normalized CNN
+rest,R07 vs R08,S042,46.67,RMS-normalized CNN
+rest,four runs,S036,60.56,Ordinary CNN
+rest,four runs,S037,59.44,Ordinary CNN
+rest,four runs,S038,67.78,Ordinary CNN
+rest,four runs,S039,58.33,Ordinary CNN
+rest,four runs,S040,58.33,Ordinary CNN
+rest,four runs,S041,48.89,Ordinary CNN
+rest,four runs,S042,51.67,Ordinary CNN
+rest,four runs,S036,57.78,RMS-normalized CNN
+rest,four runs,S037,63.33,RMS-normalized CNN
+rest,four runs,S038,67.22,RMS-normalized CNN
+rest,four runs,S039,60.00,RMS-normalized CNN
+rest,four runs,S040,51.67,RMS-normalized CNN
+rest,four runs,S041,54.44,RMS-normalized CNN
+rest,four runs,S042,48.89,RMS-normalized CNN
+task,R03 vs R04,S036,57.78,Ordinary CNN
+task,R03 vs R04,S037,50.00,Ordinary CNN
+task,R03 vs R04,S038,56.67,Ordinary CNN
+task,R03 vs R04,S039,51.11,Ordinary CNN
+task,R03 vs R04,S040,51.11,Ordinary CNN
+task,R03 vs R04,S041,50.00,Ordinary CNN
+task,R03 vs R04,S042,74.44,Ordinary CNN
+task,R03 vs R04,S036,56.67,RMS-normalized CNN
+task,R03 vs R04,S037,56.67,RMS-normalized CNN
+task,R03 vs R04,S038,55.56,RMS-normalized CNN
+task,R03 vs R04,S039,70.00,RMS-normalized CNN
+task,R03 vs R04,S040,60.00,RMS-normalized CNN
+task,R03 vs R04,S041,58.89,RMS-normalized CNN
+task,R03 vs R04,S042,65.56,RMS-normalized CNN
+task,R03 vs R07,S036,68.89,Ordinary CNN
+task,R03 vs R07,S037,50.00,Ordinary CNN
+task,R03 vs R07,S038,43.33,Ordinary CNN
+task,R03 vs R07,S039,53.33,Ordinary CNN
+task,R03 vs R07,S040,47.78,Ordinary CNN
+task,R03 vs R07,S041,52.22,Ordinary CNN
+task,R03 vs R07,S042,67.78,Ordinary CNN
+task,R03 vs R07,S036,63.33,RMS-normalized CNN
+task,R03 vs R07,S037,58.89,RMS-normalized CNN
+task,R03 vs R07,S038,47.78,RMS-normalized CNN
+task,R03 vs R07,S039,55.56,RMS-normalized CNN
+task,R03 vs R07,S040,58.89,RMS-normalized CNN
+task,R03 vs R07,S041,57.78,RMS-normalized CNN
+task,R03 vs R07,S042,57.78,RMS-normalized CNN
+task,R03 vs R08,S036,66.67,Ordinary CNN
+task,R03 vs R08,S037,47.78,Ordinary CNN
+task,R03 vs R08,S038,45.56,Ordinary CNN
+task,R03 vs R08,S039,52.22,Ordinary CNN
+task,R03 vs R08,S040,58.89,Ordinary CNN
+task,R03 vs R08,S041,46.67,Ordinary CNN
+task,R03 vs R08,S042,77.78,Ordinary CNN
+task,R03 vs R08,S036,57.78,RMS-normalized CNN
+task,R03 vs R08,S037,50.00,RMS-normalized CNN
+task,R03 vs R08,S038,45.56,RMS-normalized CNN
+task,R03 vs R08,S039,57.78,RMS-normalized CNN
+task,R03 vs R08,S040,58.89,RMS-normalized CNN
+task,R03 vs R08,S041,53.33,RMS-normalized CNN
+task,R03 vs R08,S042,61.11,RMS-normalized CNN
+task,R04 vs R07,S036,41.11,Ordinary CNN
+task,R04 vs R07,S037,55.56,Ordinary CNN
+task,R04 vs R07,S038,60.00,Ordinary CNN
+task,R04 vs R07,S039,46.67,Ordinary CNN
+task,R04 vs R07,S040,47.78,Ordinary CNN
+task,R04 vs R07,S041,56.67,Ordinary CNN
+task,R04 vs R07,S042,62.22,Ordinary CNN
+task,R04 vs R07,S036,52.22,RMS-normalized CNN
+task,R04 vs R07,S037,55.56,RMS-normalized CNN
+task,R04 vs R07,S038,66.67,RMS-normalized CNN
+task,R04 vs R07,S039,50.00,RMS-normalized CNN
+task,R04 vs R07,S040,42.22,RMS-normalized CNN
+task,R04 vs R07,S041,55.56,RMS-normalized CNN
+task,R04 vs R07,S042,64.44,RMS-normalized CNN
+task,R04 vs R08,S036,47.78,Ordinary CNN
+task,R04 vs R08,S037,50.00,Ordinary CNN
+task,R04 vs R08,S038,48.89,Ordinary CNN
+task,R04 vs R08,S039,52.22,Ordinary CNN
+task,R04 vs R08,S040,47.78,Ordinary CNN
+task,R04 vs R08,S041,50.00,Ordinary CNN
+task,R04 vs R08,S042,66.67,Ordinary CNN
+task,R04 vs R08,S036,48.89,RMS-normalized CNN
+task,R04 vs R08,S037,50.00,RMS-normalized CNN
+task,R04 vs R08,S038,51.11,RMS-normalized CNN
+task,R04 vs R08,S039,60.00,RMS-normalized CNN
+task,R04 vs R08,S040,50.00,RMS-normalized CNN
+task,R04 vs R08,S041,55.56,RMS-normalized CNN
+task,R04 vs R08,S042,83.33,RMS-normalized CNN
+task,R07 vs R08,S036,51.11,Ordinary CNN
+task,R07 vs R08,S037,50.00,Ordinary CNN
+task,R07 vs R08,S038,46.67,Ordinary CNN
+task,R07 vs R08,S039,50.00,Ordinary CNN
+task,R07 vs R08,S040,48.89,Ordinary CNN
+task,R07 vs R08,S041,52.22,Ordinary CNN
+task,R07 vs R08,S042,56.67,Ordinary CNN
+task,R07 vs R08,S036,60.00,RMS-normalized CNN
+task,R07 vs R08,S037,55.56,RMS-normalized CNN
+task,R07 vs R08,S038,61.11,RMS-normalized CNN
+task,R07 vs R08,S039,48.89,RMS-normalized CNN
+task,R07 vs R08,S040,50.00,RMS-normalized CNN
+task,R07 vs R08,S041,62.22,RMS-normalized CNN
+task,R07 vs R08,S042,48.89,RMS-normalized CNN
+task,four runs,S036,63.89,Ordinary CNN
+task,four runs,S037,49.44,Ordinary CNN
+task,four runs,S038,48.33,Ordinary CNN
+task,four runs,S039,49.44,Ordinary CNN
+task,four runs,S040,51.11,Ordinary CNN
+task,four runs,S041,53.33,Ordinary CNN
+task,four runs,S042,60.00,Ordinary CNN
+task,four runs,S036,51.11,RMS-normalized CNN
+task,four runs,S037,53.89,RMS-normalized CNN
+task,four runs,S038,58.33,RMS-normalized CNN
+task,four runs,S039,61.11,RMS-normalized CNN
+task,four runs,S040,53.89,RMS-normalized CNN
+task,four runs,S041,67.78,RMS-normalized CNN
+task,four runs,S042,52.78,RMS-normalized CNN

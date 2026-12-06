@@ -1,0 +1,39 @@
+{
+  "participants": "S001-S042",
+  "train": "S001-S035",
+  "validation": "S036-S042",
+  "reserved_unused": "S043-S050",
+  "runs": {
+    "3": "execution",
+    "7": "execution",
+    "4": "imagery",
+    "8": "imagery"
+  },
+  "annotation": "T0 (rest)",
+  "epoch": "final 3 s of each rest period",
+  "minimum_skip_after_rest_onset_s": 1.0,
+  "sfreq": 160,
+  "filter_hz": [
+    8,
+    30
+  ],
+  "channels": [
+    "FC3",
+    "FC1",
+    "FCz",
+    "FC2",
+    "FC4",
+    "C3",
+    "C1",
+    "Cz",
+    "C2",
+    "C4",
+    "CP3",
+    "CP1",
+    "CPz",
+    "CP2",
+    "CP4"
+  ],
+  "units": "volts",
+  "n_epochs": 2520
+}
