@@ -1,0 +1,13 @@
+cnn_seeds,quantity,type,pooled,participant_mean,ci95_low,ci95_high,ci_includes_reference,reference
+seed 42,Ordinary CNN,balanced accuracy (%),53.81,53.81,50.00,58.25,True,50
+seed 42,RMS-normalized CNN,balanced accuracy (%),59.05,59.05,53.65,64.60,False,50
+seed 42,Absolute mu/beta spectral,balanced accuracy (%),55.87,55.87,53.17,59.21,False,50
+seed 42,RMS-normalized CNN minus Ordinary CNN,paired difference (pp),5.24,5.24,-0.63,10.32,True,0
+seed 42,RMS-normalized CNN minus Absolute mu/beta spectral,paired difference (pp),3.17,3.17,-1.59,8.57,True,0
+seed 42,Ordinary CNN minus Absolute mu/beta spectral,paired difference (pp),-2.06,-2.06,-7.46,3.33,True,0
+three-seed mean,Ordinary CNN,balanced accuracy (%),54.76,54.76,51.38,58.47,False,50
+three-seed mean,RMS-normalized CNN,balanced accuracy (%),58.73,58.73,53.54,63.97,False,50
+three-seed mean,Absolute mu/beta spectral,balanced accuracy (%),55.87,55.87,53.17,59.21,False,50
+three-seed mean,RMS-normalized CNN minus Ordinary CNN,paired difference (pp),3.97,3.97,-2.54,9.95,True,0
+three-seed mean,RMS-normalized CNN minus Absolute mu/beta spectral,paired difference (pp),2.86,2.86,-0.85,7.25,True,0
+three-seed mean,Ordinary CNN minus Absolute mu/beta spectral,paired difference (pp),-1.11,-1.11,-6.67,4.07,True,0

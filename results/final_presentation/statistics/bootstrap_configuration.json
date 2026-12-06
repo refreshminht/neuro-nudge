@@ -1,0 +1,30 @@
+{
+  "validation_participants": [
+    "S036",
+    "S037",
+    "S038",
+    "S039",
+    "S040",
+    "S041",
+    "S042"
+  ],
+  "n_validation_trials": 630,
+  "statistical_unit": "participant",
+  "bootstrap_resamples": 10000,
+  "bootstrap_seed": 0,
+  "interval": "2.5th and 97.5th percentiles of the resampled mean",
+  "paired": "differences computed within participant; the same resampled participants are used for both classifiers",
+  "participant_metric": "balanced accuracy = (execution recall + imagery recall) / 2",
+  "cnn_seeds": {
+    "primary": [
+      42
+    ],
+    "secondary": [
+      42,
+      123,
+      2026
+    ]
+  },
+  "spectral_baseline": "log10 mu/beta band power, 15 channels, logistic regression (src/spectral_baseline_predictions.py)",
+  "reserved_unused": "S043-S050"
+}

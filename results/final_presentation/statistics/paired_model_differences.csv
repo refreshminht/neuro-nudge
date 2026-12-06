@@ -1,0 +1,49 @@
+cnn_seeds,subject,comparison,difference_pp
+seed 42,S036,RMS-normalized CNN minus Ordinary CNN,6.67
+seed 42,S037,RMS-normalized CNN minus Ordinary CNN,2.22
+seed 42,S038,RMS-normalized CNN minus Ordinary CNN,12.22
+seed 42,S039,RMS-normalized CNN minus Ordinary CNN,6.67
+seed 42,S040,RMS-normalized CNN minus Ordinary CNN,3.33
+seed 42,S041,RMS-normalized CNN minus Ordinary CNN,15.56
+seed 42,S042,RMS-normalized CNN minus Ordinary CNN,-10.00
+seed 42,participants with positive difference,RMS-normalized CNN minus Ordinary CNN,6.00
+seed 42,S036,RMS-normalized CNN minus Absolute mu/beta spectral,13.33
+seed 42,S037,RMS-normalized CNN minus Absolute mu/beta spectral,-4.44
+seed 42,S038,RMS-normalized CNN minus Absolute mu/beta spectral,14.44
+seed 42,S039,RMS-normalized CNN minus Absolute mu/beta spectral,1.11
+seed 42,S040,RMS-normalized CNN minus Absolute mu/beta spectral,-1.11
+seed 42,S041,RMS-normalized CNN minus Absolute mu/beta spectral,1.11
+seed 42,S042,RMS-normalized CNN minus Absolute mu/beta spectral,-2.22
+seed 42,participants with positive difference,RMS-normalized CNN minus Absolute mu/beta spectral,4.00
+seed 42,S036,Ordinary CNN minus Absolute mu/beta spectral,6.67
+seed 42,S037,Ordinary CNN minus Absolute mu/beta spectral,-6.67
+seed 42,S038,Ordinary CNN minus Absolute mu/beta spectral,2.22
+seed 42,S039,Ordinary CNN minus Absolute mu/beta spectral,-5.56
+seed 42,S040,Ordinary CNN minus Absolute mu/beta spectral,-4.44
+seed 42,S041,Ordinary CNN minus Absolute mu/beta spectral,-14.44
+seed 42,S042,Ordinary CNN minus Absolute mu/beta spectral,7.78
+seed 42,participants with positive difference,Ordinary CNN minus Absolute mu/beta spectral,3.00
+three-seed mean,S036,RMS-normalized CNN minus Ordinary CNN,10.37
+three-seed mean,S037,RMS-normalized CNN minus Ordinary CNN,7.04
+three-seed mean,S038,RMS-normalized CNN minus Ordinary CNN,4.07
+three-seed mean,S039,RMS-normalized CNN minus Ordinary CNN,1.85
+three-seed mean,S040,RMS-normalized CNN minus Ordinary CNN,0.37
+three-seed mean,S041,RMS-normalized CNN minus Ordinary CNN,16.67
+three-seed mean,S042,RMS-normalized CNN minus Ordinary CNN,-12.59
+three-seed mean,participants with positive difference,RMS-normalized CNN minus Ordinary CNN,6.00
+three-seed mean,S036,RMS-normalized CNN minus Absolute mu/beta spectral,13.70
+three-seed mean,S037,RMS-normalized CNN minus Absolute mu/beta spectral,0.37
+three-seed mean,S038,RMS-normalized CNN minus Absolute mu/beta spectral,8.52
+three-seed mean,S039,RMS-normalized CNN minus Absolute mu/beta spectral,0.37
+three-seed mean,S040,RMS-normalized CNN minus Absolute mu/beta spectral,-2.22
+three-seed mean,S041,RMS-normalized CNN minus Absolute mu/beta spectral,2.22
+three-seed mean,S042,RMS-normalized CNN minus Absolute mu/beta spectral,-2.96
+three-seed mean,participants with positive difference,RMS-normalized CNN minus Absolute mu/beta spectral,5.00
+three-seed mean,S036,Ordinary CNN minus Absolute mu/beta spectral,3.33
+three-seed mean,S037,Ordinary CNN minus Absolute mu/beta spectral,-6.67
+three-seed mean,S038,Ordinary CNN minus Absolute mu/beta spectral,4.44
+three-seed mean,S039,Ordinary CNN minus Absolute mu/beta spectral,-1.48
+three-seed mean,S040,Ordinary CNN minus Absolute mu/beta spectral,-2.59
+three-seed mean,S041,Ordinary CNN minus Absolute mu/beta spectral,-14.44
+three-seed mean,S042,Ordinary CNN minus Absolute mu/beta spectral,9.63
+three-seed mean,participants with positive difference,Ordinary CNN minus Absolute mu/beta spectral,3.00

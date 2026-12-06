@@ -1,0 +1,7 @@
+model,comparison,task_period_pct,rest_period_pct,task_minus_rest_pp,ci95_low_pp,ci95_high_pp,ci_includes_zero,participants_task_higher
+RMS-normalized CNN,R03 vs R07,57.14,61.59,-4.44,-10.79,2.38,True,2
+RMS-normalized CNN,R04 vs R08,56.98,52.38,4.60,-2.86,12.22,True,4
+RMS-normalized CNN,four runs,56.98,57.62,-0.63,-5.87,5.40,True,4
+Ordinary CNN,R03 vs R07,54.76,56.98,-2.22,-12.22,8.41,True,2
+Ordinary CNN,R04 vs R08,51.90,54.92,-3.02,-5.40,-0.79,False,1
+Ordinary CNN,four runs,53.65,57.86,-4.21,-11.19,2.46,True,3

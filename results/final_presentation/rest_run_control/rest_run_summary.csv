@@ -1,0 +1,29 @@
+model,period,task,pooled_three_seed_mean_pct,seed_min_pct,seed_max_pct,participant_mean_pct,ci95_low_pct,ci95_high_pct,participants_above_50
+Ordinary CNN,rest,R03 vs R04,64.29,60.48,68.10,64.29,55.08,74.13,5
+Ordinary CNN,task,R03 vs R04,55.87,54.29,59.05,55.87,51.27,62.70,5
+Ordinary CNN,rest,R03 vs R07,56.98,55.71,57.62,56.98,51.90,61.75,6
+Ordinary CNN,task,R03 vs R07,54.76,53.33,56.19,54.76,48.41,61.59,4
+Ordinary CNN,rest,R03 vs R08,64.13,63.33,64.76,64.13,57.94,70.32,6
+Ordinary CNN,task,R03 vs R08,56.51,51.43,59.52,56.51,49.05,65.24,4
+Ordinary CNN,rest,R04 vs R07,58.57,57.62,59.05,58.57,50.32,66.03,5
+Ordinary CNN,task,R04 vs R07,52.86,49.05,59.52,52.86,47.46,57.78,4
+Ordinary CNN,rest,R04 vs R08,54.92,50.95,58.57,54.92,51.11,59.68,5
+Ordinary CNN,task,R04 vs R08,51.90,50.95,52.86,51.90,48.57,56.98,2
+Ordinary CNN,rest,R07 vs R08,51.11,50.00,52.86,51.11,50.32,52.06,3
+Ordinary CNN,task,R07 vs R08,50.79,49.52,52.38,50.79,48.73,53.02,3
+Ordinary CNN,rest,four runs,57.86,55.95,61.43,57.86,53.65,61.90,6
+Ordinary CNN,task,four runs,53.65,52.38,55.95,53.65,49.92,58.10,4
+RMS-normalized CNN,rest,R03 vs R04,62.70,60.48,66.67,62.70,56.03,69.37,6
+RMS-normalized CNN,task,R03 vs R04,60.48,57.62,63.81,60.48,57.14,64.29,7
+RMS-normalized CNN,rest,R03 vs R07,61.59,60.48,62.38,61.59,56.19,66.04,6
+RMS-normalized CNN,task,R03 vs R07,57.14,56.19,58.10,57.14,53.49,60.00,6
+RMS-normalized CNN,rest,R03 vs R08,64.29,60.48,67.62,64.29,59.20,71.11,7
+RMS-normalized CNN,task,R03 vs R08,54.92,52.38,57.62,54.92,50.95,58.57,5
+RMS-normalized CNN,rest,R04 vs R07,54.60,52.38,56.67,54.60,46.67,62.54,4
+RMS-normalized CNN,task,R04 vs R07,55.24,51.90,61.43,55.24,49.52,60.95,5
+RMS-normalized CNN,rest,R04 vs R08,52.38,50.00,53.81,52.38,44.44,60.00,4
+RMS-normalized CNN,task,R04 vs R08,56.98,52.86,60.00,56.98,50.48,66.19,4
+RMS-normalized CNN,rest,R07 vs R08,50.48,49.05,53.33,50.48,48.41,52.38,4
+RMS-normalized CNN,task,R07 vs R08,55.24,51.43,57.62,55.24,51.11,59.37,4
+RMS-normalized CNN,rest,four runs,57.62,55.48,59.52,57.62,53.33,62.06,6
+RMS-normalized CNN,task,four runs,56.98,55.71,58.57,56.98,53.33,61.35,7
