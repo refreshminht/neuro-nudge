@@ -1,4 +1,7 @@
-"""Diagram of the two left/right evaluation protocols (no data needed)."""
+"""Diagrams of the left/right evaluation protocols (no data needed).
+
+Writes the two-protocol figure and a compact participant-held-out bar.
+"""
 from pathlib import Path
 
 import matplotlib
@@ -34,3 +37,15 @@ OUT.mkdir(parents=True, exist_ok=True)
 for ext in ('png', 'pdf'):
     fig.savefig(OUT / f'fig_left_right_splits.{ext}', dpi=200)
 print('saved')
+
+# compact version: participant-held-out bar only
+fig, ax = plt.subplots(figsize=(10, 1.9))
+ax.text(0, 1.2, 'Participant-Held-Out Evaluation (Left vs. Right)', fontsize=15, fontweight='bold', color=TITLE)
+segment(ax, 0, 12, 0.6, 0.5, NAVY, '12', 'white', 'Training')
+segment(ax, 12, 4, 0.6, 0.5, MID, '4', 'black', 'Validation')
+segment(ax, 16, 4, 0.6, 0.5, LIGHT, '4', 'black', 'Test (unseen)')
+ax.set_xlim(0, 20); ax.set_ylim(-0.05, 1.4); ax.axis('off')
+fig.tight_layout()
+for ext in ('png', 'pdf'):
+    fig.savefig(OUT / f'fig_left_right_split_bar.{ext}', dpi=200)
+print('saved compact')
