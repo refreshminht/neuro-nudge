@@ -24,3 +24,24 @@ neuro240_preprocessing_v2/
 neuro240_review_addon/
 NEURO240_Clean_Figures_and_Code/
 neuro240_publication_figures/
+# Local environments and OS files
+.venv*/
+.DS_Store
+
+# Raw data and downloads (re-create from PhysioNet)
+data/files/
+data/processed/
+data/*.zip
+data/BCI-Motor-Imagery-main/
+
+# Generated arrays (re-create with src.preprocess / src.split_data)
+outputs_*/
+!outputs_rest_runs_50/
+
+# Model weights
+*.pt
+*.joblib
+
+# Scratch
+_to_delete/
+*.ipynb
