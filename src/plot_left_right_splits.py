@@ -9,11 +9,11 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
 OUT = Path(__file__).resolve().parents[1] / 'figures' / 'final_presentation'
-NAVY, MID, LIGHT, TITLE = '#1F3A52', '#8FB8CE', '#DDE3E8', '#1F5F99'
+NAVY, MID, LIGHT, TITLE = '#4d4d4d', '#bdbdbd', 'white', 'black'
 
 
 def segment(ax, x, w, y, h, color, label, text_color, caption):
-    ax.barh(y, w, left=x, height=h, color=color, edgecolor='white', linewidth=2)
+    ax.barh(y, w, left=x, height=h, color=color, edgecolor='black', linewidth=1)
     ax.text(x + w / 2, y, label, ha='center', va='center', fontsize=15, fontweight='bold', color=text_color)
     ax.text(x + w / 2, y - h / 2 - 0.16, caption, ha='center', va='top', fontsize=11, color='black')
 

@@ -15,13 +15,15 @@ CI = ROOT / 'results' / 'final_presentation' / 'statistics' / 'paired_bootstrap_
 OUT = ROOT / 'figures' / 'final_presentation'
 MODELS = ['Ordinary CNN', 'RMS-normalized CNN', 'Absolute mu/beta spectral']
 LABELS = ['Ordinary CNN', 'RMS-normalized\nCNN', 'Mu/beta spectral\nbaseline']
-COLORS = ['#56B4E9', '#0072B2', '#999999']
+# grayscale fills and hatches, matching the other report figures
+STYLES = [('white', '///'), ('#4d4d4d', ''), ('#bdbdbd', '')]
 
 s = pd.read_csv(CI)
 s = s[(s['cnn_seeds'] == 'seed 42') & (s['type'] == 'balanced accuracy (%)')].set_index('quantity').loc[MODELS]
-fig, ax = plt.subplots(figsize=(7, 5))
+fig, ax = plt.subplots(figsize=(6, 4.0))
 x = range(len(MODELS))
-ax.bar(x, s['participant_mean'], color=COLORS, width=0.6)
+for xi, m, (fill, hatch) in zip(x, s['participant_mean'], STYLES):
+    ax.bar(xi, m, color=fill, hatch=hatch, edgecolor='black', width=0.6)
 ax.errorbar(x, s['participant_mean'], yerr=[s['participant_mean'] - s['ci95_low'], s['ci95_high'] - s['participant_mean']],
             fmt='none', color='black', capsize=4)
 for xi, (m, hi) in enumerate(zip(s['participant_mean'], s['ci95_high'])):

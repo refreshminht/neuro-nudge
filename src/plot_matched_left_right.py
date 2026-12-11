@@ -16,18 +16,20 @@ SUMMARY = ROOT / 'results' / 'final_presentation' / 'left_right_matched' / 'summ
 OUT = ROOT / 'figures' / 'final_presentation'
 
 DECODERS = ['CSP + LDA', 'Temporal CNN', 'LSTM']
-COLORS = ['#009E73', '#0072B2', '#E69F00']
+# grayscale fills and hatches, matching the other report figures
+STYLES = [('#4d4d4d', ''), ('white', '///'), ('white', '...')]
 PANELS = [('64 channels', 'All 64 channels'), ('15 central channels', '15 central channels')]
 
 
 def main():
     s = pd.read_csv(SUMMARY)
     s = s[s['kind'] == 'accuracy'].set_index(['channels', 'quantity'])
-    fig, axes = plt.subplots(1, 2, figsize=(11, 5), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(8.4, 4.0), sharey=True)
     for ax, (key, title) in zip(axes, PANELS):
         r = s.loc[key].loc[DECODERS]
         x = range(len(DECODERS))
-        ax.bar(x, r['mean_pct'], color=COLORS, width=0.6)
+        for xi, m, (fill, hatch) in zip(x, r['mean_pct'], STYLES):
+            ax.bar(xi, m, color=fill, hatch=hatch, edgecolor='black', width=0.6)
         ax.errorbar(x, r['mean_pct'], yerr=[r['mean_pct'] - r['ci95_low_pct'], r['ci95_high_pct'] - r['mean_pct']],
                     fmt='none', color='black', capsize=4)
         for xi, (m, hi) in enumerate(zip(r['mean_pct'], r['ci95_high_pct'])):

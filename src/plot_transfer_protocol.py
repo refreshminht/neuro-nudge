@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 
 OUT = Path(__file__).resolve().parents[1] / 'figures' / 'final_presentation'
-BLUE, TAN, EDGE = '#0072B2', '#F2D9A6', '#444444'
+BLUE, TAN, EDGE = '#4d4d4d', 'white', 'black'
 
 
 def box(ax, x, y, w, h, title, lines, fill, color):

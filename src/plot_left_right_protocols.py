@@ -18,7 +18,8 @@ OUT = ROOT / 'figures' / 'final_presentation'
 
 MODELS = ['CSP + LDA, 64 channels', 'CSP + LDA, 15 central channels', 'Temporal CNN', 'LSTM']
 LABELS = ['CSP + LDA\n64 channels', 'CSP + LDA\n15 central', 'Temporal CNN', 'LSTM']
-COLORS = ['#009E73', '#66C2A5', '#0072B2', '#E69F00']
+# grayscale fills and hatches, matching the other report figures
+STYLES = [('#bdbdbd', ''), ('#4d4d4d', ''), ('white', '///'), ('white', '...')]
 
 
 def within_summary():
@@ -43,14 +44,15 @@ def cross_summary():
 
 def panel(ax, s, title):
     x = range(len(MODELS))
-    ax.bar(x, s['mean'], color=COLORS, width=0.6)
+    for xi, m, (fill, hatch) in zip(x, s['mean'], STYLES):
+        ax.bar(xi, m, color=fill, hatch=hatch, edgecolor='black', width=0.6)
     ax.errorbar(x, s['mean'], yerr=[s['mean'] - s['low'], s['high'] - s['mean']],
                 fmt='none', color='black', capsize=4)
     for xi, (m, hi) in enumerate(zip(s['mean'], s['high'])):
-        ax.text(xi, hi + 1.5, f'{m:.1f}%', ha='center', fontsize=12)
+        ax.text(xi, hi + 1.5, f'{m:.1f}%', ha='center', fontsize=10)
     ax.axhline(50, color='black', linestyle='--', linewidth=1)
     ax.set_xticks(list(x))
-    ax.set_xticklabels(LABELS, fontsize=11)
+    ax.set_xticklabels(LABELS, fontsize=10)
     ax.set_ylim(0, 100)
     ax.set_title(title, fontsize=13)
     ax.spines[['top', 'right']].set_visible(False)
@@ -59,7 +61,7 @@ def panel(ax, s, title):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     w, c = within_summary(), cross_summary()
-    fig, axes = plt.subplots(1, 2, figsize=(13, 5), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(9.6, 4.0), sharey=True)
     panel(axes[0], w, 'Same participant, new run')
     panel(axes[1], c, 'New participant (held out)')
     axes[0].set_ylabel('Balanced accuracy (%)', fontsize=12)
