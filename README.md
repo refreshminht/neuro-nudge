@@ -118,6 +118,7 @@ Split: train S001–S035, validate S036–S042. S043–S050 are reserved and nev
 | `src/plot_transfer_results.py` | `fig04_transfer_results` (report Figure 4: R07 validation and zero-shot imagery) |
 | `src/plot_fig03_left_right.py` | `fig03_left_right_results` (report Figure 3: left/right protocols and matched comparison) |
 | `src/plot_fig05_fig08.py` | `fig05_representations`, `fig08_uncertainty_excluded_runs` (report Figures 5 and 8) |
+| `src/plot_report_figures.py` | Final report Figures 3, 4, 5, 8, 9, 10 drawn at print size (`figures/report/`) |
 | `src/plot_seed_robustness.py` | `fig_seed_robustness` (CNN seeds and per-participant accuracy, execution vs. imagery) |
 | `src/plot_excluded_run.py` | `fig_excluded_run` (development validation vs. excluded runs R11/R12) |
 | `src/plot_left_right_splits.py` | `fig_left_right_splits`, `fig_left_right_split_bar` |
