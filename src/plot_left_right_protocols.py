@@ -39,7 +39,11 @@ def within_summary():
 
 def cross_summary():
     s = pd.read_csv(CROSS / 'summary.csv').set_index('quantity').loc[MODELS]
-    return pd.DataFrame({'mean': s['participant_mean_pct'], 'low': s['ci95_low_pct'], 'high': s['ci95_high_pct']})
+    # participant means from the unrounded per-participant scores (summary.csv stores
+    # two decimals, so e.g. 55.1505 would be stored as 55.15 and drawn as 55.1)
+    by_subject = pd.read_csv(CROSS / 'balanced_accuracy_by_subject.csv')
+    means = by_subject.groupby('model')['balanced_accuracy_pct'].mean().loc[MODELS]
+    return pd.DataFrame({'mean': means, 'low': s['ci95_low_pct'], 'high': s['ci95_high_pct']})
 
 
 def panel(ax, s, title):

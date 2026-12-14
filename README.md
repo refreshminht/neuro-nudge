@@ -115,6 +115,7 @@ Split: train S001–S035, validate S036–S042. S043–S050 are reserved and nev
 | `src/plot_model_accuracy.py` | `fig_model_accuracy` |
 | `src/plot_run_design.py` | `fig_run_design` |
 | `src/plot_transfer_protocol.py` | `fig_transfer_protocol` |
+| `src/plot_transfer_results.py` | `fig_transfer_results` (report Figure 1: R07 validation and zero-shot imagery) |
 | `src/plot_left_right_splits.py` | `fig_left_right_splits`, `fig_left_right_split_bar` |
 | `src/figures.py`, `src/report_figures.py` | Preprocessing example trials and audit figures |
 | `model/plot_cnn.py`, `model/plot_cnn_subject_holdout.py` | CNN training curves and the five-subject pilot |

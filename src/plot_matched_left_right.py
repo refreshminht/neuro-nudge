@@ -24,6 +24,11 @@ PANELS = [('64 channels', 'All 64 channels'), ('15 central channels', '15 centra
 def main():
     s = pd.read_csv(SUMMARY)
     s = s[s['kind'] == 'accuracy'].set_index(['channels', 'quantity'])
+    # participant means from the unrounded per-participant scores (summary.csv stores
+    # two decimals, so e.g. 55.1505 would be stored as 55.15 and drawn as 55.1)
+    by_subject = pd.read_csv(SUMMARY.parent / 'balanced_accuracy_by_subject.csv')
+    means = by_subject.groupby(['channels', 'decoder'])['balanced_accuracy_pct'].mean()
+    s['mean_pct'] = [means.loc[idx] for idx in s.index]
     fig, axes = plt.subplots(1, 2, figsize=(8.4, 4.0), sharey=True)
     for ax, (key, title) in zip(axes, PANELS):
         r = s.loc[key].loc[DECODERS]

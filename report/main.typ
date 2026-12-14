@@ -1,5 +1,4 @@
 // NEURO 240 final report (Typst, NeurIPS 2026 layout)
-// The text is the interim report, moved into the final-report sections.
 // Blue "To write" boxes summarize what still has to be written; delete each
 // box once its section is done.
 #import "@preview/bloated-neurips:0.8.0": neurips2026
@@ -36,7 +35,7 @@
     - One sentence on what the results mean.
   ]],
   bibliography: bibliography("references.bib"),
-  bibliography-opts: (title: [References], full: false), // only cited entries are listed
+  bibliography-opts: (title: [References], full: false, style: "ieee"), // only cited entries are listed
   accepted: none, // none shows author names
 )
 
@@ -51,23 +50,9 @@
 
 = Introduction
 
-Motor imagery plays an important role in electroencephalography (EEG)-based brain--computer interfaces (BCIs), but reliable decoding often requires imagery-specific calibration data. Motor execution offers a potential alternative because executed and imagined movements engage overlapping neural systems. A better understanding of the similarities and differences between these conditions could help identify EEG representations that support motor decoding across tasks.
+Motor imagery plays an important role in electroencephalography (EEG)-based brain--computer interfaces (BCIs), but reliable decoding often requires imagery-specific calibration data. Motor execution offers a potential alternative because executed and imagined movements engage overlapping neural systems #cite(<hardwick2018>)#cite(<miller2010>). A better understanding of the similarities and differences between these conditions could help identify EEG representations that support motor decoding across tasks.
 
-Our initial project investigated whether convolutional neural networks (CNNs) and long short-term memory (LSTM) networks could learn left- and right-fist movements from execution EEG and transfer that knowledge to imagery without task-specific fine-tuning. The preliminary experiments established our preprocessing and model-training pipeline and highlighted the importance of dataset size, class-specific predictions, and evaluation design.
-
-We subsequently expanded the dataset, introduced classical decoding baselines, and developed a complementary execution-versus-imagery classification task.
-Our current research question is: Can CNNs distinguish motor execution from imagery in participants they have not seen, after normalization of overall EEG channel amplitude, and does this discrimination reflect task-related activity or differences between the recording runs in which the two conditions were collected? We address this question through comparisons with conventional spectral classifiers, amplitude normalization, participant-held-out validation, run-decoding and rest-period controls, and analyses of spatial, spectral, and recording-specific EEG characteristics.
-
-The PhysioNet dataset records execution and imagery in separate runs. This structure provides an opportunity to examine how recording order, electrode characteristics, participant variability, and movement-related activity influence classification. We therefore evaluate whether condition discrimination persists after amplitude normalization and how classification performance changes across participants and recording runs.
-
-Building on our interim results, this report makes four contributions:
-
-- *A matched left/right comparison.* We retrain CSP + LDA, the CNN, and the LSTM on the same participants, runs, and channels, so that differences between models on new participants are not caused by differences in training data (#ref(<sec-res-matched>)).
-- *Paired comparisons of execution-versus-imagery classifiers.* We compare the RMS-normalized CNN, the ordinary CNN, and the spectral baseline within each validation participant, with participant-bootstrap confidence intervals (#ref(<sec-methods-condition>)).
-- *A rest-period control.* We test whether the CNN can tell execution runs from imagery runs using only rest epochs, when no task is performed (#ref(<sec-res-rest>)).
-- *A rest-referenced spectral analysis.* We normalize mu and beta power to rest-period activity to reduce run-level differences in the spectral features.
-
-#todo[Ozgur: check that the last bullet describes the rest-referenced analysis correctly.]
+Execution and imagery are usually recorded in separate blocks, so a classifier that separates the two conditions could be using differences between recordings rather than task-related brain activity #cite(<li2021>)#cite(<cecotti2025>). This raises the question: can CNNs distinguish motor execution from imagery in participants they have not seen, after normalization of overall EEG channel amplitude, and does this discrimination reflect task-related activity or differences between the recording runs in which the two conditions were collected? We address this question through comparisons with conventional spectral classifiers, amplitude normalization, participant-held-out validation, run-decoding and rest-period controls, and analyses of spatial, spectral, and recording-specific EEG characteristics.
 
 = Related Work
 
@@ -95,31 +80,29 @@ We bandpass-filtered the continuous EEG recordings between 8 and 30~Hz using the
 
 == Left/Right Motor Decoding and Execution-to-Imagery Transfer
 
-We expanded our original five-participant dataset to 20 participants (S001--S020). The execution dataset contained 300 training trials from R03, 300 validation trials from R07, and 300 held-out execution trials from R11. We reserved an additional 900 imagery trials from R04, R08, and R12 for zero-shot transfer evaluation. We compared three approaches: a temporal CNN with approximately 66,146 parameters, a single-layer LSTM with 32 hidden units and approximately 12,610 parameters, and a classical CSP + LDA decoder.
+For left/right motor decoding, we used 20 participants (S001--S020). We trained on 300 execution trials from R03, validated on 300 trials from R07, and kept 300 trials from R11 as a held-out execution test. We also set aside 900 imagery trials from R04, R08, and R12 to test zero-shot transfer from execution to imagery. We compared three decoders: a temporal CNN with 66,146 parameters, a single-layer LSTM with 32 hidden units and 12,610 parameters, and a classical CSP + LDA decoder.
 
 The temporal CNN takes 64-channel epochs of 480 samples as input and uses three convolutional blocks that filter the signal over time. The first block applies 32 filters of length 15, the second applies 64 filters of length 7, and the third applies 64 filters of length 5. Each convolution is followed by batch normalization and an ELU activation. The first two blocks also use average pooling, which halves the length of the signal. Global average pooling then averages each of the 64 filter outputs over time. The result passes through dropout (p = 0.5) and a final linear layer that outputs the left and right classes.
 
 The CSP + LDA decoder extracts four CSP components with a covariance regularization of 0.1. The log-variance of each component is used as a feature for an LDA classifier with automatic shrinkage. Both steps were implemented with MNE-Python and scikit-learn.
 
-The neural networks used Adam optimization with a learning rate of 0.001 and cross-entropy loss. We selected checkpoints according to execution-validation performance and evaluated transfer without imagery-specific fine-tuning. This protocol established a common reference for movement-direction classification and allowed us to compare classical spatial features with learned temporal representations. For left/right decoding, we also evaluated CSP + LDA, the CNN, and the LSTM under within-participant and participant-held-out protocols.
+Both networks were trained with Adam (learning rate 0.001) and cross-entropy loss. We kept the checkpoint with the best accuracy on the execution validation run and tested it on imagery without any imagery-specific fine-tuning. This gave a common benchmark for left/right decoding and let us compare classical spatial features with learned temporal representations. We also evaluated all three decoders under within-participant and held-out-participant protocols.
 
-In the within-participant evaluation, each model was trained on 30 trials from two execution runs and evaluated on 15 trials from the remaining run. The neural networks were trained for a fixed 30 epochs (Adam, learning rate 0.001, batch size 16, seed 42) with no early stopping or checkpoint selection, so the held-out run was never used for model selection. Channels were standardized with training-fold statistics only. For held-out-participant evaluation, we performed five-fold cross-validation using execution runs R03 and R07. Within each fold, 12 participants were used for neural-network training, four for early stopping (patience 10, maximum 50 epochs), and four for held-out evaluation. CSP + LDA was fitted using all 16 development participants.
+In the within-participant evaluation, each model was trained on 30 trials from two execution runs of a participant and tested on the 15 trials from that participant's remaining run. The networks were trained for a fixed 30 epochs (Adam, learning rate 0.001, batch size 16, seed 42) with no early stopping or checkpoint selection, so the test run was never used to choose the model. Channels were standardized using statistics from the training data only. In the held-out-participant evaluation, we used five-fold cross-validation on execution runs R03 and R07. In each fold, 12 participants were used to train the networks, 4 for early stopping (patience 10, at most 50 epochs), and 4 for testing. CSP + LDA was fitted on all 16 non-test participants.
 
 == Matched Left/Right Comparison
 
-#note[
-  - Why: in the first held-out-participant test, CSP + LDA was fitted on 16 participants and the networks on 12, and the best CSP + LDA used 15 channels while the networks used 64.
-  - Design: five folds over S001–S020; in each fold the same 12 participants train every decoder, 4 are used only to choose the stopping epoch of the networks, and 4 are the test set.
-  - Same runs for all decoders (R03, R07); run once with 64 channels and once with the 15 sensorimotor channels.
-  - Training settings: Adam, learning rate 0.001, batch size 16, at most 50 epochs, patience 10, seed 42; channels standardized with training participants only.
-  - Code: src/matched_left_right.py.
-]
+In the earlier held-out-participant comparison, CSP + LDA was fitted on all 16 development participants, while the neural networks were trained on 12 and used the remaining 4 for early stopping. The best CSP + LDA configuration also used only 15 sensorimotor channels (FC3, FC1, FCz, FC2, FC4, C3, C1, Cz, C2, C4, CP3, CP1, CPz, CP2, and CP4), while the networks used all 64. Because of this, differences in accuracy between the decoders could come from the training data rather than from the decoders themselves.
+
+We removed these differences by matching the inputs and repeating the comparison. We split participants S001–S020 into five folds of four participants each. In each fold, the same 12 participants were used to train every decoder, 4 participants were used only to choose the stopping epoch of the neural networks, and 4 participants formed the test set. The early-stopping participants were not added to the CSP + LDA training set, so all three decoders were trained on identical data. All decoders used execution runs R03 and R07. We ran the full comparison twice, once with all 64 channels and once with the 15 sensorimotor channels.
+
+The CNN and LSTM were trained with Adam (learning rate 0.001, batch size 16) for at most 50 epochs, with early stopping after 10 epochs without improvement on the early-stopping participants. Channels were standardized using statistics from the training participants only, and all runs used random seed 42.
 
 == Execution-versus-Imagery Classification <sec-methods-condition>
 
 Our second experiment addressed a complementary question: Can a classifier distinguish motor execution from imagery independent of movement direction?
 
-We expanded the cohort to 50 participants and selected 15 sensorimotor EEG channels: FC3, FC1, FCz, FC2, FC4, C3, C1, Cz, C2, C4, CP3, CP1, CPz, CP2, and CP4. We assigned S001--S035 to training, S036--S042 to validation, and S043--S050 to a reserved final-test group. The development dataset contained 3,150 training trials and 630 validation trials, with equal numbers of execution and imagery examples.
+For this task, we used 50 participants and the same 15 sensorimotor channels. We assigned S001--S035 to training, S036--S042 to validation, and S043--S050 to a reserved final-test group. The development dataset contained 3,150 training trials and 630 validation trials, with equal numbers of execution and imagery examples.
 
 We compared two CNN configurations. The ordinary CNN used channel standardization based on the training data. The root-mean-square (RMS)-normalized CNN divided each channel within each epoch by its RMS amplitude. This transformation reduced overall channel-amplitude differences while preserving aspects of temporal structure, relative spectral content, and within-channel waveform shape. We also trained logistic-regression classifiers with three conventional feature representations: absolute mu/beta log power, within-channel mu/beta ratios, and relative spectral-shape features. These baselines allowed us to compare neural-network representations with conventional spectral measurements. The temporal CNN takes 64-channel epochs of 480 samples as input and uses three convolutional blocks that filter the signal over time. The first block applies 32 filters of length 15, the second applies 64 filters of length 7, and the third applies 64 filters of length 5. Each convolution is followed by batch normalization and an ELU activation. The first two blocks also use average pooling, which halves the length of the signal. Global average pooling then averages each of the 64 filter outputs over time. The result passes through dropout (p = 0.5) and a final linear layer that outputs the left and right classes. The CSP + LDA decoder extracts four CSP components with a covariance regularization of 0.1. The log-variance of each component is used as a feature for an LDA classifier with automatic shrinkage. Both steps were implemented with MNE-Python and scikit-learn.
 
@@ -137,14 +120,9 @@ To investigate recording-run effects, we evaluated both the ordinary and RMS-nor
 
 == Rest-Period Control
 
-#note[
-  - Purpose: test whether the CNN can separate execution runs from imagery runs when no task is performed.
-  - Rest epochs: each trial is followed by a rest period (annotation T0) of about 4.1–4.3 s. Explain that you took the final 3 s of each rest period and kept it only if at least 1 s had passed since rest began (median 1.1 s), and why (post-movement beta rebound; suggested by the TA).
-  - Same 8–30 Hz filter, same 15 channels, same length (480 samples) as task epochs.
-  - Data: runs R03, R04, R07, R08 of S001–S042; 15 rest epochs per participant per run; 2,520 in total. S043–S050 were not read.
-  - Classification tasks: R03 vs. R07, R04 vs. R08, and R03 + R07 vs. R04 + R08; same CNNs, same settings, three seeds; the task-epoch comparison uses the same four runs.
-  - Code: src/build_rest_run_dataset.py, src/run_rest_run_control.py, src/summarize_rest_run_control.py.
-]
+If the CNN separates execution from imagery using task-related brain activity, it should not be able to separate the two run types when no task is performed. To test this, we trained the same CNNs on rest periods only. Each run alternates between task trials and rest periods that last about 4.1–4.3 s. From each rest period, we took the final 3 s and kept it only if at least 1 s had passed since rest began (median 1.1 s). We skipped the start of each rest period because beta activity rebounds for a short time after a movement ends, so early rest can still contain movement-related signals #cite(<bailey2025>). Rest epochs were processed in the same way as task epochs, with the same 8–30 Hz filter, the same 15 sensorimotor channels, and the same length of 480 samples.
+
+We used runs R03 and R07 (execution) and R04 and R08 (imagery) from participants S001–S042, with 15 rest epochs per participant per run, for 2,520 rest epochs in total. Participants S001–S035 were used for training and S036–S042 for validation, and S043–S050 were not read. We trained the CNNs to separate three pairs of rest data: R03 vs. R07 and R04 vs. R08, where both runs have the same task, and R03 + R07 vs. R04 + R08, which compares rest from execution runs with rest from imagery runs. We used the same CNNs, settings, and three random seeds as in the execution-versus-imagery experiment. For comparison, we also classified task epochs from the same four runs.
 
 == Rest-Referenced Spectral Analysis
 
@@ -174,16 +152,16 @@ For the pooled validation results in #ref(<sec-res-transfer>), we instead pooled
 
 = Results
 
-== Expanded Motor Decoding and Execution-to-Imagery Transfer <sec-res-transfer>
+== Left/Right Motor Decoding and Execution-to-Imagery Transfer <sec-res-transfer>
 
-We increased the CNN training dataset from 75 to 300 execution trials and established CNN, LSTM, and CSP + LDA benchmarks under a common validation protocol. On execution-validation run R07, the CNN achieved 49.67% balanced accuracy, CSP + LDA achieved 53.00%, and the LSTM achieved 60.00% (#ref(<fig-transfer>)A). The CNN assigned 263 of 300 validation trials to the left-fist class, indicating a substantial imbalance in its class-specific predictions. Participant-bootstrap 95% confidence intervals were 54.9--65.5% for the LSTM, 50.8--55.4% for CSP + LDA, and 46.7--52.5% for the CNN. The LSTM achieved the highest validation accuracy among the tested approaches.
+We established CNN, LSTM, and CSP + LDA benchmarks under a common validation protocol. On execution-validation run R07, the CNN achieved 49.67% balanced accuracy, CSP + LDA achieved 53.00%, and the LSTM achieved 60.00% (#ref(<fig-transfer>)A). The CNN assigned 263 of 300 validation trials to the left-fist class, indicating a substantial imbalance in its class-specific predictions. Participant-bootstrap 95% confidence intervals were 54.9--65.5% for the LSTM, 50.8--55.4% for CSP + LDA, and 46.7--52.5% for the CNN. The LSTM achieved the highest validation accuracy among the tested approaches.
 
 We next assessed the selected LSTM checkpoint without imagery-specific fine-tuning. The model achieved 54.5% balanced accuracy on held-out execution R11 and 55.5% on imagery R04/R08/R12 (#ref(<fig-transfer>)B).
 These results established a common benchmark for classical and neural movement decoders and provided a quantitative comparison between execution validation, held-out execution, and zero-shot imagery evaluation. This comparison also motivated our subsequent analysis of execution--imagery EEG characteristics.
 
 #figure(
-  placeholder[Interim report Figure 1: put the image file in report/figures/ and replace this box with an image(...) call],
-  caption: [Execution-trained motor decoding and zero-shot imagery evaluation. (A) Execution-validation balanced accuracy of CNN, LSTM, and CSP + LDA classifiers across 20 participants. (B) Held-out execution and imagery performance of the selected LSTM checkpoint. Dashed lines indicate 50% balanced accuracy.],
+  image("figures/fig_transfer_results.png", width: 100%),
+  caption: [Execution-trained motor decoding and zero-shot imagery evaluation. (A) Execution-validation balanced accuracy of CNN, LSTM, and CSP + LDA classifiers across 20 participants. (B) Held-out execution and imagery performance of the selected LSTM checkpoint. Error bars show participant-bootstrap 95% confidence intervals, and dashed lines indicate 50% balanced accuracy.],
 ) <fig-transfer>
 
 == Within- and Across-Participant Left/Right Decoding <sec-res-within>
@@ -198,29 +176,22 @@ These analyses used a single random seed for the neural networks. The within-par
 #ref(<sec-res-matched>) repeats the held-out-participant comparison with matched training participants, runs, and channels.
 
 #figure(
-  image("figures/cross_subject_accuracy_bw.png", width: 85%),
-  caption: [Left/right decoding on held-out participants. Participant-mean balanced accuracy with 95% confidence intervals (5-fold over S001--S020, execution R03 and R07). Dashed line indicates 50% balanced accuracy.],
+  image("figures/fig_M5_left_right_protocols.png", width: 100%),
+  caption: [Left/right decoding within and across participants. Participant-mean balanced accuracy of CSP + LDA (64 and 15 sensorimotor channels), the temporal CNN, and the LSTM. Left: each model is trained on two execution runs of a participant and tested on that participant's remaining run. Right: five-fold cross-validation over S001–S020 using runs R03 and R07, tested on held-out participants. Error bars show 95% confidence intervals, and the dashed line marks chance (50%).],
 ) <fig-protocols>
 
-#note[
-  - Optional: replace this figure with figures/fig_M5_left_right_protocols.png, which shows the within-participant and held-out-participant results side by side for all four decoders, and rewrite the caption to match.
-  - The last paragraph above says the unequal training data limits conclusions. Add a sentence pointing to the matched comparison in the next section.
-]
 
 == Matched Left/Right Comparison on Held-Out Participants <sec-res-matched>
 
-#note[
-  - 64 channels: CSP + LDA 50.2% (95% CI 47.8–52.7), CNN 51.8% (47.9–56.4), LSTM 55.1% (52.4–58.3). None generalizes well.
-  - 15 sensorimotor channels: CSP + LDA 60.9% (55.6–66.4), CNN 54.7% (52.1–57.9), LSTM 52.5% (49.0–55.4).
-  - Paired differences on 15 channels: CSP + LDA minus CNN +6.2 pp (0.7 to 12.0); CSP + LDA minus LSTM +8.4 pp (3.0 to 13.7). Both intervals exclude zero.
-  - Points to make: the CSP + LDA advantage was not due to its extra training participants (60.9% with 12 participants versus 59.5% with 16); channel selection matters a lot for CSP + LDA (50.2% to 60.9%) and little for the networks.
-  - Explain why you think this happens, in your own words, and note the networks used one seed.
-  - Numbers: results/final_presentation/left_right_matched/summary.csv.
-]
+With all 64 channels, none of the decoders generalized well to new participants. CSP + LDA reached 50.2% balanced accuracy (95% CI 47.8–52.7), the CNN 51.8% (47.9–56.4), and the LSTM 55.2% (52.4–58.3). The LSTM was the only decoder clearly above chance, and it outperformed CSP + LDA by 5.0 percentage points (1.1 to 9.2).
+
+With the 15 sensorimotor channels, CSP + LDA reached 60.9% (55.6–66.4) and was above 50% in 16 of 20 participants. The CNN reached 54.7% (52.1–57.9) and the LSTM 52.5% (49.0–55.4). CSP + LDA outperformed the CNN by 6.2 percentage points (0.7 to 12.0) and the LSTM by 8.4 percentage points (3.0 to 13.7), and both intervals excluded zero (#ref(<fig-matched>)).
+
+The CSP + LDA advantage did not come from extra training participants. With 12 training participants it reached 60.9%, compared with 59.5% with 16 participants in the earlier comparison. Channel selection mattered much more for CSP + LDA than for the networks. Restricting CSP + LDA to the sensorimotor channels raised its accuracy from 50.2% to 60.9%, while the CNN and LSTM changed by less than 3 percentage points. We think this is because CSP has to estimate a covariance matrix from every channel. With 64 channels and limited data, it can fit noise from channels that do not carry motor signals, and picking the 15 channels over motor cortex removes that noise ahead of time. The networks have to learn which channels matter, and with only 12 training participants they may not learn it well. These results used a single random seed for the neural networks, so the network estimates may vary with initialization.
 
 #figure(
   image("figures/fig_M6_left_right_matched.png", width: 85%),
-  caption: [#todo[Write the caption: what the two panels show, the participants and runs, what the error bars are, and the main takeaway.]],
+  caption: [Matched left/right comparison on held-out participants. Participant-mean balanced accuracy of CSP + LDA, the temporal CNN, and the LSTM with all 64 channels (left) and the 15 sensorimotor channels (right). All decoders were trained on the same 12 participants and runs (R03 and R07) in each of five folds over S001–S020 and tested on the 4 held-out participants. Error bars show participant-bootstrap 95% confidence intervals, and the dashed line marks chance (50%). With matched training data, CSP + LDA on the sensorimotor channels outperformed both networks.],
 ) <fig-matched>
 
 == Execution-versus-Imagery Classification and Spectral Baselines
@@ -286,25 +257,21 @@ With the RMS-normalized CNN, R03 versus R07 (both execution) reached 57.1% (95% 
 Selected same-condition run pairs were distinguishable at accuracies approaching those observed for execution-versus-imagery classification. Across all run pairs, the RMS-normalized CNN showed a modest difference between same-condition and different-condition classification, with the paired confidence interval spanning zero. Together with the reduced performance on the excluded-run evaluation, these findings suggest that recording-related variability may contribute to condition-classification performance. However, the fixed association between motor condition and recording run, differences in training-data availability between the six-run and pairwise tasks, and the limited validation cohort prevent a direct quantification of the respective contributions of recording-related variability and task-specific neural activity.
 
 #figure(
-  placeholder[Interim report Figure 6: put the image file in report/figures/ and replace this box with an image(...) call],
-  caption: [Run-decoding control. Validation balanced accuracy (mean and 95% CI over seven participants, three seeds) for the six-run execution-versus-imagery task, same-condition run pairs, and different-condition run pairs. Dashed lines indicate 50% balanced accuracy.],
+  image("figures/fig_run_decoding_control.png", width: 100%),
+  caption: [Run-decoding control. Validation balanced accuracy of the ordinary CNN (left) and RMS-normalized CNN (right) when trained to tell two recording runs apart. Black diamonds show the six-run execution-versus-imagery task, open circles show pairs of runs with the same condition, and gray squares show pairs of runs with different conditions. Points are means over seven validation participants (S036–S042) and three seeds, horizontal lines are participant-bootstrap 95% confidence intervals, and dashed lines indicate 50% balanced accuracy.],
 ) <fig-rundecoding>
 
 == Rest-Period Control <sec-res-rest>
 
-#note[
-  - State the logic: if the CNN used task-related activity, it should be at chance on rest epochs.
-  - Main result (RMS-normalized CNN, three seeds): execution runs vs. imagery runs from rest epochs 57.6% (95% CI 53.3–62.1); from task epochs of the same four runs 57.0% (53.3–61.3); task minus rest −0.6 pp (−5.9 to +5.4).
-  - Same-condition pairs: R03 vs. R07 rest 61.6% (56.2–66.0), task 57.1% (53.5–60.0), difference −4.4 pp (−10.8 to +2.4). R04 vs. R08 rest 52.4% (44.4–60.0), task 57.0% (50.5–66.2), difference +4.6 pp (−2.9 to +12.2). All three intervals include zero.
-  - Detail worth mentioning: rest pairs with R03, the first run, are the most separable (R03 vs. R04 62.7%, R03 vs. R08 64.3%); R07 vs. R08 is at chance (50.5%). This matches the earlier run-decoding observation.
-  - Ordinary CNN: rest 57.9% versus task 53.7% for execution runs vs. imagery runs.
-  - Interpretation to write carefully: recording-run differences are enough to explain the accuracy; this does not prove task information is absent.
-  - Numbers: results/final_presentation/rest_run_control/. Figure M2 (task minus rest differences) is available in report/figures/ if you want a second figure.
-]
+If the CNN relied on task-related brain activity, it should perform at chance (50% for two balanced classes) when trained and tested on rest periods. Instead, the RMS-normalized CNN separated rest epochs from execution runs and imagery runs with 57.6% balanced accuracy (95% CI 53.3–62.1), and six of the seven validation participants were above 50%. This was almost the same as its accuracy on task epochs from the same four runs, 57.0% (53.3–61.3). The difference between task and rest was −0.6 percentage points (−5.9 to +5.4) (#ref(<fig-rest>)).
+
+Rest epochs could also be separated when both runs had the same task. For the two execution runs (R03 vs. R07), accuracy was 61.6% on rest and 57.1% on task epochs, a difference of −4.4 pp (−10.8 to +2.4). For the two imagery runs (R04 vs. R08), accuracy was 52.4% on rest and 57.0% on task epochs, a difference of +4.6 pp (−2.9 to +12.2). All three task-minus-rest intervals included zero. Rest pairs that included R03, the first run, were the easiest to separate (62.7% against R04 and 64.3% against R08), while R07 vs. R08 was at chance (50.5%). This matches the pattern in the run-decoding control. The ordinary CNN showed the same result, with 57.9% on rest compared with 53.7% on task epochs.
+
+These results show that differences between recording runs are enough to explain the CNN's accuracy in separating execution from imagery. They do not show that task information is absent, but the CNN performed no better on task epochs than on rest epochs.
 
 #figure(
   image("figures/fig_M1_rest_run_decoding.png", width: 85%),
-  caption: [#todo[Write the caption: what the solid and hatched bars are, the three comparisons, how rest epochs were defined, the participants and seeds, the error bars, and the takeaway.]],
+  caption: [Rest-period control. Validation balanced accuracy of the RMS-normalized CNN when trained on task epochs (solid bars) or rest epochs (hatched bars) from the same runs. The three comparisons are two execution runs (R03 vs. R07), two imagery runs (R04 vs. R08), and execution runs vs. imagery runs (R03 and R07 vs. R04 and R08). Rest epochs are the final 3 s of each rest period, starting at least 1 s after rest began. Bars show the mean over three seeds for validation participants S036–S042. Error bars show participant-bootstrap 95% confidence intervals, and the dashed line marks chance (50%). Rest epochs were separated about as well as task epochs, so recording-run differences are enough to explain the accuracy.],
 ) <fig-rest>
 
 == Rest-Referenced Spectral Analysis
@@ -317,7 +284,7 @@ Selected same-condition run pairs were distinguishable at accuracies approaching
 
 == Main Findings
 
-Our experiments expanded the project from an initial CNN--LSTM comparison to a systematic investigation of execution-versus-imagery EEG classification. We increased the participant cohort, established classical and spectral baselines, compared normalization strategies, and assessed performance across participants, recording runs, and signal perturbations. The RMS-normalized CNN achieved the highest participant-held-out validation balanced accuracy among the tested execution-versus-imagery classifiers and consistently outperformed the ordinary CNN across three random seeds.
+Our experiments systematically investigated execution-versus-imagery EEG classification. We established classical and spectral baselines, compared normalization strategies, and assessed performance across participants, recording runs, and signal perturbations. The RMS-normalized CNN achieved the highest participant-held-out validation balanced accuracy among the tested execution-versus-imagery classifiers and consistently outperformed the ordinary CNN across three random seeds.
 However, paired participant-level comparisons did not establish an advantage for any of the three classifiers, and the rest-period control showed that recording-run differences are sufficient to account for this accuracy.
 
 The additional left/right decoding experiments highlighted the benefits of sensorimotor-channel selection for CSP + LDA and revealed differences in model performance across evaluation protocols.
