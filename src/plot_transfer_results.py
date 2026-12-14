@@ -54,8 +54,8 @@ def main():
     fig.tight_layout()
     OUT.mkdir(parents=True, exist_ok=True)
     for ext in ('png', 'pdf'):
-        fig.savefig(OUT / f'fig_transfer_results.{ext}', dpi=200)
-    print('saved', OUT / 'fig_transfer_results.png')
+        fig.savefig(OUT / f'fig04_transfer_results.{ext}', dpi=200)
+    print('saved', OUT / 'fig04_transfer_results.png')
 
 
 if __name__ == '__main__':

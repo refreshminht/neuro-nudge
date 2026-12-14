@@ -115,7 +115,9 @@ Split: train S001–S035, validate S036–S042. S043–S050 are reserved and nev
 | `src/plot_model_accuracy.py` | `fig_model_accuracy` |
 | `src/plot_run_design.py` | `fig_run_design` |
 | `src/plot_transfer_protocol.py` | `fig_transfer_protocol` |
-| `src/plot_transfer_results.py` | `fig_transfer_results` (report Figure 1: R07 validation and zero-shot imagery) |
+| `src/plot_transfer_results.py` | `fig04_transfer_results` (report Figure 4: R07 validation and zero-shot imagery) |
+| `src/plot_fig03_left_right.py` | `fig03_left_right_results` (report Figure 3: left/right protocols and matched comparison) |
+| `src/plot_fig05_fig08.py` | `fig05_representations`, `fig08_uncertainty_excluded_runs` (report Figures 5 and 8) |
 | `src/plot_seed_robustness.py` | `fig_seed_robustness` (CNN seeds and per-participant accuracy, execution vs. imagery) |
 | `src/plot_excluded_run.py` | `fig_excluded_run` (development validation vs. excluded runs R11/R12) |
 | `src/plot_left_right_splits.py` | `fig_left_right_splits`, `fig_left_right_split_bar` |
@@ -135,13 +137,17 @@ Run any of them as `python -m src.<name>` (or `python -m model.<name>`).
 | `model/train_cnn.py`, `model/train_cnn_subject_holdout.py` | Five-subject pilot and subject-holdout CNN training |
 | `model/verify_dataset.py`, `model/diagnostics/` | Sanity checks: dataset shapes, tiny-overfit test, validation check |
 
-## 5. Tests
+## 5. Demo
+
+`python -m src.demo` walks through the pipeline in three steps (raw vs. filtered EEG, CSP + LDA left/right decoding with zero-shot imagery transfer, and the rest-period control). Each step waits for Enter, so it can be narrated while screen recording.
+
+## 6. Tests
 
 ```bash
 python -m pytest -q
 ```
 
-## 6. Results folders
+## 7. Results folders
 
 | Folder | Made by |
 |---|---|

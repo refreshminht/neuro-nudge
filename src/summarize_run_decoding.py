@@ -21,7 +21,11 @@ import numpy as np
 import pandas as pd
 
 MODE_NAMES = {'ordinary': 'Ordinary CNN', 'power_normalized': 'RMS-normalized CNN'}
-COLORS = {'same': '#0072B2', 'different': '#E69F00', 'all': '#555555'}
+# grayscale, matching the other report figures: black = all six runs, dark gray = same-condition
+# control, light gray with white markers = different condition
+COLORS = {'same': '#4d4d4d', 'different': '#9e9e9e', 'all': 'black'}
+MARKERS = {'same': dict(marker='o', mfc='#4d4d4d'), 'different': dict(marker='o', mfc='white'),
+           'all': dict(marker='s', mfc='black')}
 
 
 def balanced_accuracy(g):
@@ -105,7 +109,7 @@ def main():
                   for k in t['kind']]
         for yi, (_, r), g in zip(y, t.iterrows(), groups):
             ax.plot([r['ci95_low_pct'], r['ci95_high_pct']], [yi, yi], color=COLORS[g], linewidth=2)
-            ax.plot(r['participant_mean_pct'], yi, 'o', color=COLORS[g], markersize=7)
+            ax.plot(r['participant_mean_pct'], yi, linestyle='none', color='black', markersize=7, **MARKERS[g])
         ax.axvline(50, color='black', linestyle='--', linewidth=1)
         ax.set_yticks(y, [f'{task}  ({"exec" if "execution" in k else "imag"})' if k.startswith('same') else task
                           for task, k in zip(order, t['kind'])])
@@ -113,16 +117,14 @@ def main():
         ax.set_xlabel('Validation balanced accuracy (%), mean and 95% CI')
         ax.set_title(title, fontsize=11)
         ax.spines[['top', 'right']].set_visible(False)
-    handles = [plt.Line2D([], [], marker='o', color=COLORS[g], label=l) for g, l in
+    handles = [plt.Line2D([], [], color=COLORS[g], mec='black', label=l, **MARKERS[g]) for g, l in
                [('all', 'Execution vs. imagery, all six runs'),
                 ('same', 'Same condition, different run (control)'),
                 ('different', 'Different condition (one run each)')]]
     fig.legend(handles=handles, loc='lower center', ncol=3, frameon=False)
-    fig.suptitle('Run-decoding control: same CNN pipeline trained to tell two recording runs apart\n'
-                 'Train S001–S035, validate S036–S042 (7 participants); 3 seeds; CI from resampling participants',
-                 fontsize=11)
     fig.tight_layout(rect=(0, 0.05, 1, 1))
     fig.savefig(args.results_dir / 'run_decoding_control.png', dpi=200)
+    fig.savefig(Path('figures/final_presentation/fig09_run_decoding.png'), dpi=200)
     plt.close(fig)
 
     pd.set_option('display.width', 220)
