@@ -1,0 +1,125 @@
+{
+  "analysis": "exploratory within-condition run decoding; participant-held-out development validation",
+  "training_subjects": [
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006",
+    "S007",
+    "S008",
+    "S009",
+    "S010",
+    "S011",
+    "S012",
+    "S013",
+    "S014",
+    "S015",
+    "S016",
+    "S017",
+    "S018",
+    "S019",
+    "S020",
+    "S021",
+    "S022",
+    "S023",
+    "S024",
+    "S025",
+    "S026",
+    "S027",
+    "S028",
+    "S029",
+    "S030",
+    "S031",
+    "S032",
+    "S033",
+    "S034",
+    "S035"
+  ],
+  "validation_subjects": [
+    "S036",
+    "S037",
+    "S038",
+    "S039",
+    "S040",
+    "S041",
+    "S042"
+  ],
+  "reserved_subjects_not_used": [
+    "S043",
+    "S044",
+    "S045",
+    "S046",
+    "S047",
+    "S048",
+    "S049",
+    "S050"
+  ],
+  "pairs_run0_run1": {
+    "execution_R03_vs_R07": [
+      "R03",
+      "R07"
+    ],
+    "imagery_R04_vs_R08": [
+      "R04",
+      "R08"
+    ]
+  },
+  "class_label_definition": "0=first run in pair, 1=second run in pair",
+  "sampling_frequency_hz": 160.0,
+  "channels": [
+    "FC3",
+    "FC1",
+    "FCz",
+    "FC2",
+    "FC4",
+    "C3",
+    "C1",
+    "Cz",
+    "C2",
+    "C4",
+    "CP3",
+    "CP1",
+    "CPz",
+    "CP2",
+    "CP4"
+  ],
+  "task_epochs_seconds_after_onset": [
+    0.5,
+    3.5
+  ],
+  "late_rest_window_seconds": 1.5,
+  "rest_reference": "per-participant/per-run mean band power from all inspected late-rest T0 windows",
+  "rest_extraction": "8-30 Hz zero-phase FIR filter on continuous EDF; 1.5 s late-rest windows",
+  "spectral_estimator": "Welch fs=160, nperseg=160, noverlap=80, nfft=256; trapezoid band integration",
+  "band_edges_hz": {
+    "mu": [
+      8,
+      13
+    ],
+    "beta": [
+      13,
+      30
+    ]
+  },
+  "features": {
+    "matched_absolute": "10log10(task power): 30 features",
+    "rest_referenced": "10log10(task power / same-run rest reference): 30 features"
+  },
+  "classifier": "StandardScaler trained on S001-S035 + LogisticRegression(C=1, lbfgs, max_iter=2000)",
+  "statistical_unit": "validation participant (n=7)",
+  "paired_bootstrap": {
+    "resamples": 10000,
+    "seed": 42,
+    "ci": "percentile 2.5-97.5 of paired participant-mean BA differences"
+  },
+  "limitations": [
+    "Both classes are run identities, NOT execution-versus-imagery classes.",
+    "Validation-run rest EEG supplies UNSUPERVISED run-specific test-time calibration.",
+    "This control does not isolate fatigue, alertness, or task-specific neural mechanisms.",
+    "Task epochs (3 s) and reference rest windows (1.5 s) differ in duration.",
+    "Historical CNN run-decoding results are not matched comparisons to this logistic classifier.",
+    "Participant bootstrap with seven validation participants is exploratory."
+  ]
+}

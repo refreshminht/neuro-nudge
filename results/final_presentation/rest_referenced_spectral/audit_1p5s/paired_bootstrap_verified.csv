@@ -1,0 +1,2 @@
+n_participants,mean_paired_difference_pp,ci_low_95_pp,ci_high_95_pp,bootstrap_reps,random_seed,participants_improved,participants_worsened,ci_includes_zero
+7,6.666666666666665,-1.746031746031749,14.126984126984127,10000,42,6,1,True

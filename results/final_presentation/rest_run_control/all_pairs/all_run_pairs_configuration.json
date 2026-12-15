@@ -1,0 +1,125 @@
+{
+  "analysis": "six within-condition run pairs; exploratory participant-held-out validation",
+  "pairs": {
+    "execution_R03_vs_R07": [
+      "R03",
+      "R07"
+    ],
+    "execution_R03_vs_R11": [
+      "R03",
+      "R11"
+    ],
+    "execution_R07_vs_R11": [
+      "R07",
+      "R11"
+    ],
+    "imagery_R04_vs_R08": [
+      "R04",
+      "R08"
+    ],
+    "imagery_R04_vs_R12": [
+      "R04",
+      "R12"
+    ],
+    "imagery_R08_vs_R12": [
+      "R08",
+      "R12"
+    ]
+  },
+  "train_subjects": [
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006",
+    "S007",
+    "S008",
+    "S009",
+    "S010",
+    "S011",
+    "S012",
+    "S013",
+    "S014",
+    "S015",
+    "S016",
+    "S017",
+    "S018",
+    "S019",
+    "S020",
+    "S021",
+    "S022",
+    "S023",
+    "S024",
+    "S025",
+    "S026",
+    "S027",
+    "S028",
+    "S029",
+    "S030",
+    "S031",
+    "S032",
+    "S033",
+    "S034",
+    "S035"
+  ],
+  "validation_subjects": [
+    "S036",
+    "S037",
+    "S038",
+    "S039",
+    "S040",
+    "S041",
+    "S042"
+  ],
+  "reserved_subjects_not_read": [
+    "S043",
+    "S044",
+    "S045",
+    "S046",
+    "S047",
+    "S048",
+    "S049",
+    "S050"
+  ],
+  "sampling_rate_hz": 160.0,
+  "channels": [
+    "FC3",
+    "FC1",
+    "FCz",
+    "FC2",
+    "FC4",
+    "C3",
+    "C1",
+    "Cz",
+    "C2",
+    "C4",
+    "CP3",
+    "CP1",
+    "CPz",
+    "CP2",
+    "CP4"
+  ],
+  "task_epoch_seconds": [
+    0.5,
+    3.5
+  ],
+  "rest_window_seconds": 1.5,
+  "rest_preprocessing": "Reuse src.run_rest_referenced_spectral.extract_rest_reference; 8\u201330 Hz FIR filtered continuous EDF",
+  "spectral_features": "Reuse src.run_rest_referenced_run_control.features; 30 mu/beta power features",
+  "matched_classifier": "StandardScaler fitted on training data + logistic regression C=1 lbfgs max_iter=2000",
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 42,
+    "unit": "participant; retain paired classifier predictions"
+  },
+  "cautions": [
+    "The paired run comparisons are not statistically independent; aggregate summary resamples participants.",
+    "Validation-run late-rest EEG provides unsupervised test-time calibration.",
+    "Condition and recording run remain linked in execution-vs-imagery classification.",
+    "Task EEG lasts 3 s; late-rest reference lasts 1.5 s.",
+    "Near-chance decoding does not prove absence of run-specific information.",
+    "This script does not evaluate rest-only run decoding or CNN representations.",
+    "The study uses seven validation participants; confidence intervals are exploratory."
+  ]
+}
