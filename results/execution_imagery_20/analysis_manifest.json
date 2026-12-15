@@ -1,0 +1,43 @@
+{
+  "subjects": [
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006",
+    "S007",
+    "S008",
+    "S009",
+    "S010",
+    "S011",
+    "S012",
+    "S013",
+    "S014",
+    "S015",
+    "S016",
+    "S017",
+    "S018",
+    "S019",
+    "S020"
+  ],
+  "development_execution_runs": [
+    3,
+    7
+  ],
+  "development_imagery_runs": [
+    4,
+    8
+  ],
+  "reserved_runs_NOT_ACCESSED": [
+    11,
+    12
+  ],
+  "window_s": [
+    0.5,
+    3.5
+  ],
+  "input": "unstandardized 8\u201330Hz-filtered EEG epochs, in volts before conversion to \u00b5V",
+  "unit": "10*log10(integrated power in \u00b5V\u00b2)",
+  "caveats": "Task-period spectral power, not baseline-normalized ERD; execution and imagery are recorded in separate runs; exploratory, no hypothesis test."
+}

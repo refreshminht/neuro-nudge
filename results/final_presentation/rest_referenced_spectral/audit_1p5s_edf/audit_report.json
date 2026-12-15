@@ -1,0 +1,16 @@
+{
+  "prediction_alignment": "PASS",
+  "participant_split": "PASS",
+  "rest_window_bounds": "PASS",
+  "reference_counts": "PASS",
+  "reproduced_reported_balanced_accuracy": "PASS",
+  "edf_annotation_crosscheck": "PASS",
+  "edf_annotation_windows_checked": 3780,
+  "method_limitations": [
+    "Execution and imagery still correspond to different runs; run effects are not removed by this audit.",
+    "Validation-run rest is available to the rest-normalized classifier as unsupervised test-time calibration.",
+    "Rest and task EEG use different epoch lengths (1.5 s and 3 s).",
+    "This audit does not numerically reproduce filtered EEG or Welch band powers from raw EDF signals.",
+    "Confidence intervals resample participants, not individual trials."
+  ]
+}

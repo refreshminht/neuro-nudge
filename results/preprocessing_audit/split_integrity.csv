@@ -1,0 +1,5 @@
+partition,trials,left,right,channels,samples
+train,75,37,38,64,480
+val,75,38,37,64,480
+execution_test,75,38,37,64,480
+imagery_test,225,113,112,64,480

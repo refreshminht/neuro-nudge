@@ -1,0 +1,111 @@
+{
+  "protocol": "train/validation separated by participant; exploratory run-pair evaluation on additional people",
+  "task": "execution (0) versus imagery (1)",
+  "train_subjects": [
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006",
+    "S007",
+    "S008",
+    "S009",
+    "S010",
+    "S011",
+    "S012",
+    "S013",
+    "S014",
+    "S015",
+    "S016",
+    "S017",
+    "S018",
+    "S019",
+    "S020",
+    "S021",
+    "S022",
+    "S023",
+    "S024",
+    "S025",
+    "S026",
+    "S027",
+    "S028"
+  ],
+  "validation_subjects": [
+    "S029",
+    "S030",
+    "S031",
+    "S032",
+    "S033",
+    "S034",
+    "S035"
+  ],
+  "evaluation_subjects": [
+    "S036",
+    "S037",
+    "S038",
+    "S039",
+    "S040",
+    "S041",
+    "S042"
+  ],
+  "reserved_subjects_not_read": [
+    "S043",
+    "S044",
+    "S045",
+    "S046",
+    "S047",
+    "S048",
+    "S049",
+    "S050"
+  ],
+  "train_runs": [
+    3,
+    4,
+    7,
+    8
+  ],
+  "validation_runs": [
+    3,
+    4,
+    7,
+    8
+  ],
+  "evaluation_runs": [
+    11,
+    12
+  ],
+  "channels": [
+    "FC3",
+    "FC1",
+    "FCz",
+    "FC2",
+    "FC4",
+    "C3",
+    "C1",
+    "Cz",
+    "C2",
+    "C4",
+    "CP3",
+    "CP1",
+    "CPz",
+    "CP2",
+    "CP4"
+  ],
+  "sampling_frequency_hz": 160,
+  "epoch_window_seconds": [
+    0.5,
+    3.5
+  ],
+  "bandpass_hz": [
+    8,
+    30
+  ],
+  "limitation": "Execution and imagery remain intrinsically associated with distinct run IDs. Generalization to a novel paired run is not causal separation of condition and run.",
+  "reporting": "Model selection uses only S029-S035 R03/R04/R07/R08. S036-S042 R11/R12 is used only for evaluation AFTER model selection. This is exploratory because S036-S042 have appeared in prior development, though these recordings were not used to select this run-pair checkpoint.",
+  "seed": 42,
+  "checkpoint_selection_rule": "minimum validation cross-entropy for CNN",
+  "evaluation_used_for_checkpoint_selection": false,
+  "evaluation_status": "EXPLORATORY post-development run-pair control, not independent final test",
+  "warning": "Intrinsic condition/run-family confound remains. New runs and participants are not definitive proof of neural origin. Previously analyzed S036-S042 are not pristine final test subjects."
+}

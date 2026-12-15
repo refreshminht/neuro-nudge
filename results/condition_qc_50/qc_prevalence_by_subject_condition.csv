@@ -1,0 +1,15 @@
+subject,condition,n_trials,n_flagged,qc_fraction
+S036,execution,45,32,0.7111111111111111
+S036,imagery,45,31,0.6888888888888889
+S037,execution,45,0,0.0
+S037,imagery,45,0,0.0
+S038,execution,45,23,0.5111111111111111
+S038,imagery,45,17,0.37777777777777777
+S039,execution,45,30,0.6666666666666666
+S039,imagery,45,33,0.7333333333333333
+S040,execution,45,2,0.044444444444444446
+S040,imagery,45,0,0.0
+S041,execution,45,0,0.0
+S041,imagery,45,0,0.0
+S042,execution,45,0,0.0
+S042,imagery,45,0,0.0

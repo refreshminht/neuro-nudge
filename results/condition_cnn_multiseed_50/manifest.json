@@ -1,0 +1,72 @@
+{
+  "task": "execution vs imagery; 15 EEG channels; participant-held-out validation",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "modes": [
+    "ordinary",
+    "power_normalized"
+  ],
+  "training_subjects": [
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006",
+    "S007",
+    "S008",
+    "S009",
+    "S010",
+    "S011",
+    "S012",
+    "S013",
+    "S014",
+    "S015",
+    "S016",
+    "S017",
+    "S018",
+    "S019",
+    "S020",
+    "S021",
+    "S022",
+    "S023",
+    "S024",
+    "S025",
+    "S026",
+    "S027",
+    "S028",
+    "S029",
+    "S030",
+    "S031",
+    "S032",
+    "S033",
+    "S034",
+    "S035"
+  ],
+  "validation_subjects": [
+    "S036",
+    "S037",
+    "S038",
+    "S039",
+    "S040",
+    "S041",
+    "S042"
+  ],
+  "reserved_subjects_not_read": [
+    "S043",
+    "S044",
+    "S045",
+    "S046",
+    "S047",
+    "S048",
+    "S049",
+    "S050"
+  ],
+  "max_epochs": 35,
+  "early_stop_patience": 8,
+  "checkpoint_selection": "minimum validation loss; no seed selected based on test performance",
+  "warning": "3 seeds measure initialization/training sensitivity only. Same 7 validation subjects; condition confounded with run."
+}

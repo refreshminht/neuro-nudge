@@ -1,0 +1,131 @@
+{
+  "absolute_log_power": {
+    "model": "absolute_log_power",
+    "n_features": 30,
+    "train": {
+      "n_trials": 3150,
+      "accuracy": 0.5717460317460318,
+      "balanced_accuracy": 0.5717460317460317,
+      "execution_recall": 0.5511111111111111,
+      "imagery_recall": 0.5923809523809523,
+      "predicted_execution": 1510,
+      "predicted_imagery": 1640,
+      "confusion_matrix": [
+        [
+          868,
+          707
+        ],
+        [
+          642,
+          933
+        ]
+      ]
+    },
+    "validation": {
+      "n_trials": 630,
+      "accuracy": 0.5587301587301587,
+      "balanced_accuracy": 0.5587301587301587,
+      "execution_recall": 0.43492063492063493,
+      "imagery_recall": 0.6825396825396826,
+      "predicted_execution": 237,
+      "predicted_imagery": 393,
+      "confusion_matrix": [
+        [
+          137,
+          178
+        ],
+        [
+          100,
+          215
+        ]
+      ]
+    },
+    "feature_definition": "log10(mu and beta band powers, V^2)"
+  },
+  "relative_mu_beta": {
+    "model": "relative_mu_beta",
+    "n_features": 15,
+    "train": {
+      "n_trials": 3150,
+      "accuracy": 0.5282539682539683,
+      "balanced_accuracy": 0.5282539682539682,
+      "execution_recall": 0.5225396825396825,
+      "imagery_recall": 0.533968253968254,
+      "predicted_execution": 1557,
+      "predicted_imagery": 1593,
+      "confusion_matrix": [
+        [
+          823,
+          752
+        ],
+        [
+          734,
+          841
+        ]
+      ]
+    },
+    "validation": {
+      "n_trials": 630,
+      "accuracy": 0.5206349206349207,
+      "balanced_accuracy": 0.5206349206349207,
+      "execution_recall": 0.43174603174603177,
+      "imagery_recall": 0.6095238095238096,
+      "predicted_execution": 259,
+      "predicted_imagery": 371,
+      "confusion_matrix": [
+        [
+          136,
+          179
+        ],
+        [
+          123,
+          192
+        ]
+      ]
+    },
+    "feature_definition": "log10(mu power / beta power) per channel"
+  },
+  "relative_spectral_shape": {
+    "model": "relative_spectral_shape",
+    "n_features": 60,
+    "train": {
+      "n_trials": 3150,
+      "accuracy": 0.5828571428571429,
+      "balanced_accuracy": 0.5828571428571429,
+      "execution_recall": 0.5841269841269842,
+      "imagery_recall": 0.5815873015873015,
+      "predicted_execution": 1579,
+      "predicted_imagery": 1571,
+      "confusion_matrix": [
+        [
+          920,
+          655
+        ],
+        [
+          659,
+          916
+        ]
+      ]
+    },
+    "validation": {
+      "n_trials": 630,
+      "accuracy": 0.48253968253968255,
+      "balanced_accuracy": 0.48253968253968255,
+      "execution_recall": 0.4031746031746032,
+      "imagery_recall": 0.5619047619047619,
+      "predicted_execution": 265,
+      "predicted_imagery": 365,
+      "confusion_matrix": [
+        [
+          127,
+          188
+        ],
+        [
+          138,
+          177
+        ]
+      ]
+    },
+    "feature_definition": "log10(band power / 8-30 Hz total) for 4 bands per channel"
+  }
+}

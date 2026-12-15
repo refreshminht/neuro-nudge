@@ -1,0 +1,7 @@
+pair,comparison,n_validation_participants,mean_paired_difference_pp,ci_low_95_pp,ci_high_95_pp,improved_participants,bootstrap_reps,bootstrap_seed
+execution_R03_vs_R07,rest_referenced minus matched_absolute,7,-10.0,-19.047619047619047,-0.952380952380949,2,10000,42
+execution_R03_vs_R11,rest_referenced minus matched_absolute,7,7.619047619047617,-9.047619047619051,20.476190476190474,5,10000,42
+execution_R07_vs_R11,rest_referenced minus matched_absolute,7,-1.9047619047619042,-16.19047619047619,11.904761904761903,4,10000,42
+imagery_R04_vs_R08,rest_referenced minus matched_absolute,7,-3.8095238095238106,-11.904761904761907,3.3333333333333304,3,10000,42
+imagery_R04_vs_R12,rest_referenced minus matched_absolute,7,-11.428571428571432,-23.809523809523817,-3.172065784643304e-15,2,10000,42
+imagery_R08_vs_R12,rest_referenced minus matched_absolute,7,-0.47619047619047605,-4.761904761904761,3.8095238095238084,3,10000,42

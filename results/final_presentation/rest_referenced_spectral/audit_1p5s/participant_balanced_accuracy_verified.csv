@@ -1,0 +1,15 @@
+subject,model,balanced_accuracy_pct,n_trials
+S036,matched_absolute_mu_beta_logistic,66.66666666666666,90
+S037,matched_absolute_mu_beta_logistic,56.666666666666664,90
+S038,matched_absolute_mu_beta_logistic,51.11111111111111,90
+S039,matched_absolute_mu_beta_logistic,63.33333333333333,90
+S040,matched_absolute_mu_beta_logistic,53.333333333333336,90
+S041,matched_absolute_mu_beta_logistic,58.88888888888889,90
+S042,matched_absolute_mu_beta_logistic,58.88888888888889,90
+S036,rest_referenced_mu_beta_logistic,70.0,90
+S037,rest_referenced_mu_beta_logistic,63.33333333333333,90
+S038,rest_referenced_mu_beta_logistic,72.22222222222221,90
+S039,rest_referenced_mu_beta_logistic,47.77777777777777,90
+S040,rest_referenced_mu_beta_logistic,66.66666666666666,90
+S041,rest_referenced_mu_beta_logistic,73.33333333333334,90
+S042,rest_referenced_mu_beta_logistic,62.22222222222222,90

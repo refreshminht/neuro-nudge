@@ -1,0 +1,3 @@
+model,validation_balanced_accuracy,execution_recall,imagery_recall,n_validation,n_features
+matched_absolute_mu_beta_logistic,0.5841269841269842,0.49206349206349204,0.6761904761904762,630,30
+rest_referenced_mu_beta_logistic,0.6507936507936507,0.5777777777777777,0.7238095238095238,630,30

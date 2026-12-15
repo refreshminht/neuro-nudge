@@ -1,0 +1,109 @@
+{
+  "research_status": "exploratory validation, not reserved final test",
+  "train_subjects": [
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006",
+    "S007",
+    "S008",
+    "S009",
+    "S010",
+    "S011",
+    "S012",
+    "S013",
+    "S014",
+    "S015",
+    "S016",
+    "S017",
+    "S018",
+    "S019",
+    "S020",
+    "S021",
+    "S022",
+    "S023",
+    "S024",
+    "S025",
+    "S026",
+    "S027",
+    "S028",
+    "S029",
+    "S030",
+    "S031",
+    "S032",
+    "S033",
+    "S034",
+    "S035"
+  ],
+  "validation_subjects": [
+    "S036",
+    "S037",
+    "S038",
+    "S039",
+    "S040",
+    "S041",
+    "S042"
+  ],
+  "reserved_subjects_not_used": [
+    "S043",
+    "S044",
+    "S045",
+    "S046",
+    "S047",
+    "S048",
+    "S049",
+    "S050"
+  ],
+  "channel_order": [
+    "FC3",
+    "FC1",
+    "FCz",
+    "FC2",
+    "FC4",
+    "C3",
+    "C1",
+    "Cz",
+    "C2",
+    "C4",
+    "CP3",
+    "CP1",
+    "CPz",
+    "CP2",
+    "CP4"
+  ],
+  "sampling_frequency_hz": 160.0,
+  "task_epoch_seconds": [
+    0.5,
+    3.5
+  ],
+  "late_rest_window_seconds": 1.5,
+  "rest_selection": "last 1.5 s ending 0.2 s before annotated rest end, from inspected manifest",
+  "rest_reference": "arithmetic mean band power over late rest windows within each subject/run",
+  "spectral_estimation": "Welch scipy.signal.welch fs=160, nperseg=160, noverlap=80, nfft=256, detrend=constant; trapezoid integration",
+  "bands_hz": {
+    "mu": [
+      8,
+      13
+    ],
+    "beta": [
+      13,
+      30
+    ]
+  },
+  "features": "10*log10(task_band_power/rest_band_power), 30 features",
+  "classifier": "StandardScaler (training only) + LogisticRegression(C=1, solver=lbfgs,max_iter=2000)",
+  "important_limitation": "Validation-run rest used for unsupervised run-specific test-time calibration. A matched absolute-power classifier is trained here using the identical Welch estimator; historical reported 55.87% may differ.",
+  "confound": "task condition remains tied to recording run",
+  "confusion_matrix_rows_true_columns_predicted": [
+    [
+      182,
+      133
+    ],
+    [
+      87,
+      228
+    ]
+  ]
+}
