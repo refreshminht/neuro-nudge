@@ -1,0 +1,20 @@
+{
+  "feature_set": "relative_mu_beta",
+  "n_train": 600,
+  "n_val": 600,
+  "train_balanced_accuracy": 0.565,
+  "validation_accuracy": 0.495,
+  "validation_balanced_accuracy": 0.495,
+  "predicted_execution": 253,
+  "predicted_imagery": 347,
+  "confusion_matrix": [
+    [
+      125,
+      175
+    ],
+    [
+      128,
+      172
+    ]
+  ]
+}

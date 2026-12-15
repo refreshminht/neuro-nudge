@@ -1,0 +1,20 @@
+{
+  "feature_set": "absolute_log_power",
+  "n_train": 600,
+  "n_val": 600,
+  "train_balanced_accuracy": 0.5983333333333334,
+  "validation_accuracy": 0.54,
+  "validation_balanced_accuracy": 0.54,
+  "predicted_execution": 286,
+  "predicted_imagery": 314,
+  "confusion_matrix": [
+    [
+      155,
+      145
+    ],
+    [
+      131,
+      169
+    ]
+  ]
+}

@@ -1,0 +1,3 @@
+feature_set,n_train,n_val,train_balanced_accuracy,validation_accuracy,validation_balanced_accuracy,predicted_execution,predicted_imagery
+absolute_log_power,600,600,0.5983333333333334,0.54,0.54,286,314
+relative_mu_beta,600,600,0.565,0.495,0.495,253,347

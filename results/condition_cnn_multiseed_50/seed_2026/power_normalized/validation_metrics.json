@@ -1,0 +1,25 @@
+{
+  "mode": "power_normalized",
+  "best_epoch": 3,
+  "train_accuracy": 0.6250793650793651,
+  "train_balanced_accuracy": 0.6250793650793651,
+  "validation_accuracy": 0.580952380952381,
+  "validation_balanced_accuracy": 0.5809523809523809,
+  "validation_confusion_matrix": [
+    [
+      181,
+      134
+    ],
+    [
+      130,
+      185
+    ]
+  ],
+  "validation_prediction_counts": [
+    311,
+    319
+  ],
+  "n_train": 3150,
+  "n_val": 630,
+  "seed": 2026
+}

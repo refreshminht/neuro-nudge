@@ -1,0 +1,3 @@
+mode,best_epoch,train_accuracy,train_balanced_accuracy,validation_accuracy,validation_balanced_accuracy,validation_confusion_matrix,validation_prediction_counts,n_train,n_val,seed
+ordinary,3,0.5838095238095238,0.5838095238095238,0.5380952380952381,0.5380952380952382,"[[163, 152], [139, 176]]","[302, 328]",3150,630,42
+power_normalized,8,0.6577777777777778,0.6577777777777778,0.5904761904761905,0.5904761904761904,"[[210, 105], [153, 162]]","[363, 267]",3150,630,42
