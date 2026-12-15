@@ -1,0 +1,20 @@
+{
+  "validation_accuracy": 0.525,
+  "validation_balanced_accuracy": 0.5250069463739928,
+  "validation_confusion_matrix": [
+    [
+      32,
+      29
+    ],
+    [
+      28,
+      31
+    ]
+  ],
+  "predicted_counts": [
+    60,
+    60
+  ],
+  "selected_epoch": 2,
+  "status": "exploratory_follow_up_not_pristine_holdout"
+}

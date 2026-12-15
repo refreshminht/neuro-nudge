@@ -1,0 +1,43 @@
+{
+    "model": "TemporalCNN",
+    "checkpoint_epoch": 1,
+    "class_names": [
+        "Left fist",
+        "Right fist"
+    ],
+    "execution": {
+        "n_trials": 75,
+        "accuracy": 0.49333333333333335,
+        "balanced_accuracy": 0.5,
+        "left_recall": 0.0,
+        "right_recall": 1.0,
+        "confusion_matrix": [
+            [
+                0,
+                38
+            ],
+            [
+                0,
+                37
+            ]
+        ]
+    },
+    "imagery": {
+        "n_trials": 225,
+        "accuracy": 0.49777777777777776,
+        "balanced_accuracy": 0.5,
+        "left_recall": 0.0,
+        "right_recall": 1.0,
+        "confusion_matrix": [
+            [
+                0,
+                113
+            ],
+            [
+                0,
+                112
+            ]
+        ]
+    },
+    "transfer_gap": 0.0
+}

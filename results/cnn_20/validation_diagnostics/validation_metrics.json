@@ -1,0 +1,18 @@
+{
+  "accuracy": 0.49666666666666665,
+  "balanced_accuracy": 0.49666666666666665,
+  "predicted_counts": [
+    263,
+    37
+  ],
+  "confusion_matrix": [
+    [
+      131,
+      19
+    ],
+    [
+      132,
+      18
+    ]
+  ]
+}
