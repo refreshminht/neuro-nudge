@@ -45,3 +45,6 @@ outputs_*/
 # Scratch
 _to_delete/
 *.ipynb
+
+# Local backup archives
+/*.zip
