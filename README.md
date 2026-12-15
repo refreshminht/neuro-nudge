@@ -4,6 +4,8 @@
 
 **Authors:** Ozgur Ege Aydogan and Minh-Thy Tyler
 
+**Final report:** [Download the research report (PDF)](report/NEURO240_Final_Report.pdf)
+
 ## Project overview
 
 Training EEG classifiers on motor execution (ME) may reduce motor imagery (MI) calibration requirements in brain–computer interfaces (BCIs). However, when execution and imagery are recorded in separate runs, classifiers may exploit recording-associated differences rather than exclusively task-related neural activity.
@@ -305,12 +307,14 @@ python -m pytest -q
 
 ## 8. Report and additional documentation
 
-The final report is titled **Motor Execution and Imagery: EEG Decoding with CNNs, LSTMs, and Spectral Features** (Harvard NEURO 240 / PHYS 240, Fall 2026). Its Sections 3–4 describe the methods and results summarized above. The repository snapshot contains an earlier [Typst draft](report/main.typ) and [bibliography](report/references.bib), not the final NeurIPS-format manuscript.
+The final research report is titled **Motor Execution and Imagery: EEG Decoding with CNNs, LSTMs, and Spectral Features** (Harvard NEURO 240 / PHYS 240, Fall 2026). Sections 3–4 describe the methods and experimental results summarized above.
 
+- [Final research report (PDF)](report/NEURO240_Final_Report.pdf).
+- [Earlier Typst report draft](report/main.typ).
+- [Bibliography](report/references.bib).
 - [Detailed preprocessing documentation](README-PREPROCESSING.md).
 - [Supplementary preprocessing and validation documentation](README-ADDON.md).
 - [Original dataset and documentation (PhysioNet)](https://physionet.org/content/eegmmidb/1.0.0/).
-
 
 ### AI assistance
 
