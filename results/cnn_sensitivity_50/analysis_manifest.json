@@ -1,0 +1,9 @@
+{
+  "study": "Stage16 exploratory fixed-checkpoint input sensitivity",
+  "analysis_partition": "S029-S035 R03/R04/R07/R08 development validation only",
+  "fitting_partition": "S001-S028 train normalization only",
+  "evaluation_partition": "S036-S042 R11/R12 NOT LOADED",
+  "reserved_partition": "S043-S050 NOT LOADED",
+  "interpretation": "Input occlusion/bandstop is out-of-distribution perturbation; results do not establish causality or neural specificity.",
+  "caveat": "Validation was previously used for checkpoint selection; this is descriptive model auditing only."
+}
