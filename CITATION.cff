@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite it using the metadata below."
+title: "Motor Execution and Imagery: EEG Decoding with CNNs, LSTMs, and Spectral Features"
+type: software
+authors:
+  - family-names: Aydogan
+    given-names: Ozgur Ege
+    affiliation: Harvard University
+  - family-names: Tyler
+    given-names: Minh-Thy
+    affiliation: Harvard University
+repository-code: "https://github.com/refreshminht/neuro-nudge"
+keywords:
+  - EEG
+  - brain-computer interfaces
+  - motor execution
+  - motor imagery
+  - deep learning
+  - spectral analysis
+  - recording-run confounding
