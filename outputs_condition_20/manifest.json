@@ -1,0 +1,65 @@
+{
+  "task": "execution(0) vs imagery(1)",
+  "status": "EXPLORATORY",
+  "subjects": [
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006",
+    "S007",
+    "S008",
+    "S009",
+    "S010",
+    "S011",
+    "S012",
+    "S013",
+    "S014",
+    "S015",
+    "S016",
+    "S017",
+    "S018",
+    "S019",
+    "S020"
+  ],
+  "train_runs": [
+    3,
+    4
+  ],
+  "validation_runs": [
+    7,
+    8
+  ],
+  "reserved_runs_not_accessed": [
+    11,
+    12
+  ],
+  "channels": [
+    "FC3",
+    "FC1",
+    "FCz",
+    "FC2",
+    "FC4",
+    "C3",
+    "C1",
+    "Cz",
+    "C2",
+    "C4",
+    "CP3",
+    "CP1",
+    "CPz",
+    "CP2",
+    "CP4"
+  ],
+  "window_s": [
+    0.5,
+    3.5
+  ],
+  "bandpass_hz": [
+    8,
+    30
+  ],
+  "known_confound": "Execution and imagery each occupy distinct run IDs. Held-out runs reduce recording-specific leakage but do not eliminate condition/run confounding.",
+  "caution": "QC flags are retained, not automatically rejected."
+}
